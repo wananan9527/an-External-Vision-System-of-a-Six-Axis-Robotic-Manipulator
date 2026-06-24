@@ -1,0 +1,65 @@
+relative_path,category,source_reference,description
+data/camera/astra_pro_camera_intrinsics.yaml,camera,eval_data/astra_pro_camera_info_01.yaml,Factory/calibrated camera intrinsics used in the experiments.
+data/camera/astra_pro_recalibration_report_6x9_15mm.yaml,camera,eval_data/astra_pro_rgb_recalib_capture_02_6x9_15mm_report.yaml,Offline camera recalibration report referenced by the paper.
+data/global_model/datasets/dataset_global_train_pnp_unflipped.yaml,global_dataset,eval_data/tcp_full_identify_train_01_pnp_unflipped.yaml,Training dataset for global geometric identification.
+data/global_model/datasets/dataset_global_train_pnp_unflipped.csv,global_dataset,eval_data/tcp_full_identify_train_01_pnp_unflipped.csv,Tabular export of the global geometric identification training dataset.
+data/global_model/datasets/dataset_global_grid_test_pnp_unflipped.yaml,global_dataset,eval_data/tcp_full_grid_test_08_pnp_unflipped_full.yaml,Held-out grid test dataset for global-model evaluation.
+data/global_model/datasets/dataset_global_grid_test_pnp_unflipped.csv,global_dataset,eval_data/tcp_full_grid_test_08_pnp_unflipped_full.csv,Tabular export of the held-out grid test dataset.
+data/global_model/datasets/dataset_global_random_test_pnp_unflipped.yaml,global_dataset,eval_data/tcp_full_random_test_09_pnp_unflipped_full.yaml,Held-out random test dataset for global-model evaluation.
+data/global_model/datasets/dataset_global_random_test_pnp_unflipped.csv,global_dataset,eval_data/tcp_full_random_test_09_pnp_unflipped_full.csv,Tabular export of the held-out random test dataset.
+data/global_model/datasets/dataset_global_external_validation_pnp_unflipped.yaml,global_dataset,eval_data/tcp_full_external_10_pnp_unflipped_minimal.yaml,Independent external validation dataset used for the main global-model result.
+data/global_model/datasets/dataset_global_external_validation_pnp_unflipped.csv,global_dataset,eval_data/tcp_full_external_10_pnp_unflipped_minimal.csv,Tabular export of the independent external validation dataset.
+data/global_model/model_outputs/model_geometric_identification_fixedmount.yaml,global_result,eval_data/tcp_full_identify_fit_eval_19_pnp_unflipped_fixedmount_full.yaml,Final geometric identification model used by the paper.
+data/global_model/model_outputs/model_translation_residual_rbf.yaml,global_result,eval_data/tcp_full_residual_comp_fit_eval_41_pnp_unflipped_full.yaml,Final translation residual compensation model used by the paper.
+data/global_model/model_outputs/model_rotation_residual_rbf.yaml,global_result,eval_data/tcp_full_rotation_residual_fit_eval_33_pnp_unflipped_full.yaml,Final rotation residual compensation model used by the paper.
+data/global_model/model_outputs/evaluation_global_models_external_pose42.yaml,global_result,eval_data/tcp_full_pose_residual_fit_eval_45_externalcheck_pose42.yaml,Global-model evaluation on the independent external validation set.
+data/global_model/metadata/robot_urdf_model.urdf,global_metadata,install/urdf_model/share/urdf_model/urdf/urdf_model.urdf,Robot URDF model used by the released geometric-identification script.
+data/global_model/metadata/fixed_gripper_target.yaml,global_metadata,handeye/tcp_vis_gripper_T_target_v4_empirical_runtime_baseline.yaml,Fixed end-effector to target transform used as prior in the final geometric-identification configuration.
+data/global_model/metadata/mounting_definition.yaml,global_metadata,handeye/tcp_vis_mounting_definition_v4_empirical_runtime_baseline.yaml,Mounting-definition metadata for the released TCP_vis target configuration.
+data/task_level/datasets/dataset_task_local_calibration_5pt_symmetric.yaml,task_dataset,eval_data/tcp_full_laser_calib_5pt_symmetric_repeatavg_04.yaml,Five-point local calibration dataset used by the sparse/intermediate strategies and the local affine baseline.
+data/task_level/datasets/dataset_task_local_calibration_5pt_symmetric.csv,task_dataset,eval_data/tcp_full_laser_calib_5pt_symmetric_repeatavg_04.csv,Tabular export of the five-point local calibration dataset.
+data/task_level/datasets/dataset_task_local_calibration_9pt_combined.yaml,task_dataset,eval_data/tcp_full_laser_calib_9pt_combined_currentplane_05.yaml,Nine-point local calibration dataset used by the final adopted strategy.
+data/task_level/datasets/dataset_task_validation_current_plane_4pt_replayx3.yaml,task_dataset,eval_data/tcp_full_laser_validation_4pt_currentplane_02_dryrun_x3.yaml,Current task-plane validation replay dataset (4 points x 3 replays).
+data/task_level/datasets/dataset_task_validation_current_plane_4pt_replayx3.csv,task_dataset,eval_data/tcp_full_laser_validation_4pt_currentplane_02_dryrun_x3.csv,Tabular export of the current task-plane validation replay dataset.
+data/task_level/datasets/dataset_task_holdout_independent_3pt_replayx3.yaml,task_dataset,eval_data/tcp_full_laser_holdout_3pt_independent_02_dryrun_x3.yaml,Independent task-point holdout replay dataset (3 points x 3 replays).
+data/task_level/datasets/dataset_task_holdout_independent_3pt_replayx3.csv,task_dataset,eval_data/tcp_full_laser_holdout_3pt_independent_02_dryrun_x3.csv,Tabular export of the independent task-point holdout replay dataset.
+data/task_level/model_outputs/model_task_plane_local_fit12_final_strategy.yaml,task_model,eval_data/tcp_full_laser_ray_fit_12_task9pt_combined_currentplane_05_refitgeom.yaml,Task-plane local model output for the final adopted strategy.
+data/task_level/results/evaluation_task_validation_fit10_sparse_local.yaml,task_result,eval_data/tcp_full_laser_validation_4pt_currentplane_02_dryrun_x3_eval_pose42_fit10.yaml,Task-level evaluation for the sparse local calibration strategy (fit10).
+data/task_level/results/evaluation_task_validation_fit11_intermediate_local.yaml,task_result,eval_data/tcp_full_laser_validation_4pt_currentplane_02_dryrun_x3_eval_pose42_fit11.yaml,Task-level evaluation for the intermediate local calibration strategy (fit11).
+data/task_level/results/evaluation_task_validation_fit12_final_strategy.yaml,task_result,eval_data/tcp_full_laser_validation_4pt_currentplane_02_dryrun_x3_eval_pose42_fit12.yaml,Task-level evaluation for the final adopted strategy (fit12).
+data/task_level/results/evaluation_task_holdout_fit12_pre_anchor.yaml,task_result,eval_data/tcp_full_laser_holdout_3pt_independent_02_dryrun_x3_eval_pose42_fit12.yaml,Independent holdout evaluation before any single-point anchor correction.
+data/task_level/results/evaluation_task_holdout_fit13_single_point_anchor.yaml,task_result,eval_data/tcp_full_laser_holdout_3pt_independent_02_dryrun_x3_eval_pose42_fit13_anchor_holdout01.yaml,Independent holdout evaluation after single-point anchor correction at holdout_01.
+data/task_level/results/summary_task_holdout_single_point_anchor.md,task_result,eval_data/laser_holdout_anchor_validation_summary_01.md,Human-readable summary of the single-point anchor correction and the non-anchor holdout result.
+data/task_level/results/baseline_local_affine_task_mapping.yaml,task_result,eval_data/tcp_full_task_local_affine_baseline_targetxyz_5pt.yaml,Local-only affine baseline that maps runtime target XYZ to task-plane coordinates.
+data/task_level/results/baseline_local_affine_task_mapping.md,task_result,eval_data/tcp_full_task_local_affine_baseline_targetxyz_5pt.md,Short markdown summary of the local-only affine baseline.
+figures/fig5/source_geometric_identification_convergence.json,figure,eval_data/geometric_identification_convergence_relaxed20.json,Source data for the geometric identification convergence figure.
+figures/fig5/figure_geometric_identification_convergence.svg,figure,eval_data/geometric_identification_convergence_relaxed20.svg,SVG export of the geometric identification convergence figure.
+figures/fig5/figure_geometric_identification_convergence.png,figure,eval_data/geometric_identification_convergence_relaxed20.png,PNG export of the geometric identification convergence figure.
+figures/fig7/source_global_model_comparison_external_pose42.json,figure,eval_data/fig7_global_model_comparison_external_pose42.json,Source data for the global-model comparison figure.
+figures/fig7/figure_global_model_comparison_external_pose42.svg,figure,eval_data/fig7_global_model_comparison_external_pose42.svg,SVG export of the global-model comparison figure.
+figures/fig7/figure_global_model_comparison_external_pose42.png,figure,eval_data/fig7_global_model_comparison_external_pose42.png,PNG export of the global-model comparison figure.
+figures/fig8/source_task_plane_strategy_comparison.json,figure,eval_data/fig8_local_calibration_strategy_comparison.json,Source data for the task-plane strategy comparison figure.
+figures/fig8/figure_task_plane_strategy_comparison.svg,figure,eval_data/fig8_local_calibration_strategy_comparison.svg,SVG export of the task-plane strategy comparison figure.
+figures/fig8/figure_task_plane_strategy_comparison.png,figure,eval_data/fig8_local_calibration_strategy_comparison.png,PNG export of the task-plane strategy comparison figure.
+code/plot_global_model_comparison.py,code,plot_fig7_global_model_comparison.py,Plotting script for the released global-model comparison figure.
+code/plot_task_plane_strategy_comparison.py,code,plot_fig8_local_calibration_comparison.py,Plotting script for the released task-plane strategy comparison figure.
+code/run_local_affine_baseline.py,code,tcp_full_task_local_affine_baseline.py,Script for the released local-only affine task-plane baseline.
+code/fit_task_plane_local_model.py,code,tcp_full_laser_ray_fit.py,Task-plane local model fitting script used for fit10/fit11/fit12/fit13.
+code/evaluate_task_plane_results.py,code,tcp_full_task_laser_eval_pose_residual.py,Task-plane evaluation script used to generate the released task-level result files.
+code/tcp_full_identify_fit_eval.py,code,tcp_full_identify_fit_eval.py,Geometric-identification fitting and evaluation script.
+code/tcp_full_residual_comp_fit_eval.py,code,tcp_full_residual_comp_fit_eval.py,Translation residual-compensation fitting and evaluation script.
+code/tcp_full_rotation_residual_fit_eval.py,code,tcp_full_rotation_residual_fit_eval.py,Rotation residual-compensation fitting and evaluation script.
+code/tcp_full_pose_residual_fit_eval.py,code,tcp_full_pose_residual_fit_eval.py,Combined pose-residual evaluation script for train/test/external splits.
+code/inspect_released_results.py,code,generated,Quick inspection script that prints the main numerical results from the deposited YAML result files.
+code/tcp_vis_mounting_definition_utils.py,code,tcp_vis_mounting_definition_utils.py,Helper functions for mounting-definition loading and comparison.
+code/handeye_tools/__init__.py,code,generated,Package marker for released transform helper module.
+code/handeye_tools/transform_utils.py,code,dianji_can/src/handeye_tools/handeye_tools/transform_utils.py,Transform utility functions used by the released analysis scripts.
+data/task_level/metadata/task_plane_reference_points.csv,task_metadata,generated,Explicit task-plane point definitions used by the released task-level datasets.
+README.md,document,generated,Top-level data-release description and usage notes.
+REPRODUCIBILITY.md,document,generated,User guide with environment notes and example reproduction commands.
+CODE_AVAILABILITY.md,document,generated,Code-release scope and limitations.
+DATA_DICTIONARY.md,document,generated,Short data dictionary for the main released variables and units.
+requirements.txt,document,generated,Python dependency list for the released analysis scripts.
+LICENSE,document,generated,Basic reuse notice for the data package.
+CITATION.cff,document,generated,Citation metadata for the release package.
+.zenodo.json,document,generated,Zenodo metadata template for DOI deposition.

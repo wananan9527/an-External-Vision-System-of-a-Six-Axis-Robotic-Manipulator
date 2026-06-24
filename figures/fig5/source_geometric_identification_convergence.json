@@ -1,0 +1,154 @@
+{
+  "title": "Convergence behavior of geometric identification on the training set",
+  "subtitle": "Single constrained nonlinear least-squares run initialized from nominal parameters, n = 96 training samples",
+  "identify_file": "data/original_eval_data_path_removed/tcp_full_identify_fit_eval_20_pnp_unflipped_fixedmount_full_relaxed20.yaml",
+  "train_file": "data/original_eval_data_path_removed/tcp_full_train_full_07_pnp_unflipped_full.yaml",
+  "parameter_dimension": 18,
+  "trace": [
+    {
+      "iteration": 0,
+      "nfev": 1,
+      "objective_value": 983.7536545840894,
+      "rms_translation_error_mm": 52.088133884468455,
+      "rms_rotation_error_deg": 17.12999518772265,
+      "mean_translation_error_mm": 48.15159373705032,
+      "mean_rotation_error_deg": 15.59565556802732
+    },
+    {
+      "iteration": 1,
+      "nfev": 2,
+      "objective_value": 579.2811479033421,
+      "rms_translation_error_mm": 33.62400983365008,
+      "rms_rotation_error_deg": 11.285999395423838,
+      "mean_translation_error_mm": 29.964708672192657,
+      "mean_rotation_error_deg": 9.768194389887968
+    },
+    {
+      "iteration": 2,
+      "nfev": 3,
+      "objective_value": 540.6946347602137,
+      "rms_translation_error_mm": 29.761960264034325,
+      "rms_rotation_error_deg": 11.086717166116689,
+      "mean_translation_error_mm": 26.110232122037715,
+      "mean_rotation_error_deg": 9.592768430960362
+    },
+    {
+      "iteration": 3,
+      "nfev": 4,
+      "objective_value": 531.5100576931867,
+      "rms_translation_error_mm": 28.719918925993692,
+      "rms_rotation_error_deg": 11.032234630100797,
+      "mean_translation_error_mm": 24.12236723238709,
+      "mean_rotation_error_deg": 9.548456238272522
+    },
+    {
+      "iteration": 4,
+      "nfev": 5,
+      "objective_value": 529.9324397605052,
+      "rms_translation_error_mm": 28.458162623863146,
+      "rms_rotation_error_deg": 11.016516060343495,
+      "mean_translation_error_mm": 23.525542450827913,
+      "mean_rotation_error_deg": 9.531577275375623
+    },
+    {
+      "iteration": 5,
+      "nfev": 6,
+      "objective_value": 529.6765555568079,
+      "rms_translation_error_mm": 28.355041093700848,
+      "rms_rotation_error_deg": 11.0148008172999,
+      "mean_translation_error_mm": 23.317939773458768,
+      "mean_rotation_error_deg": 9.528116102362
+    },
+    {
+      "iteration": 6,
+      "nfev": 7,
+      "objective_value": 529.5818366484119,
+      "rms_translation_error_mm": 28.3906828498056,
+      "rms_rotation_error_deg": 11.01141573115246,
+      "mean_translation_error_mm": 23.312216484839052,
+      "mean_rotation_error_deg": 9.525724293330038
+    },
+    {
+      "iteration": 7,
+      "nfev": 8,
+      "objective_value": 529.5785244047257,
+      "rms_translation_error_mm": 28.390391685287803,
+      "rms_rotation_error_deg": 11.01117537852253,
+      "mean_translation_error_mm": 23.305170080466326,
+      "mean_rotation_error_deg": 9.525249321223088
+    },
+    {
+      "iteration": 8,
+      "nfev": 9,
+      "objective_value": 529.578493390077,
+      "rms_translation_error_mm": 28.390847903652705,
+      "rms_rotation_error_deg": 11.011020712803251,
+      "mean_translation_error_mm": 23.304804672057866,
+      "mean_rotation_error_deg": 9.525196539870818
+    },
+    {
+      "iteration": 9,
+      "nfev": 10,
+      "objective_value": 529.5784911426562,
+      "rms_translation_error_mm": 28.3908003427455,
+      "rms_rotation_error_deg": 11.011031961502333,
+      "mean_translation_error_mm": 23.30452033948153,
+      "mean_rotation_error_deg": 9.525207276525919
+    },
+    {
+      "iteration": 10,
+      "nfev": 11,
+      "objective_value": 529.5784905085144,
+      "rms_translation_error_mm": 28.3908218133882,
+      "rms_rotation_error_deg": 11.01101704344376,
+      "mean_translation_error_mm": 23.304591960663398,
+      "mean_rotation_error_deg": 9.52519714339671
+    },
+    {
+      "iteration": 11,
+      "nfev": 12,
+      "objective_value": 529.5784902824591,
+      "rms_translation_error_mm": 28.39081083396701,
+      "rms_rotation_error_deg": 11.011024398691518,
+      "mean_translation_error_mm": 23.304534858685415,
+      "mean_rotation_error_deg": 9.52520311554278
+    }
+  ],
+  "solver": {
+    "method": "trf",
+    "loss": "soft_l1",
+    "f_scale": 1.0,
+    "max_nfev": 6000,
+    "xtol": 1e-09,
+    "ftol": 1e-09,
+    "gtol": 1e-09,
+    "actual_nfev": 12,
+    "actual_njev": 12,
+    "status": 2,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied."
+  },
+  "summary": {
+    "initial": {
+      "iteration": 0,
+      "nfev": 1,
+      "objective_value": 983.7536545840894,
+      "rms_translation_error_mm": 52.088133884468455,
+      "rms_rotation_error_deg": 17.12999518772265,
+      "mean_translation_error_mm": 48.15159373705032,
+      "mean_rotation_error_deg": 15.59565556802732
+    },
+    "final": {
+      "iteration": 11,
+      "nfev": 12,
+      "objective_value": 529.5784902824591,
+      "rms_translation_error_mm": 28.39081083396701,
+      "rms_rotation_error_deg": 11.011024398691518,
+      "mean_translation_error_mm": 23.304534858685415,
+      "mean_rotation_error_deg": 9.52520311554278
+    },
+    "relative_objective_drop_pct": 46.16757073127683,
+    "relative_translation_drop_pct": 45.49466698703804,
+    "relative_rotation_drop_pct": 35.72079689442469
+  }
+}

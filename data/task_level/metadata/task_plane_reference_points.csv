@@ -1,0 +1,17 @@
+group,point_label,x_mm,y_mm,role
+calibration_5pt,cal_01,0.0,0.0,local calibration
+calibration_5pt,cal_02,40.0,40.0,local calibration
+calibration_5pt,cal_03,40.0,-40.0,local calibration
+calibration_5pt,cal_04,-40.0,-40.0,local calibration
+calibration_5pt,cal_05,-40.0,40.0,local calibration
+calibration_9pt,val_01,40.0,0.0,added current-plane calibration point
+calibration_9pt,val_02,20.0,40.0,added current-plane calibration point
+calibration_9pt,val_03,-20.0,40.0,added current-plane calibration point
+calibration_9pt,val_04,-40.0,0.0,added current-plane calibration point
+validation_current_plane,val_01,40.0,0.0,current task-plane validation
+validation_current_plane,val_02,20.0,40.0,current task-plane validation
+validation_current_plane,val_03,-20.0,40.0,current task-plane validation
+validation_current_plane,val_04,-40.0,0.0,current task-plane validation
+holdout_independent,holdout_01,20.0,0.0,independent holdout; used as single-point anchor in the anchored analysis
+holdout_independent,holdout_02,60.0,0.0,independent holdout
+holdout_independent,holdout_03,0.0,-40.0,independent holdout

@@ -1,0 +1,217 @@
+metadata:
+  created_at: '2026-04-03T15:36:13+08:00'
+  mode: tcp_full_laser_ray_fit
+  calib_file: data/task_level/datasets/dataset_task_local_calibration_9pt_combined.yaml
+  identified_file: data/global_model/model_outputs/model_geometric_identification_fixedmount.yaml
+  session_name: tcp_full_laser_calib_9pt_combined_currentplane_05
+  base_frame: base_link
+  target_frame: tag36h11:0
+  camera_frame: null
+  gripper_frame: null
+  laser_geometry_source:
+    source: data/original_eval_data_path_removed/tcp_full_laser_geometry_link6_exact_01.yaml
+    reference_frame: link6
+    conversion_gripper_t_target_source: measured_from_calib_session
+    origin_link6_mm:
+    - -18.75
+    - -53.88
+    - -47.41
+    direction_link6:
+    - -0.8622763622645402
+    - -0.35393134377803387
+    - -0.36223207888218106
+    converted_origin_tcp_vis_mm:
+    - 44.81835281505073
+    - 209.46234882125418
+    - 179.41974845180044
+    converted_direction_tcp_vis:
+    - 0.330587297914335
+    - 0.6212073778348446
+    - 0.7105022393921467
+  init_laser_origin_tcp_vis_mm:
+  - 44.81835281505073
+  - 209.46234882125418
+  - 179.41974845180044
+  init_laser_direction_tcp_vis:
+  - 0.330587297914335
+  - 0.6212073778348446
+  - 0.7105022393921467
+  init_range_mm: 300.0
+  optimizer:
+    max_iters: 60
+    initial_damping: 0.001
+    finite_diff_eps: 1.0e-06
+    lock_laser_geometry: false
+    final_cost: 6.520291042281718e-06
+    accepted_steps: 45
+    final_damping: 0.0029893556250000005
+laser_plane_model:
+  base_T_plane:
+    translation:
+    - 0.2835807535953247
+    - -0.008549498496046986
+    - 0.6625618199328559
+    rotation_xyzw:
+    - 0.9081098021858629
+    - -0.3443419507489256
+    - -0.21530300965180202
+    - 0.10202853602426012
+  laser_origin_in_tcp_vis_m:
+  - -0.03565620587037017
+  - 0.06017658390650181
+  - 0.4818403760729355
+  laser_direction_in_tcp_vis_unit:
+  - 0.011333260338718686
+  - 0.01447341391297371
+  - -0.9998310244735349
+fit_summary:
+  sample_count: 9
+  mean_fit_residual_mm: 0.9839901403815213
+  median_fit_residual_mm: 0.6921026763296294
+  p95_fit_residual_mm: 2.2254196911846824
+  max_fit_residual_mm: 2.50473146928679
+per_point_fit:
+- index: 0
+  point_label: cal_01
+  target_plane_x_mm: 0.0
+  target_plane_y_mm: 0.0
+  fitted_plane_point_base_m:
+  - 0.2835807535953247
+  - -0.008549498496046986
+  - 0.6625618199328559
+  fitted_hit_point_base_m:
+  - 0.2834930334114979
+  - -0.006875121428011138
+  - 0.6632341558001965
+  fit_residual_mm: 1.8064520240315216
+  fitted_laser_range_m: 0.015514924335495738
+  decision_margin: 130.50418090820312
+  camera_tf_age_sec: 0.7317147128
+- index: 1
+  point_label: cal_02
+  target_plane_x_mm: 40.0
+  target_plane_y_mm: 40.0
+  fitted_plane_point_base_m:
+  - 0.2871279524022679
+  - -0.06500439053176396
+  - 0.6630742122235481
+  fitted_hit_point_base_m:
+  - 0.28799593843601534
+  - -0.06429463830683418
+  - 0.6631103294227456
+  fit_residual_mm: 1.1218076607205207
+  fitted_laser_range_m: -0.012574572349505311
+  decision_margin: 131.04513549804688
+  camera_tf_age_sec: 0.602181213
+- index: 2
+  point_label: cal_03
+  target_plane_x_mm: 40.0
+  target_plane_y_mm: -40.0
+  fitted_plane_point_base_m:
+  - 0.3336452723866696
+  - -0.005641382725176645
+  - 0.6363876567016409
+  fitted_hit_point_base_m:
+  - 0.33387475041187153
+  - -0.005000441105647319
+  - 0.6365123153992402
+  fit_residual_mm: 0.6921026763296294
+  fitted_laser_range_m: 0.013169357237762986
+  decision_margin: 124.49068450927734
+  camera_tf_age_sec: 0.6969341484
+- index: 3
+  point_label: cal_04
+  target_plane_x_mm: -40.0
+  target_plane_y_mm: -40.0
+  fitted_plane_point_base_m:
+  - 0.2800335547883815
+  - 0.047905393539669994
+  - 0.6620494276421637
+  fitted_hit_point_base_m:
+  - 0.2801650339501309
+  - 0.04766968647577599
+  - 0.6619456525529476
+  fit_residual_mm: 0.2891606112278731
+  fitted_laser_range_m: 0.034076002068686356
+  decision_margin: 129.10971069335938
+  camera_tf_age_sec: 0.609289889
+- index: 4
+  point_label: cal_05
+  target_plane_x_mm: -40.0
+  target_plane_y_mm: 40.0
+  fitted_plane_point_base_m:
+  - 0.2335162348039798
+  - -0.011457614266917326
+  - 0.6887359831640709
+  fitted_hit_point_base_m:
+  - 0.23353121214329997
+  - -0.012091825920639343
+  - 0.6884976565212739
+  fit_residual_mm: 0.6776786340713514
+  fitted_laser_range_m: 0.007325904683048258
+  decision_margin: 136.5753631591797
+  camera_tf_age_sec: 0.6073291984
+- index: 5
+  point_label: val_01
+  target_plane_x_mm: 40.0
+  target_plane_y_mm: 0.0
+  fitted_plane_point_base_m:
+  - 0.31038661239446874
+  - -0.03532288662847031
+  - 0.6497309344625944
+  fitted_hit_point_base_m:
+  - 0.30928380963821556
+  - -0.03750936883763034
+  - 0.6492048153096808
+  fit_residual_mm: 2.50473146928679
+  fitted_laser_range_m: 0.00296058511086565
+  decision_margin: 143.13653564453125
+  camera_tf_age_sec: 0.6281179133999999
+- index: 6
+  point_label: val_02
+  target_plane_x_mm: 20.0
+  target_plane_y_mm: 40.0
+  fitted_plane_point_base_m:
+  - 0.2737250230026959
+  - -0.0516176964655523
+  - 0.6694896549586788
+  fitted_hit_point_base_m:
+  - 0.27389042780720263
+  - -0.05143491539739678
+  - 0.6695227727452379
+  fit_residual_mm: 0.2487256641694783
+  fitted_laser_range_m: -0.005102959648413846
+  decision_margin: 134.1875457763672
+  camera_tf_age_sec: 1.437048521
+- index: 7
+  point_label: val_03
+  target_plane_x_mm: -20.0
+  target_plane_y_mm: 40.0
+  fitted_plane_point_base_m:
+  - 0.2469191642035518
+  - -0.024844308333128985
+  - 0.6823205404289403
+  fitted_hit_point_base_m:
+  - 0.2461232335039133
+  - -0.024745504655801
+  - 0.6825689971468131
+  fit_residual_mm: 0.8396419391244677
+  fitted_laser_range_m: 0.005017558173596173
+  decision_margin: 146.9625244140625
+  camera_tf_age_sec: 1.4720263192
+- index: 8
+  point_label: val_04
+  target_plane_x_mm: -40.0
+  target_plane_y_mm: 0.0
+  fitted_plane_point_base_m:
+  - 0.25677489479618065
+  - 0.018223889636376334
+  - 0.6753927054031174
+  fitted_hit_point_base_m:
+  - 0.25735202307138505
+  - 0.017973634905196628
+  - 0.6751462400194781
+  fit_residual_mm: 0.6756105844720588
+  fitted_laser_range_m: 0.02364869174291781
+  decision_margin: 142.8855743408203
+  camera_tf_age_sec: 1.4493363672

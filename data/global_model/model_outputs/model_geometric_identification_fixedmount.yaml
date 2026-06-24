@@ -1,0 +1,2546 @@
+metadata:
+  created_at: '2026-04-02T01:34:06+08:00'
+  mode: tcp_full_identify_fit_eval_second_pass
+  train_file: data/original_eval_data_path_removed/tcp_full_train_full_07_pnp_unflipped_full.yaml
+  grid_test_file: data/global_model/datasets/dataset_global_grid_test_pnp_unflipped.yaml
+  random_test_file: data/global_model/datasets/dataset_global_random_test_pnp_unflipped.yaml
+  urdf_file: package_root_path_removed/install/urdf_model/share/urdf_model/urdf/urdf_model.urdf
+  base_frame: base_link
+  gripper_frame: link6
+  camera_frame: camera_color_optical_frame
+  target_frame: tag36h11:0_pnp_unflipped
+  target_tag_family: null
+  target_tag_id: null
+  tcp_vis_definition:
+    name: TCP_vis
+    description: Vision-observable TCP proxy rigidly attached to link6. Its origin
+      coincides with the AprilTag origin.
+    attached_link: link6
+    origin_source: tag36h11:0 origin
+    on_joint6_rotation_axis: true
+    distance_from_link6_origin_m: 0.0371
+    board_normal_parallel_to_probe_axis: true
+    tag_family: tag36h11
+    tag_id: 0
+    tag_size_m: 0.064
+    notes:
+    - Primary evaluation TCP for the high-tier experiment redesign.
+    - Directly observable by vision; no equivalent-tip conversion required for the
+      main metric.
+    - joint6 excitation must be explicitly included in train/test data.
+  mounting_definition_file: package_root_path_removed/handeye/tcp_vis_mounting_definition_v4_empirical_runtime_baseline.yaml
+  tcp_task_definition:
+    name: TCP_task
+    description: Optional task TCP. Use only if a physical task contact point is measured
+      later.
+    status: not_enabled
+  raw_mounting_sanity:
+    mean_gripper_T_target:
+      translation:
+      - 0.1795762331085651
+      - 0.02297125369066429
+      - 0.045536718171713064
+      rotation_xyzw:
+      - -0.010534564585478962
+      - 0.6926765395689588
+      - -0.5622165285235089
+      - -0.45166448779458135
+      translation_norm_mm: 186.6785866012291
+    pose_to_mean_translation_mean_mm: 37.492078615160274
+    pose_to_mean_translation_p95_mm: 59.31344172457226
+    pose_to_mean_rotation_mean_deg: 10.94586198304678
+    pose_to_mean_rotation_p95_deg: 19.586963222369597
+    joint_axis_link6:
+    - -0.8623736063246061
+    - -0.3535514785023418
+    - -0.3623715153864902
+    expected_distance_mm: 37.1
+    axial_component_mean_mm: -179.48453403101942
+    axial_component_std_mm: 30.616722780247827
+    radial_component_mean_mm: 53.916110359657836
+    radial_component_p95_mm: 79.03853298822723
+    mounting_definition_compare:
+      observed_gripper_T_target:
+        translation:
+        - 0.1795762331085651
+        - 0.02297125369066429
+        - 0.045536718171713064
+        rotation_xyzw:
+        - -0.010534564585478962
+        - 0.6926765395689588
+        - -0.5622165285235089
+        - -0.45166448779458135
+        translation_norm_mm: 186.6785866012291
+      nominal_gripper_T_target:
+        translation:
+        - 0.15127803050123476
+        - 0.023695937246294367
+        - 0.06422570729834176
+        rotation_xyzw:
+        - 0.1958988790611538
+        - 0.8017882280133448
+        - -0.33200613347919805
+        - -0.4566521585780549
+        translation_norm_mm: 166.0466242724769
+      translation_delta_mm: 33.920373695414455
+      rotation_delta_deg: 37.74912132349486
+      translation_delta_in_nominal_frame_m:
+      - -0.02602597422211103
+      - 0.013093319322093493
+      - -0.017372547497597174
+      observed_axial_component_mm: -179.48453403101936
+      observed_radial_component_mm: 51.32442633971129
+      nominal_axial_component_mm: -162.10948124942894
+      nominal_radial_component_mm: 35.944367031930774
+      observed_minus_nominal_axial_mm: -17.375052781590405
+      observed_minus_nominal_radial_mm: 15.380059307780511
+    joint6_sign_split:
+      negative_count: 48
+      positive_count: 48
+      negative_mean_gripper_T_target:
+        translation:
+        - 0.15446819377990254
+        - 0.006947941485182661
+        - 0.04141060239734622
+        rotation_xyzw:
+        - -0.01325765119511206
+        - -0.6599473081311747
+        - 0.5535743935241495
+        - 0.507788515043
+        translation_norm_mm: 160.0735292652041
+      positive_mean_gripper_T_target:
+        translation:
+        - 0.20468427243722787
+        - 0.03899456589614592
+        - 0.04966283394607992
+        rotation_xyzw:
+        - -0.03419619834098044
+        - 0.7222505663471352
+        - -0.5681286541511142
+        - -0.3929561957301482
+        translation_norm_mm: 214.2022983726881
+      cluster_translation_delta_mm: 60.13933835178057
+      cluster_rotation_delta_deg: 16.027966067414567
+    verdict:
+      rigid_body_like: false
+      on_joint6_axis_like: false
+      mounting_definition_like: false
+      overall_like_fixed_rigid_mounting: false
+  active_joint_names:
+  - joint1
+  - joint2
+  - joint3
+  - joint4
+  - joint5
+  - joint6
+  origin_xyz_joint_names:
+  - joint2
+  - joint3
+  - joint4
+  - joint5
+  origin_rpy_joint_names: []
+  chain_joint_names:
+  - joint1
+  - joint2
+  - joint3
+  - joint4
+  - joint5
+  - joint6
+  joint_span_deg_train:
+    joint1: 37.54063391685486
+    joint2: 35.38381576538086
+    joint3: 41.94225311279297
+    joint4: 43.92438805103302
+    joint5: 8.802474975585938
+    joint6: 54.130035400390625
+  optimization:
+    max_joint_offset_deg: 25.0
+    joint_offset_prior_std_deg: 4.0
+    max_origin_xyz_delta_mm: 10.0
+    origin_xyz_prior_std_mm: 3.0
+    max_origin_rpy_delta_deg: 3.0
+    origin_rpy_prior_std_deg: 0.8
+    translation_sigma_m: 0.01
+    rotation_sigma_deg: 3.0
+    restarts: 12
+    seed: 42
+    mounting_rigid_translation_threshold_mm: 25.0
+    mounting_rigid_rotation_threshold_deg: 8.0
+    mounting_axis_radial_threshold_mm: 25.0
+    mounting_axis_distance_threshold_mm: 20.0
+    mounting_definition_translation_threshold_mm: 20.0
+    mounting_definition_rotation_threshold_deg: 10.0
+    default_train_source_weight: 1.0
+    train_source_weights: {}
+    fixed_gripper_target_mode: true
+    fixed_gripper_target_file: package_root_path_removed/handeye/tcp_vis_gripper_T_target_v4_empirical_runtime_baseline.yaml
+baseline_fit:
+  gripper_T_target:
+    translation:
+    - 0.15127803050123476
+    - 0.023695937246294367
+    - 0.06422570729834176
+    rotation_xyzw:
+    - 0.08471280030737445
+    - 0.6687071098391023
+    - -0.5620319333705223
+    - -0.4793481496642192
+  source: fixed_file
+identified_fit:
+  gripper_T_target:
+    translation:
+    - 0.15127803050123476
+    - 0.023695937246294367
+    - 0.06422570729834176
+    rotation_xyzw:
+    - 0.08471280030737445
+    - 0.6687071098391023
+    - -0.5620319333705223
+    - -0.4793481496642192
+  source: fixed_file
+  estimated_joint_offsets_rad:
+    joint1: -0.13864296103554266
+    joint2: 0.06896091360105151
+    joint3: -0.03048410766749128
+    joint4: -0.005822046927480013
+    joint5: -0.23772869294751875
+    joint6: -0.15080750832925283
+  estimated_joint_offsets_deg:
+    joint1: -7.943656526533315
+    joint2: 3.951169300706568
+    joint3: -1.7466107115696428
+    joint4: -0.3335787170717132
+    joint5: -13.620850775054283
+    joint6: -8.640633746150195
+  estimated_origin_xyz_corrections_m:
+    joint2:
+    - -0.009999999999999998
+    - 0.001128948064623236
+    - -0.004017595474766217
+    joint3:
+    - -0.009999999999999998
+    - 0.009999999999999998
+    - 0.009999999999999998
+    joint4:
+    - -0.009999999999999998
+    - 0.0009581197542690488
+    - -0.005284203305969412
+    joint5:
+    - -0.009999999999999998
+    - 0.009999999999999998
+    - 0.009999999999999691
+  estimated_origin_xyz_corrections_mm:
+    joint2:
+    - -9.999999999999998
+    - 1.1289480646232362
+    - -4.0175954747662175
+    joint3:
+    - -9.999999999999998
+    - 9.999999999999998
+    - 9.999999999999998
+    joint4:
+    - -9.999999999999998
+    - 0.9581197542690488
+    - -5.284203305969411
+    joint5:
+    - -9.999999999999998
+    - 9.999999999999998
+    - 9.999999999999691
+  estimated_origin_rpy_corrections_rad: {}
+  estimated_origin_rpy_corrections_deg: {}
+dataset_summaries:
+  train:
+    sample_count: 96
+    template_label_counts:
+      tcp6_02+tcp6_04+tcp6_03: 16
+      tcp6_01+tcp6_03+tcp6_04: 16
+      tcp6_04+tcp6_02+tcp6_05: 16
+      tcp6_03+tcp6_01+tcp6_06: 16
+      tcp6_06+tcp6_01+tcp6_03: 16
+      tcp6_05+tcp6_06+tcp6_02: 16
+    source_session_name_counts:
+      tcp_full_train_full_07_pnp_unflipped_full: 96
+    decision_margin_mean: 132.30489301681519
+    decision_margin_min: 114.46136474609375
+    camera_tf_age_mean_sec: 0.6092626911562501
+    camera_tf_age_max_sec: 1.2652669446
+  grid_test:
+    sample_count: 16
+    template_label_counts:
+      tcp6_01: 3
+      tcp6_02: 3
+      tcp6_03: 1
+      tcp6_04: 3
+      tcp6_05: 3
+      tcp6_06: 3
+    source_session_name_counts:
+      tcp_full_grid_test_08_pnp_unflipped_full: 16
+    decision_margin_mean: 106.61716747283936
+    decision_margin_min: 92.4975814819336
+    camera_tf_age_mean_sec: 0.6409154734
+    camera_tf_age_max_sec: 1.1904302756
+  random_test:
+    sample_count: 24
+    template_label_counts:
+      tcp6_02+tcp6_03: 4
+      tcp6_01+tcp6_06: 4
+      tcp6_04+tcp6_03: 4
+      tcp6_03+tcp6_06: 4
+      tcp6_06+tcp6_03: 4
+      tcp6_05+tcp6_06: 4
+    source_session_name_counts:
+      tcp_full_random_test_09_pnp_unflipped_full: 24
+    decision_margin_mean: 104.76576042175293
+    decision_margin_min: 88.07975769042969
+    camera_tf_age_mean_sec: 0.6368271582416666
+    camera_tf_age_max_sec: 1.1747642532
+evaluations:
+  train:
+    baseline:
+      sample_count: 96
+      mean_translation_error_m: 0.048150764970913855
+      median_translation_error_m: 0.04540317822988898
+      p95_translation_error_m: 0.08902664052953074
+      max_translation_error_m: 0.09276200208085876
+      mean_rotation_error_deg: 15.595520962968331
+      median_rotation_error_deg: 14.039413580597436
+      p95_rotation_error_deg: 26.93504296940627
+      max_rotation_error_deg: 27.520910311403732
+    identified:
+      sample_count: 96
+      mean_translation_error_m: 0.0266189409118404
+      median_translation_error_m: 0.019892973016213927
+      p95_translation_error_m: 0.05169819539827753
+      max_translation_error_m: 0.05313982584206842
+      mean_rotation_error_deg: 9.548761408999011
+      median_rotation_error_deg: 7.336692231214029
+      p95_rotation_error_deg: 17.243985668276707
+      max_rotation_error_deg: 17.766719152900386
+  grid_test:
+    baseline:
+      sample_count: 16
+      mean_translation_error_m: 0.044751941326552094
+      median_translation_error_m: 0.04193001385578832
+      p95_translation_error_m: 0.06473608843826872
+      max_translation_error_m: 0.07823550664877423
+      mean_rotation_error_deg: 14.163876895718582
+      median_rotation_error_deg: 12.928136754933913
+      p95_rotation_error_deg: 24.732778605421814
+      max_rotation_error_deg: 26.769514237708908
+    identified:
+      sample_count: 16
+      mean_translation_error_m: 0.02458331489954537
+      median_translation_error_m: 0.023497660879953787
+      p95_translation_error_m: 0.05283966864664813
+      max_translation_error_m: 0.06012766051268607
+      mean_rotation_error_deg: 9.585716393601768
+      median_rotation_error_deg: 8.125779177877032
+      p95_rotation_error_deg: 17.65649742330656
+      max_rotation_error_deg: 17.80408682276017
+  random_test:
+    baseline:
+      sample_count: 24
+      mean_translation_error_m: 0.04568652033168508
+      median_translation_error_m: 0.04099517966932341
+      p95_translation_error_m: 0.07521417828463937
+      max_translation_error_m: 0.07654548912668262
+      mean_rotation_error_deg: 13.419276222893615
+      median_rotation_error_deg: 13.39706353013524
+      p95_rotation_error_deg: 21.322806516392628
+      max_rotation_error_deg: 21.76212810444831
+    identified:
+      sample_count: 24
+      mean_translation_error_m: 0.02464834871889508
+      median_translation_error_m: 0.02355688104325019
+      p95_translation_error_m: 0.04562937905567404
+      max_translation_error_m: 0.047203666687629944
+      mean_rotation_error_deg: 9.081361862658646
+      median_rotation_error_deg: 8.884626324059901
+      p95_rotation_error_deg: 13.73404300372628
+      max_rotation_error_deg: 13.961892385772718
+per_sample_errors:
+  train:
+    baseline:
+    - index: 0
+      pose_label: tcpt_001
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.87
+      decision_margin: 114.46136474609375
+      camera_tf_age_sec: 0.6447395328
+      translation_error_m: 0.04599854143696337
+      rotation_error_deg: 8.101978933279359
+    - index: 1
+      pose_label: tcpt_002
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.08
+      decision_margin: 154.5801544189453
+      camera_tf_age_sec: 0.30970375499999997
+      translation_error_m: 0.050824656751370524
+      rotation_error_deg: 26.692487490602172
+    - index: 2
+      pose_label: tcpt_003
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.915
+      decision_margin: 123.68592071533203
+      camera_tf_age_sec: 0.6724391468
+      translation_error_m: 0.02980945271400418
+      rotation_error_deg: 16.667603375740953
+    - index: 3
+      pose_label: tcpt_004
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.04
+      decision_margin: 127.56785583496094
+      camera_tf_age_sec: 0.2559893406
+      translation_error_m: 0.0874303799166581
+      rotation_error_deg: 20.34650475243063
+    - index: 4
+      pose_label: tcpt_005
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.8925000000000001
+      decision_margin: 119.547119140625
+      camera_tf_age_sec: 0.554532762
+      translation_error_m: 0.02773420645525566
+      rotation_error_deg: 10.245525891819225
+    - index: 5
+      pose_label: tcpt_006
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.0
+      decision_margin: 140.5498809814453
+      camera_tf_age_sec: 0.8234189812
+      translation_error_m: 0.047476945335618075
+      rotation_error_deg: 9.341176975997907
+    - index: 6
+      pose_label: tcpt_007
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9375
+      decision_margin: 116.16160583496094
+      camera_tf_age_sec: 0.7704805577999999
+      translation_error_m: 0.041034693319760444
+      rotation_error_deg: 8.932419007816465
+    - index: 7
+      pose_label: tcpt_008
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1199999999999999
+      decision_margin: 148.9773712158203
+      camera_tf_age_sec: 0.49513819780000007
+      translation_error_m: 0.03995982553561209
+      rotation_error_deg: 26.22756988991245
+    - index: 8
+      pose_label: tcpt_009
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.88125
+      decision_margin: 125.27993774414062
+      camera_tf_age_sec: 0.39266762580000003
+      translation_error_m: 0.027495704963715232
+      rotation_error_deg: 14.082082751343462
+    - index: 9
+      pose_label: tcpt_010
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0266666666666666
+      decision_margin: 125.89126586914062
+      camera_tf_age_sec: 0.5748404812
+      translation_error_m: 0.08891403701771283
+      rotation_error_deg: 22.739617092065043
+    - index: 10
+      pose_label: tcpt_011
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.92625
+      decision_margin: 125.7204360961914
+      camera_tf_age_sec: 0.8360417424
+      translation_error_m: 0.031984854652739474
+      rotation_error_deg: 12.640097472706675
+    - index: 11
+      pose_label: tcpt_012
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9866666666666666
+      decision_margin: 134.9102783203125
+      camera_tf_age_sec: 1.2652669446
+      translation_error_m: 0.04989103740985616
+      rotation_error_deg: 6.094920767884587
+    - index: 12
+      pose_label: tcpt_013
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.90375
+      decision_margin: 116.56614685058594
+      camera_tf_age_sec: 0.2620817438
+      translation_error_m: 0.04989695954542527
+      rotation_error_deg: 8.664739038197542
+    - index: 13
+      pose_label: tcpt_014
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1066666666666667
+      decision_margin: 153.55911254882812
+      camera_tf_age_sec: 0.44262365
+      translation_error_m: 0.048260430329107956
+      rotation_error_deg: 26.926545296792522
+    - index: 14
+      pose_label: tcpt_015
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.94875
+      decision_margin: 130.05215454101562
+      camera_tf_age_sec: 0.48682326079999994
+      translation_error_m: 0.032007909787572585
+      rotation_error_deg: 17.902097404845
+    - index: 15
+      pose_label: tcpt_016
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0666666666666667
+      decision_margin: 132.34814453125
+      camera_tf_age_sec: 0.6073722858
+      translation_error_m: 0.08628583676875232
+      rotation_error_deg: 21.147992541880715
+    - index: 16
+      pose_label: tcpt_017
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.875625
+      decision_margin: 128.97679138183594
+      camera_tf_age_sec: 0.31445992159999997
+      translation_error_m: 0.027251970818874018
+      rotation_error_deg: 10.626275681763559
+    - index: 17
+      pose_label: tcpt_018
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9733333333333333
+      decision_margin: 154.7173309326172
+      camera_tf_age_sec: 0.4283727388000001
+      translation_error_m: 0.04843702489378043
+      rotation_error_deg: 9.244032342024841
+    - index: 18
+      pose_label: tcpt_019
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.920625
+      decision_margin: 124.84095001220703
+      camera_tf_age_sec: 0.6835552418
+      translation_error_m: 0.03991022210135215
+      rotation_error_deg: 8.935062069212385
+    - index: 19
+      pose_label: tcpt_020
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.0933333333333333
+      decision_margin: 164.9910888671875
+      camera_tf_age_sec: 0.3348335708
+      translation_error_m: 0.04273557598651433
+      rotation_error_deg: 26.753960472090196
+    - index: 20
+      pose_label: tcpt_021
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.8981250000000001
+      decision_margin: 135.92767333984375
+      camera_tf_age_sec: 0.28606934640000004
+      translation_error_m: 0.028651016114280087
+      rotation_error_deg: 15.053156950821803
+    - index: 21
+      pose_label: tcpt_022
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0533333333333332
+      decision_margin: 128.9906005859375
+      camera_tf_age_sec: 0.7493421144
+      translation_error_m: 0.08923673305805738
+      rotation_error_deg: 25.09410698719203
+    - index: 22
+      pose_label: tcpt_023
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.943125
+      decision_margin: 136.25582885742188
+      camera_tf_age_sec: 0.7252355842
+      translation_error_m: 0.03360200873040848
+      rotation_error_deg: 13.16838133282344
+    - index: 23
+      pose_label: tcpt_024
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.0133333333333332
+      decision_margin: 145.45663452148438
+      camera_tf_age_sec: 0.5757929841999999
+      translation_error_m: 0.05141562379695217
+      rotation_error_deg: 7.337033992101189
+    - index: 24
+      pose_label: tcpt_025
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.8868750000000001
+      decision_margin: 120.89591217041016
+      camera_tf_age_sec: 0.804263525
+      translation_error_m: 0.04921467196879789
+      rotation_error_deg: 8.383012633991894
+    - index: 25
+      pose_label: tcpt_026
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1333333333333333
+      decision_margin: 164.19505310058594
+      camera_tf_age_sec: 0.34104637560000006
+      translation_error_m: 0.048858100151105054
+      rotation_error_deg: 27.380762212127767
+    - index: 26
+      pose_label: tcpt_027
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.931875
+      decision_margin: 128.3582305908203
+      camera_tf_age_sec: 0.6697626054000001
+      translation_error_m: 0.030636375180632693
+      rotation_error_deg: 16.706248826578303
+    - index: 27
+      pose_label: tcpt_028
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0222222222222221
+      decision_margin: 128.47781372070312
+      camera_tf_age_sec: 0.6947250688
+      translation_error_m: 0.08566637523845244
+      rotation_error_deg: 18.86008522444816
+    - index: 28
+      pose_label: tcpt_029
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.909375
+      decision_margin: 128.4319610595703
+      camera_tf_age_sec: 1.0280601690000002
+      translation_error_m: 0.028427293390162634
+      rotation_error_deg: 10.694979087927141
+    - index: 29
+      pose_label: tcpt_030
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9822222222222222
+      decision_margin: 133.13040161132812
+      camera_tf_age_sec: 1.0346990724
+      translation_error_m: 0.047124780901039644
+      rotation_error_deg: 10.218509812152616
+    - index: 30
+      pose_label: tcpt_031
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.954375
+      decision_margin: 116.92487335205078
+      camera_tf_age_sec: 0.365158081
+      translation_error_m: 0.043882778058912573
+      rotation_error_deg: 9.188429422290117
+    - index: 31
+      pose_label: tcpt_032
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1022222222222222
+      decision_margin: 153.86529541015625
+      camera_tf_age_sec: 0.4314158142
+      translation_error_m: 0.044807815022814584
+      rotation_error_deg: 27.015414163286398
+    - index: 32
+      pose_label: tcpt_033
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.8728125
+      decision_margin: 126.4282455444336
+      camera_tf_age_sec: 0.6729520177999999
+      translation_error_m: 0.027340994620322752
+      rotation_error_deg: 14.305934362142118
+    - index: 33
+      pose_label: tcpt_034
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0622222222222222
+      decision_margin: 122.14392852783203
+      camera_tf_age_sec: 0.8883531233999999
+      translation_error_m: 0.0925860486526124
+      rotation_error_deg: 24.021461254357853
+    - index: 34
+      pose_label: tcpt_035
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.9178125
+      decision_margin: 128.77371215820312
+      camera_tf_age_sec: 1.2491188897999999
+      translation_error_m: 0.03259890609302958
+      rotation_error_deg: 13.416433014366461
+    - index: 35
+      pose_label: tcpt_036
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9688888888888888
+      decision_margin: 139.3382568359375
+      camera_tf_age_sec: 0.6822954834
+      translation_error_m: 0.05109906075963795
+      rotation_error_deg: 5.883266897501895
+    - index: 36
+      pose_label: tcpt_037
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.8953125000000001
+      decision_margin: 118.250732421875
+      camera_tf_age_sec: 1.038129951
+      translation_error_m: 0.04840687068061796
+      rotation_error_deg: 8.53040375180998
+    - index: 37
+      pose_label: tcpt_038
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.0888888888888888
+      decision_margin: 156.18399047851562
+      camera_tf_age_sec: 0.34575751239999997
+      translation_error_m: 0.046354933857707836
+      rotation_error_deg: 26.663489909454206
+    - index: 38
+      pose_label: tcpt_039
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.9403125
+      decision_margin: 124.2424087524414
+      camera_tf_age_sec: 0.2847445528
+      translation_error_m: 0.03143949639445287
+      rotation_error_deg: 17.444809597972974
+    - index: 39
+      pose_label: tcpt_040
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0488888888888888
+      decision_margin: 129.96282958984375
+      camera_tf_age_sec: 0.9304241548000001
+      translation_error_m: 0.08682276132847924
+      rotation_error_deg: 20.962982774314916
+    - index: 40
+      pose_label: tcpt_041
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.8840625
+      decision_margin: 123.78407287597656
+      camera_tf_age_sec: 0.9177700822
+      translation_error_m: 0.028237139613793753
+      rotation_error_deg: 10.749995941986317
+    - index: 41
+      pose_label: tcpt_042
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.008888888888889
+      decision_margin: 144.64857482910156
+      camera_tf_age_sec: 0.401030436
+      translation_error_m: 0.04688238075392358
+      rotation_error_deg: 9.528306717343492
+    - index: 42
+      pose_label: tcpt_043
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9290625
+      decision_margin: 118.22835540771484
+      camera_tf_age_sec: 0.5713222227999999
+      translation_error_m: 0.0400391660831003
+      rotation_error_deg: 9.0351721030618
+    - index: 43
+      pose_label: tcpt_044
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1288888888888888
+      decision_margin: 156.4081268310547
+      camera_tf_age_sec: 0.5680869362000001
+      translation_error_m: 0.04058099161824537
+      rotation_error_deg: 26.456423141899776
+    - index: 44
+      pose_label: tcpt_045
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.9065625
+      decision_margin: 128.03176879882812
+      camera_tf_age_sec: 0.8180059360000002
+      translation_error_m: 0.028542440493553943
+      rotation_error_deg: 14.187845923332201
+    - index: 45
+      pose_label: tcpt_046
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0355555555555556
+      decision_margin: 127.1200942993164
+      camera_tf_age_sec: 0.627967747
+      translation_error_m: 0.08879734731201246
+      rotation_error_deg: 23.86133919715962
+    - index: 46
+      pose_label: tcpt_047
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.9515625000000001
+      decision_margin: 130.12904357910156
+      camera_tf_age_sec: 0.4839268948
+      translation_error_m: 0.0335496684841977
+      rotation_error_deg: 13.052838851736201
+    - index: 47
+      pose_label: tcpt_048
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9955555555555555
+      decision_margin: 140.6600799560547
+      camera_tf_age_sec: 0.8938103575999999
+      translation_error_m: 0.052109535407959366
+      rotation_error_deg: 6.904913276025729
+    - index: 48
+      pose_label: tcpt_049
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.8784375
+      decision_margin: 120.41619110107422
+      camera_tf_age_sec: 0.680641063
+      translation_error_m: 0.05045499695262953
+      rotation_error_deg: 8.354502684164364
+    - index: 49
+      pose_label: tcpt_050
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1155555555555554
+      decision_margin: 157.52423095703125
+      camera_tf_age_sec: 0.6325647740000001
+      translation_error_m: 0.04886027655258109
+      rotation_error_deg: 26.96053598724751
+    - index: 50
+      pose_label: tcpt_051
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.9234375
+      decision_margin: 124.20684814453125
+      camera_tf_age_sec: 0.3638088324
+      translation_error_m: 0.030238389603642255
+      rotation_error_deg: 16.566581432922014
+    - index: 51
+      pose_label: tcpt_052
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0755555555555556
+      decision_margin: 125.82162475585938
+      camera_tf_age_sec: 0.7659127394
+      translation_error_m: 0.08853464965790878
+      rotation_error_deg: 22.845731947642864
+    - index: 52
+      pose_label: tcpt_053
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.9009375000000001
+      decision_margin: 121.20934295654297
+      camera_tf_age_sec: 0.5771006882
+      translation_error_m: 0.028175970688304623
+      rotation_error_deg: 10.83391637139884
+    - index: 53
+      pose_label: tcpt_054
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9644444444444444
+      decision_margin: 139.16769409179688
+      camera_tf_age_sec: 0.27184241880000004
+      translation_error_m: 0.04804517809605098
+      rotation_error_deg: 9.407318487122883
+    - index: 54
+      pose_label: tcpt_055
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9459375
+      decision_margin: 117.91905212402344
+      camera_tf_age_sec: 0.5644338783999999
+      translation_error_m: 0.039292750363843706
+      rotation_error_deg: 9.3593587997744
+    - index: 55
+      pose_label: tcpt_056
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.0844444444444443
+      decision_margin: 146.10800170898438
+      camera_tf_age_sec: 0.583537362
+      translation_error_m: 0.04288060559558505
+      rotation_error_deg: 26.521393795596232
+    - index: 56
+      pose_label: tcpt_057
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.8896875
+      decision_margin: 131.15293884277344
+      camera_tf_age_sec: 0.7918980096
+      translation_error_m: 0.02807470279391319
+      rotation_error_deg: 14.601879515196165
+    - index: 57
+      pose_label: tcpt_058
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0444444444444443
+      decision_margin: 117.16150665283203
+      camera_tf_age_sec: 0.6175408769999999
+      translation_error_m: 0.09276200208085876
+      rotation_error_deg: 23.690387388397472
+    - index: 58
+      pose_label: tcpt_059
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.9346875
+      decision_margin: 129.56375122070312
+      camera_tf_age_sec: 0.39336149880000004
+      translation_error_m: 0.03361537985338844
+      rotation_error_deg: 13.318018137480163
+    - index: 59
+      pose_label: tcpt_060
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.0044444444444445
+      decision_margin: 142.4833221435547
+      camera_tf_age_sec: 0.663214991
+      translation_error_m: 0.050726527471500873
+      rotation_error_deg: 6.708171081679669
+    - index: 60
+      pose_label: tcpt_061
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9121875
+      decision_margin: 116.34854888916016
+      camera_tf_age_sec: 0.5482766708
+      translation_error_m: 0.046894967324460454
+      rotation_error_deg: 8.640164519016956
+    - index: 61
+      pose_label: tcpt_062
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1244444444444444
+      decision_margin: 159.427001953125
+      camera_tf_age_sec: 0.7013578748
+      translation_error_m: 0.05030320685352026
+      rotation_error_deg: 27.246555799427405
+    - index: 62
+      pose_label: tcpt_063
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.9571875000000001
+      decision_margin: 123.39276123046875
+      camera_tf_age_sec: 1.0679115624000002
+      translation_error_m: 0.03209425066495179
+      rotation_error_deg: 17.51541067374902
+    - index: 63
+      pose_label: tcpt_064
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.031111111111111
+      decision_margin: 131.40536499023438
+      camera_tf_age_sec: 0.345348931
+      translation_error_m: 0.08528298335243652
+      rotation_error_deg: 19.600219627804886
+    - index: 64
+      pose_label: tcpt_065
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.87140625
+      decision_margin: 118.73487854003906
+      camera_tf_age_sec: 0.3812127114
+      translation_error_m: 0.026679249676699896
+      rotation_error_deg: 9.962352598511282
+    - index: 65
+      pose_label: tcpt_066
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.991111111111111
+      decision_margin: 144.55662536621094
+      camera_tf_age_sec: 0.4846179936
+      translation_error_m: 0.04781558395869485
+      rotation_error_deg: 8.454570252005695
+    - index: 66
+      pose_label: tcpt_067
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9164062500000001
+      decision_margin: 117.51593017578125
+      camera_tf_age_sec: 1.0290381424
+      translation_error_m: 0.04250583896242834
+      rotation_error_deg: 8.672350883320759
+    - index: 67
+      pose_label: tcpt_068
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1111111111111112
+      decision_margin: 152.5407257080078
+      camera_tf_age_sec: 0.8295410612000002
+      translation_error_m: 0.041630004169271324
+      rotation_error_deg: 26.63901326295475
+    - index: 68
+      pose_label: tcpt_069
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.89390625
+      decision_margin: 128.9644317626953
+      camera_tf_age_sec: 0.43402571539999996
+      translation_error_m: 0.028218551902246425
+      rotation_error_deg: 14.368269753231756
+    - index: 69
+      pose_label: tcpt_070
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0711111111111111
+      decision_margin: 114.95513916015625
+      camera_tf_age_sec: 0.397071661
+      translation_error_m: 0.09232007466568798
+      rotation_error_deg: 25.103477952229944
+    - index: 70
+      pose_label: tcpt_071
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.93890625
+      decision_margin: 127.88099670410156
+      camera_tf_age_sec: 0.7543996456000001
+      translation_error_m: 0.032260707937789644
+      rotation_error_deg: 12.713797020387958
+    - index: 71
+      pose_label: tcpt_072
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9777777777777777
+      decision_margin: 135.10720825195312
+      camera_tf_age_sec: 0.43933088839999995
+      translation_error_m: 0.0505633118910941
+      rotation_error_deg: 5.631892375295595
+    - index: 72
+      pose_label: tcpt_073
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.88265625
+      decision_margin: 117.63776397705078
+      camera_tf_age_sec: 0.9635676637999999
+      translation_error_m: 0.04896961615473483
+      rotation_error_deg: 8.416372476094809
+    - index: 73
+      pose_label: tcpt_074
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.0977777777777777
+      decision_margin: 155.73904418945312
+      camera_tf_age_sec: 0.6791062797999999
+      translation_error_m: 0.04714515298047587
+      rotation_error_deg: 26.923060395271037
+    - index: 74
+      pose_label: tcpt_075
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.9276562500000001
+      decision_margin: 122.67292022705078
+      camera_tf_age_sec: 0.6902439142000001
+      translation_error_m: 0.031197195037021765
+      rotation_error_deg: 17.467336862476003
+    - index: 75
+      pose_label: tcpt_076
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0577777777777777
+      decision_margin: 126.54647827148438
+      camera_tf_age_sec: 0.3352657484
+      translation_error_m: 0.08713032236400388
+      rotation_error_deg: 21.263105399858564
+    - index: 76
+      pose_label: tcpt_077
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.90515625
+      decision_margin: 124.24990844726562
+      camera_tf_age_sec: 0.6705369762
+      translation_error_m: 0.029067766114866216
+      rotation_error_deg: 10.836770686174786
+    - index: 77
+      pose_label: tcpt_078
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.0177777777777777
+      decision_margin: 148.59051513671875
+      camera_tf_age_sec: 0.4601987858
+      translation_error_m: 0.04823524116955705
+      rotation_error_deg: 10.496592894313801
+    - index: 78
+      pose_label: tcpt_079
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.95015625
+      decision_margin: 127.29832458496094
+      camera_tf_age_sec: 0.6950479832
+      translation_error_m: 0.039354991386170615
+      rotation_error_deg: 9.449237476990433
+    - index: 79
+      pose_label: tcpt_080
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1377777777777778
+      decision_margin: 152.8626251220703
+      camera_tf_age_sec: 0.45169284899999995
+      translation_error_m: 0.04415946752529703
+      rotation_error_deg: 27.520910311403732
+    - index: 80
+      pose_label: tcpt_081
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.87703125
+      decision_margin: 123.01551055908203
+      camera_tf_age_sec: 0.6838884185999999
+      translation_error_m: 0.02781363851808003
+      rotation_error_deg: 14.47136916950115
+    - index: 81
+      pose_label: tcpt_082
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0207407407407407
+      decision_margin: 119.49954986572266
+      camera_tf_age_sec: 0.5411724903999999
+      translation_error_m: 0.08818347898564115
+      rotation_error_deg: 24.15634154161141
+    - index: 82
+      pose_label: tcpt_083
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.9220312500000001
+      decision_margin: 125.91248321533203
+      camera_tf_age_sec: 0.3077805536
+      translation_error_m: 0.032364162277322264
+      rotation_error_deg: 12.997163218203793
+    - index: 83
+      pose_label: tcpt_084
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9807407407407407
+      decision_margin: 135.6617889404297
+      camera_tf_age_sec: 0.2929891548
+      translation_error_m: 0.05178834619179272
+      rotation_error_deg: 6.265044502352702
+    - index: 84
+      pose_label: tcpt_085
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.89953125
+      decision_margin: 118.28749084472656
+      camera_tf_age_sec: 0.8418379262
+      translation_error_m: 0.05150394416566104
+      rotation_error_deg: 8.618441560439484
+    - index: 85
+      pose_label: tcpt_086
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1007407407407408
+      decision_margin: 153.41946411132812
+      camera_tf_age_sec: 0.6778359988
+      translation_error_m: 0.0509438789466285
+      rotation_error_deg: 26.830078214895547
+    - index: 86
+      pose_label: tcpt_087
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.94453125
+      decision_margin: 122.99595642089844
+      camera_tf_age_sec: 0.5229571616
+      translation_error_m: 0.03143518409542216
+      rotation_error_deg: 17.141966674785685
+    - index: 87
+      pose_label: tcpt_088
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0607407407407408
+      decision_margin: 123.64954376220703
+      camera_tf_age_sec: 0.4334780584
+      translation_error_m: 0.08895660968668853
+      rotation_error_deg: 20.473864444858663
+    - index: 88
+      pose_label: tcpt_089
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.88828125
+      decision_margin: 119.07548522949219
+      camera_tf_age_sec: 0.3204514434
+      translation_error_m: 0.027360703871526282
+      rotation_error_deg: 10.448193406671272
+    - index: 89
+      pose_label: tcpt_090
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9674074074074074
+      decision_margin: 144.09396362304688
+      camera_tf_age_sec: 0.8016696156
+      translation_error_m: 0.04727982601791305
+      rotation_error_deg: 9.469880797039146
+    - index: 90
+      pose_label: tcpt_091
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9332812500000001
+      decision_margin: 116.40593719482422
+      camera_tf_age_sec: 0.46600955200000005
+      translation_error_m: 0.042660565002486314
+      rotation_error_deg: 8.871261641219
+    - index: 91
+      pose_label: tcpt_092
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.0874074074074074
+      decision_margin: 149.9737091064453
+      camera_tf_age_sec: 0.43612753280000005
+      translation_error_m: 0.04337423858271297
+      rotation_error_deg: 26.80535468290896
+    - index: 92
+      pose_label: tcpt_093
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.91078125
+      decision_margin: 131.9346160888672
+      camera_tf_age_sec: 0.37964012599999997
+      translation_error_m: 0.028818288657814627
+      rotation_error_deg: 14.668849750122604
+    - index: 93
+      pose_label: tcpt_094
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0474074074074073
+      decision_margin: 120.6020736694336
+      camera_tf_age_sec: 1.0562794690000001
+      translation_error_m: 0.0906201649380758
+      rotation_error_deg: 22.99577913687612
+    - index: 94
+      pose_label: tcpt_095
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.95578125
+      decision_margin: 133.75042724609375
+      camera_tf_age_sec: 0.3608878534
+      translation_error_m: 0.0351740626512259
+      rotation_error_deg: 13.99674440985141
+    - index: 95
+      pose_label: tcpt_096
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.0074074074074073
+      decision_margin: 145.20062255859375
+      camera_tf_age_sec: 0.8679142854
+      translation_error_m: 0.050454851311214334
+      rotation_error_deg: 6.4519958358690666
+    identified:
+    - index: 0
+      pose_label: tcpt_001
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.87
+      decision_margin: 114.46136474609375
+      camera_tf_age_sec: 0.6447395328
+      translation_error_m: 0.014121679881975433
+      rotation_error_deg: 16.37082074978227
+    - index: 1
+      pose_label: tcpt_002
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.08
+      decision_margin: 154.5801544189453
+      camera_tf_age_sec: 0.30970375499999997
+      translation_error_m: 0.016358289511488745
+      rotation_error_deg: 14.969849880181135
+    - index: 2
+      pose_label: tcpt_003
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.915
+      decision_margin: 123.68592071533203
+      camera_tf_age_sec: 0.6724391468
+      translation_error_m: 0.008288732707918104
+      rotation_error_deg: 9.237777849170799
+    - index: 3
+      pose_label: tcpt_004
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.04
+      decision_margin: 127.56785583496094
+      camera_tf_age_sec: 0.2559893406
+      translation_error_m: 0.04495808643188829
+      rotation_error_deg: 3.773126429602341
+    - index: 4
+      pose_label: tcpt_005
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.8925000000000001
+      decision_margin: 119.547119140625
+      camera_tf_age_sec: 0.554532762
+      translation_error_m: 0.04596961414924998
+      rotation_error_deg: 2.629542930880993
+    - index: 5
+      pose_label: tcpt_006
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.0
+      decision_margin: 140.5498809814453
+      camera_tf_age_sec: 0.8234189812
+      translation_error_m: 0.021828800450095314
+      rotation_error_deg: 4.891567122829201
+    - index: 6
+      pose_label: tcpt_007
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9375
+      decision_margin: 116.16160583496094
+      camera_tf_age_sec: 0.7704805577999999
+      translation_error_m: 0.014852729976049665
+      rotation_error_deg: 16.7557943473921
+    - index: 7
+      pose_label: tcpt_008
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1199999999999999
+      decision_margin: 148.9773712158203
+      camera_tf_age_sec: 0.49513819780000007
+      translation_error_m: 0.018498265996084774
+      rotation_error_deg: 17.36854436335127
+    - index: 8
+      pose_label: tcpt_009
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.88125
+      decision_margin: 125.27993774414062
+      camera_tf_age_sec: 0.39266762580000003
+      translation_error_m: 0.008848653565651635
+      rotation_error_deg: 5.79455118597937
+    - index: 9
+      pose_label: tcpt_010
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0266666666666666
+      decision_margin: 125.89126586914062
+      camera_tf_age_sec: 0.5748404812
+      translation_error_m: 0.047566544237812404
+      rotation_error_deg: 5.884570450223944
+    - index: 10
+      pose_label: tcpt_011
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.92625
+      decision_margin: 125.7204360961914
+      camera_tf_age_sec: 0.8360417424
+      translation_error_m: 0.05056137328642879
+      rotation_error_deg: 4.865185553641409
+    - index: 11
+      pose_label: tcpt_012
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9866666666666666
+      decision_margin: 134.9102783203125
+      camera_tf_age_sec: 1.2652669446
+      translation_error_m: 0.024097380115250134
+      rotation_error_deg: 7.68534054615753
+    - index: 12
+      pose_label: tcpt_013
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.90375
+      decision_margin: 116.56614685058594
+      camera_tf_age_sec: 0.2620817438
+      translation_error_m: 0.015502351410008063
+      rotation_error_deg: 17.038743763606167
+    - index: 13
+      pose_label: tcpt_014
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1066666666666667
+      decision_margin: 153.55911254882812
+      camera_tf_age_sec: 0.44262365
+      translation_error_m: 0.01677410766256916
+      rotation_error_deg: 15.9480487137201
+    - index: 14
+      pose_label: tcpt_015
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.94875
+      decision_margin: 130.05215454101562
+      camera_tf_age_sec: 0.48682326079999994
+      translation_error_m: 0.008624866948755916
+      rotation_error_deg: 10.788959038916602
+    - index: 15
+      pose_label: tcpt_016
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0666666666666667
+      decision_margin: 132.34814453125
+      camera_tf_age_sec: 0.6073722858
+      translation_error_m: 0.043260923960736546
+      rotation_error_deg: 4.16628030835588
+    - index: 16
+      pose_label: tcpt_017
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.875625
+      decision_margin: 128.97679138183594
+      camera_tf_age_sec: 0.31445992159999997
+      translation_error_m: 0.04516709987943244
+      rotation_error_deg: 2.5779224223461528
+    - index: 17
+      pose_label: tcpt_018
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9733333333333333
+      decision_margin: 154.7173309326172
+      camera_tf_age_sec: 0.4283727388000001
+      translation_error_m: 0.022868530729790296
+      rotation_error_deg: 4.993306012506651
+    - index: 18
+      pose_label: tcpt_019
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.920625
+      decision_margin: 124.84095001220703
+      camera_tf_age_sec: 0.6835552418
+      translation_error_m: 0.015095409418661604
+      rotation_error_deg: 16.772999072416134
+    - index: 19
+      pose_label: tcpt_020
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.0933333333333333
+      decision_margin: 164.9910888671875
+      camera_tf_age_sec: 0.3348335708
+      translation_error_m: 0.016778620677108856
+      rotation_error_deg: 17.24219417801822
+    - index: 20
+      pose_label: tcpt_021
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.8981250000000001
+      decision_margin: 135.92767333984375
+      camera_tf_age_sec: 0.28606934640000004
+      translation_error_m: 0.007769466556891429
+      rotation_error_deg: 6.980805922217057
+    - index: 21
+      pose_label: tcpt_022
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0533333333333332
+      decision_margin: 128.9906005859375
+      camera_tf_age_sec: 0.7493421144
+      translation_error_m: 0.04892895573861835
+      rotation_error_deg: 8.012540979290483
+    - index: 22
+      pose_label: tcpt_023
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.943125
+      decision_margin: 136.25582885742188
+      camera_tf_age_sec: 0.7252355842
+      translation_error_m: 0.05182206111631711
+      rotation_error_deg: 5.759699666276975
+    - index: 23
+      pose_label: tcpt_024
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.0133333333333332
+      decision_margin: 145.45663452148438
+      camera_tf_age_sec: 0.5757929841999999
+      translation_error_m: 0.02596169411417218
+      rotation_error_deg: 6.994872712922322
+    - index: 24
+      pose_label: tcpt_025
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.8868750000000001
+      decision_margin: 120.89591217041016
+      camera_tf_age_sec: 0.804263525
+      translation_error_m: 0.015160051617802607
+      rotation_error_deg: 16.7727641335786
+    - index: 25
+      pose_label: tcpt_026
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1333333333333333
+      decision_margin: 164.19505310058594
+      camera_tf_age_sec: 0.34104637560000006
+      translation_error_m: 0.016693832752680333
+      rotation_error_deg: 16.279255586242765
+    - index: 26
+      pose_label: tcpt_027
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.931875
+      decision_margin: 128.3582305908203
+      camera_tf_age_sec: 0.6697626054000001
+      translation_error_m: 0.008026031414754295
+      rotation_error_deg: 9.4305787437859
+    - index: 27
+      pose_label: tcpt_028
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0222222222222221
+      decision_margin: 128.47781372070312
+      camera_tf_age_sec: 0.6947250688
+      translation_error_m: 0.04285566699921204
+      rotation_error_deg: 2.6143616785218273
+    - index: 28
+      pose_label: tcpt_029
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.909375
+      decision_margin: 128.4319610595703
+      camera_tf_age_sec: 1.0280601690000002
+      translation_error_m: 0.04697159286001092
+      rotation_error_deg: 2.650237151479805
+    - index: 29
+      pose_label: tcpt_030
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9822222222222222
+      decision_margin: 133.13040161132812
+      camera_tf_age_sec: 1.0346990724
+      translation_error_m: 0.021260269577504185
+      rotation_error_deg: 4.260427150675839
+    - index: 30
+      pose_label: tcpt_031
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.954375
+      decision_margin: 116.92487335205078
+      camera_tf_age_sec: 0.365158081
+      translation_error_m: 0.014796773232801954
+      rotation_error_deg: 17.028356201123074
+    - index: 31
+      pose_label: tcpt_032
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1022222222222222
+      decision_margin: 153.86529541015625
+      camera_tf_age_sec: 0.4314158142
+      translation_error_m: 0.017093675043210382
+      rotation_error_deg: 17.070237383708175
+    - index: 32
+      pose_label: tcpt_033
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.8728125
+      decision_margin: 126.4282455444336
+      camera_tf_age_sec: 0.6729520177999999
+      translation_error_m: 0.00849169019895927
+      rotation_error_deg: 5.841740527460308
+    - index: 33
+      pose_label: tcpt_034
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0622222222222222
+      decision_margin: 122.14392852783203
+      camera_tf_age_sec: 0.8883531233999999
+      translation_error_m: 0.05168890296105449
+      rotation_error_deg: 7.237903803098247
+    - index: 34
+      pose_label: tcpt_035
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.9178125
+      decision_margin: 128.77371215820312
+      camera_tf_age_sec: 1.2491188897999999
+      translation_error_m: 0.05041550505018624
+      rotation_error_deg: 5.781581513868099
+    - index: 35
+      pose_label: tcpt_036
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9688888888888888
+      decision_margin: 139.3382568359375
+      camera_tf_age_sec: 0.6822954834
+      translation_error_m: 0.02513593200683703
+      rotation_error_deg: 8.05927996348519
+    - index: 36
+      pose_label: tcpt_037
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.8953125000000001
+      decision_margin: 118.250732421875
+      camera_tf_age_sec: 1.038129951
+      translation_error_m: 0.014884720453966802
+      rotation_error_deg: 16.801256222089656
+    - index: 37
+      pose_label: tcpt_038
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.0888888888888888
+      decision_margin: 156.18399047851562
+      camera_tf_age_sec: 0.34575751239999997
+      translation_error_m: 0.017155441611641467
+      rotation_error_deg: 16.27659369718193
+    - index: 38
+      pose_label: tcpt_039
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.9403125
+      decision_margin: 124.2424087524414
+      camera_tf_age_sec: 0.2847445528
+      translation_error_m: 0.008455037366437006
+      rotation_error_deg: 10.285589494297497
+    - index: 39
+      pose_label: tcpt_040
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0488888888888888
+      decision_margin: 129.96282958984375
+      camera_tf_age_sec: 0.9304241548000001
+      translation_error_m: 0.044183832634001496
+      rotation_error_deg: 4.0922097142389475
+    - index: 40
+      pose_label: tcpt_041
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.8840625
+      decision_margin: 123.78407287597656
+      camera_tf_age_sec: 0.9177700822
+      translation_error_m: 0.046325146607584654
+      rotation_error_deg: 3.053934637356346
+    - index: 41
+      pose_label: tcpt_042
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.008888888888889
+      decision_margin: 144.64857482910156
+      camera_tf_age_sec: 0.401030436
+      translation_error_m: 0.02126081571279581
+      rotation_error_deg: 4.734778451338146
+    - index: 42
+      pose_label: tcpt_043
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9290625
+      decision_margin: 118.22835540771484
+      camera_tf_age_sec: 0.5713222227999999
+      translation_error_m: 0.015045220195508713
+      rotation_error_deg: 16.857201927486642
+    - index: 43
+      pose_label: tcpt_044
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1288888888888888
+      decision_margin: 156.4081268310547
+      camera_tf_age_sec: 0.5680869362000001
+      translation_error_m: 0.01852567645492367
+      rotation_error_deg: 17.507320760941784
+    - index: 44
+      pose_label: tcpt_045
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.9065625
+      decision_margin: 128.03176879882812
+      camera_tf_age_sec: 0.8180059360000002
+      translation_error_m: 0.00896951993177945
+      rotation_error_deg: 5.957759759429201
+    - index: 45
+      pose_label: tcpt_046
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0355555555555556
+      decision_margin: 127.1200942993164
+      camera_tf_age_sec: 0.627967747
+      translation_error_m: 0.04755961458775572
+      rotation_error_deg: 6.736631884659533
+    - index: 46
+      pose_label: tcpt_047
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.9515625000000001
+      decision_margin: 130.12904357910156
+      camera_tf_age_sec: 0.4839268948
+      translation_error_m: 0.0522142463682618
+      rotation_error_deg: 5.413419139562482
+    - index: 47
+      pose_label: tcpt_048
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9955555555555555
+      decision_margin: 140.6600799560547
+      camera_tf_age_sec: 0.8938103575999999
+      translation_error_m: 0.026580376782253994
+      rotation_error_deg: 7.475841075298207
+    - index: 48
+      pose_label: tcpt_049
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.8784375
+      decision_margin: 120.41619110107422
+      camera_tf_age_sec: 0.680641063
+      translation_error_m: 0.015717262790646266
+      rotation_error_deg: 16.807340180308447
+    - index: 49
+      pose_label: tcpt_050
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1155555555555554
+      decision_margin: 157.52423095703125
+      camera_tf_age_sec: 0.6325647740000001
+      translation_error_m: 0.016456448123090855
+      rotation_error_deg: 15.797720707802549
+    - index: 50
+      pose_label: tcpt_051
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.9234375
+      decision_margin: 124.20684814453125
+      camera_tf_age_sec: 0.3638088324
+      translation_error_m: 0.007045097334390158
+      rotation_error_deg: 8.93334146088937
+    - index: 51
+      pose_label: tcpt_052
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0755555555555556
+      decision_margin: 125.82162475585938
+      camera_tf_age_sec: 0.7659127394
+      translation_error_m: 0.04621308095404344
+      rotation_error_deg: 5.661641163179402
+    - index: 52
+      pose_label: tcpt_053
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.9009375000000001
+      decision_margin: 121.20934295654297
+      camera_tf_age_sec: 0.5771006882
+      translation_error_m: 0.04649438389695123
+      rotation_error_deg: 2.5370121790489346
+    - index: 53
+      pose_label: tcpt_054
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9644444444444444
+      decision_margin: 139.16769409179688
+      camera_tf_age_sec: 0.27184241880000004
+      translation_error_m: 0.02219930909368068
+      rotation_error_deg: 4.8407830051782845
+    - index: 54
+      pose_label: tcpt_055
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9459375
+      decision_margin: 117.91905212402344
+      camera_tf_age_sec: 0.5644338783999999
+      translation_error_m: 0.015575117142467152
+      rotation_error_deg: 17.17286270706555
+    - index: 55
+      pose_label: tcpt_056
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.0844444444444443
+      decision_margin: 146.10800170898438
+      camera_tf_age_sec: 0.583537362
+      translation_error_m: 0.016811595911604613
+      rotation_error_deg: 17.073317737186354
+    - index: 56
+      pose_label: tcpt_057
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.8896875
+      decision_margin: 131.15293884277344
+      camera_tf_age_sec: 0.7918980096
+      translation_error_m: 0.008303277629475666
+      rotation_error_deg: 6.407161486489261
+    - index: 57
+      pose_label: tcpt_058
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0444444444444443
+      decision_margin: 117.16150665283203
+      camera_tf_age_sec: 0.6175408769999999
+      translation_error_m: 0.0521596948241665
+      rotation_error_deg: 7.217352152640739
+    - index: 58
+      pose_label: tcpt_059
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.9346875
+      decision_margin: 129.56375122070312
+      camera_tf_age_sec: 0.39336149880000004
+      translation_error_m: 0.051726072709946655
+      rotation_error_deg: 5.935472665959016
+    - index: 59
+      pose_label: tcpt_060
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.0044444444444445
+      decision_margin: 142.4833221435547
+      camera_tf_age_sec: 0.663214991
+      translation_error_m: 0.02518269765900619
+      rotation_error_deg: 7.268863636397505
+    - index: 60
+      pose_label: tcpt_061
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9121875
+      decision_margin: 116.34854888916016
+      camera_tf_age_sec: 0.5482766708
+      translation_error_m: 0.014503640426338886
+      rotation_error_deg: 16.83174000827253
+    - index: 61
+      pose_label: tcpt_062
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1244444444444444
+      decision_margin: 159.427001953125
+      camera_tf_age_sec: 0.7013578748
+      translation_error_m: 0.016518081037151133
+      rotation_error_deg: 15.76804888769841
+    - index: 62
+      pose_label: tcpt_063
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.9571875000000001
+      decision_margin: 123.39276123046875
+      camera_tf_age_sec: 1.0679115624000002
+      translation_error_m: 0.00851186031898859
+      rotation_error_deg: 10.512550246188228
+    - index: 63
+      pose_label: tcpt_064
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.031111111111111
+      decision_margin: 131.40536499023438
+      camera_tf_age_sec: 0.345348931
+      translation_error_m: 0.04239606389608295
+      rotation_error_deg: 3.019366219776707
+    - index: 64
+      pose_label: tcpt_065
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.87140625
+      decision_margin: 118.73487854003906
+      camera_tf_age_sec: 0.3812127114
+      translation_error_m: 0.0441917998919547
+      rotation_error_deg: 2.4206837097739937
+    - index: 65
+      pose_label: tcpt_066
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.991111111111111
+      decision_margin: 144.55662536621094
+      camera_tf_age_sec: 0.4846179936
+      translation_error_m: 0.022478162508051812
+      rotation_error_deg: 5.540155541507555
+    - index: 66
+      pose_label: tcpt_067
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9164062500000001
+      decision_margin: 117.51593017578125
+      camera_tf_age_sec: 1.0290381424
+      translation_error_m: 0.014578419796281836
+      rotation_error_deg: 16.51155180260644
+    - index: 67
+      pose_label: tcpt_068
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1111111111111112
+      decision_margin: 152.5407257080078
+      camera_tf_age_sec: 0.8295410612000002
+      translation_error_m: 0.01744767216083871
+      rotation_error_deg: 17.420188697345605
+    - index: 68
+      pose_label: tcpt_069
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.89390625
+      decision_margin: 128.9644317626953
+      camera_tf_age_sec: 0.43402571539999996
+      translation_error_m: 0.00851719598690266
+      rotation_error_deg: 5.991580139068832
+    - index: 69
+      pose_label: tcpt_070
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0711111111111111
+      decision_margin: 114.95513916015625
+      camera_tf_age_sec: 0.397071661
+      translation_error_m: 0.05164850929682727
+      rotation_error_deg: 8.059656036328555
+    - index: 70
+      pose_label: tcpt_071
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.93890625
+      decision_margin: 127.88099670410156
+      camera_tf_age_sec: 0.7543996456000001
+      translation_error_m: 0.05092690491229846
+      rotation_error_deg: 4.845870493382336
+    - index: 71
+      pose_label: tcpt_072
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9777777777777777
+      decision_margin: 135.10720825195312
+      camera_tf_age_sec: 0.43933088839999995
+      translation_error_m: 0.024610808739376162
+      rotation_error_deg: 8.023131083734903
+    - index: 72
+      pose_label: tcpt_073
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.88265625
+      decision_margin: 117.63776397705078
+      camera_tf_age_sec: 0.9635676637999999
+      translation_error_m: 0.015129791405474548
+      rotation_error_deg: 16.785534474380306
+    - index: 73
+      pose_label: tcpt_074
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.0977777777777777
+      decision_margin: 155.73904418945312
+      camera_tf_age_sec: 0.6791062797999999
+      translation_error_m: 0.01722419055442998
+      rotation_error_deg: 16.33000071995342
+    - index: 74
+      pose_label: tcpt_075
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.9276562500000001
+      decision_margin: 122.67292022705078
+      camera_tf_age_sec: 0.6902439142000001
+      translation_error_m: 0.00831662752837497
+      rotation_error_deg: 10.186144984623096
+    - index: 75
+      pose_label: tcpt_076
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0577777777777777
+      decision_margin: 126.54647827148438
+      camera_tf_age_sec: 0.3352657484
+      translation_error_m: 0.044406473135158026
+      rotation_error_deg: 4.3364802179833335
+    - index: 76
+      pose_label: tcpt_077
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.90515625
+      decision_margin: 124.24990844726562
+      camera_tf_age_sec: 0.6705369762
+      translation_error_m: 0.04739891417546277
+      rotation_error_deg: 3.2266231493672053
+    - index: 77
+      pose_label: tcpt_078
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.0177777777777777
+      decision_margin: 148.59051513671875
+      camera_tf_age_sec: 0.4601987858
+      translation_error_m: 0.022657043244304256
+      rotation_error_deg: 4.145338652126285
+    - index: 78
+      pose_label: tcpt_079
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.95015625
+      decision_margin: 127.29832458496094
+      camera_tf_age_sec: 0.6950479832
+      translation_error_m: 0.01575766959720957
+      rotation_error_deg: 17.24176850221366
+    - index: 79
+      pose_label: tcpt_080
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1377777777777778
+      decision_margin: 152.8626251220703
+      camera_tf_age_sec: 0.45169284899999995
+      translation_error_m: 0.01761595810613364
+      rotation_error_deg: 17.766719152900386
+    - index: 80
+      pose_label: tcpt_081
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.87703125
+      decision_margin: 123.01551055908203
+      camera_tf_age_sec: 0.6838884185999999
+      translation_error_m: 0.008264512123028974
+      rotation_error_deg: 6.341689389352529
+    - index: 81
+      pose_label: tcpt_082
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0207407407407407
+      decision_margin: 119.49954986572266
+      camera_tf_age_sec: 0.5411724903999999
+      translation_error_m: 0.04714545882815981
+      rotation_error_deg: 6.999478937726356
+    - index: 82
+      pose_label: tcpt_083
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.9220312500000001
+      decision_margin: 125.91248321533203
+      camera_tf_age_sec: 0.3077805536
+      translation_error_m: 0.05049041152596987
+      rotation_error_deg: 5.29582114752808
+    - index: 83
+      pose_label: tcpt_084
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9807407407407407
+      decision_margin: 135.6617889404297
+      camera_tf_age_sec: 0.2929891548
+      translation_error_m: 0.026000942031538857
+      rotation_error_deg: 7.775868493952142
+    - index: 84
+      pose_label: tcpt_085
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.89953125
+      decision_margin: 118.28749084472656
+      camera_tf_age_sec: 0.8418379262
+      translation_error_m: 0.0163058104522664
+      rotation_error_deg: 17.085766527533618
+    - index: 85
+      pose_label: tcpt_086
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.1007407407407408
+      decision_margin: 153.41946411132812
+      camera_tf_age_sec: 0.6778359988
+      translation_error_m: 0.016426471950333567
+      rotation_error_deg: 15.154035354560303
+    - index: 86
+      pose_label: tcpt_087
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.94453125
+      decision_margin: 122.99595642089844
+      camera_tf_age_sec: 0.5229571616
+      translation_error_m: 0.007601999019952389
+      rotation_error_deg: 9.839133749417472
+    - index: 87
+      pose_label: tcpt_088
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0607407407407408
+      decision_margin: 123.64954376220703
+      camera_tf_age_sec: 0.4334780584
+      translation_error_m: 0.046451628973135525
+      rotation_error_deg: 3.9112522111206256
+    - index: 88
+      pose_label: tcpt_089
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.88828125
+      decision_margin: 119.07548522949219
+      camera_tf_age_sec: 0.3204514434
+      translation_error_m: 0.04535781745310931
+      rotation_error_deg: 2.272029460672165
+    - index: 89
+      pose_label: tcpt_090
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 0.9674074074074074
+      decision_margin: 144.09396362304688
+      camera_tf_age_sec: 0.8016696156
+      translation_error_m: 0.021493946667407393
+      rotation_error_deg: 4.801769562191776
+    - index: 90
+      pose_label: tcpt_091
+      template_label: tcp6_02+tcp6_04+tcp6_03
+      target_scale: 0.9332812500000001
+      decision_margin: 116.40593719482422
+      camera_tf_age_sec: 0.46600955200000005
+      translation_error_m: 0.014687190684945313
+      rotation_error_deg: 16.670197811437884
+    - index: 91
+      pose_label: tcpt_092
+      template_label: tcp6_01+tcp6_03+tcp6_04
+      target_scale: 1.0874074074074074
+      decision_margin: 149.9737091064453
+      camera_tf_age_sec: 0.43612753280000005
+      translation_error_m: 0.016798176047636438
+      rotation_error_deg: 17.24936013905217
+    - index: 92
+      pose_label: tcpt_093
+      template_label: tcp6_04+tcp6_02+tcp6_05
+      target_scale: 0.91078125
+      decision_margin: 131.9346160888672
+      camera_tf_age_sec: 0.37964012599999997
+      translation_error_m: 0.008256794884768633
+      rotation_error_deg: 6.562601288261744
+    - index: 93
+      pose_label: tcpt_094
+      template_label: tcp6_03+tcp6_01+tcp6_06
+      target_scale: 1.0474074074074073
+      decision_margin: 120.6020736694336
+      camera_tf_age_sec: 1.0562794690000001
+      translation_error_m: 0.04926293173226325
+      rotation_error_deg: 6.192682016931624
+    - index: 94
+      pose_label: tcpt_095
+      template_label: tcp6_06+tcp6_01+tcp6_03
+      target_scale: 0.95578125
+      decision_margin: 133.75042724609375
+      camera_tf_age_sec: 0.3608878534
+      translation_error_m: 0.05313982584206842
+      rotation_error_deg: 6.786581746065535
+    - index: 95
+      pose_label: tcpt_096
+      template_label: tcp6_05+tcp6_06+tcp6_02
+      target_scale: 1.0074074074074073
+      decision_margin: 145.20062255859375
+      camera_tf_age_sec: 0.8679142854
+      translation_error_m: 0.02476077358810427
+      rotation_error_deg: 7.404520826030553
+  grid_test:
+    baseline:
+    - index: 0
+      pose_label: tcpg_001
+      template_label: tcp6_01
+      target_scale: 0.75
+      decision_margin: 107.27625274658203
+      camera_tf_age_sec: 0.697500631
+      translation_error_m: 0.04330063999052058
+      rotation_error_deg: 19.971179926590406
+    - index: 1
+      pose_label: tcpg_002
+      template_label: tcp6_02
+      target_scale: 0.75
+      decision_margin: 115.72052001953125
+      camera_tf_age_sec: 0.8133102068
+      translation_error_m: 0.03782904866320208
+      rotation_error_deg: 6.295730097500056
+    - index: 2
+      pose_label: tcpg_003
+      template_label: tcp6_03
+      target_scale: 0.75
+      decision_margin: 100.64222717285156
+      camera_tf_age_sec: 0.5707976520000001
+      translation_error_m: 0.07823550664877423
+      rotation_error_deg: 13.215771559823438
+    - index: 3
+      pose_label: tcpg_004
+      template_label: tcp6_04
+      target_scale: 0.75
+      decision_margin: 115.93350219726562
+      camera_tf_age_sec: 0.7611034028000001
+      translation_error_m: 0.0263481590640344
+      rotation_error_deg: 12.64050195004439
+    - index: 4
+      pose_label: tcpg_005
+      template_label: tcp6_05
+      target_scale: 0.75
+      decision_margin: 109.22049713134766
+      camera_tf_age_sec: 0.38571939720000004
+      translation_error_m: 0.05480828586958417
+      rotation_error_deg: 7.767317993493908
+    - index: 5
+      pose_label: tcpg_006
+      template_label: tcp6_06
+      target_scale: 0.75
+      decision_margin: 113.60922241210938
+      camera_tf_age_sec: 1.1904302756
+      translation_error_m: 0.02696200522907179
+      rotation_error_deg: 11.527963191016902
+    - index: 6
+      pose_label: tcpg_007
+      template_label: tcp6_01
+      target_scale: 0.95
+      decision_margin: 95.22657012939453
+      camera_tf_age_sec: 0.331834862
+      translation_error_m: 0.04750285705656184
+      rotation_error_deg: 24.053866727992784
+    - index: 7
+      pose_label: tcpg_008
+      template_label: tcp6_02
+      target_scale: 0.95
+      decision_margin: 110.19271850585938
+      camera_tf_age_sec: 0.4778811716
+      translation_error_m: 0.04108091087912447
+      rotation_error_deg: 8.793043469080416
+    - index: 8
+      pose_label: tcpg_010
+      template_label: tcp6_04
+      target_scale: 0.95
+      decision_margin: 109.51336669921875
+      camera_tf_age_sec: 0.8403632177999999
+      translation_error_m: 0.03313535715922691
+      rotation_error_deg: 15.945717545550426
+    - index: 9
+      pose_label: tcpg_011
+      template_label: tcp6_05
+      target_scale: 0.95
+      decision_margin: 99.12094116210938
+      camera_tf_age_sec: 0.7594872004
+      translation_error_m: 0.05824332498035569
+      rotation_error_deg: 9.470917789601502
+    - index: 10
+      pose_label: tcpg_012
+      template_label: tcp6_06
+      target_scale: 0.95
+      decision_margin: 109.06986236572266
+      camera_tf_age_sec: 0.2600147948
+      translation_error_m: 0.03377210698480467
+      rotation_error_deg: 13.757952243727095
+    - index: 11
+      pose_label: tcpg_013
+      template_label: tcp6_01
+      target_scale: 1.1
+      decision_margin: 92.4975814819336
+      camera_tf_age_sec: 0.4352512098
+      translation_error_m: 0.049783655518862914
+      rotation_error_deg: 26.769514237708908
+    - index: 12
+      pose_label: tcpg_014
+      template_label: tcp6_02
+      target_scale: 1.1
+      decision_margin: 112.09243774414062
+      camera_tf_age_sec: 0.546560392
+      translation_error_m: 0.04275056978940248
+      rotation_error_deg: 10.860950473798496
+    - index: 13
+      pose_label: tcpg_016
+      template_label: tcp6_04
+      target_scale: 1.1
+      decision_margin: 108.78091430664062
+      camera_tf_age_sec: 1.1112549666
+      translation_error_m: 0.04093289310103283
+      rotation_error_deg: 18.935172081956733
+    - index: 14
+      pose_label: tcpg_017
+      template_label: tcp6_05
+      target_scale: 1.1
+      decision_margin: 97.80754852294922
+      camera_tf_age_sec: 0.48895566319999995
+      translation_error_m: 0.06023628236810023
+      rotation_error_deg: 10.964800978159417
+    - index: 15
+      pose_label: tcpg_018
+      template_label: tcp6_06
+      target_scale: 1.1
+      decision_margin: 109.17051696777344
+      camera_tf_age_sec: 0.5841825307999999
+      translation_error_m: 0.04110945792217415
+      rotation_error_deg: 15.651630065452444
+    identified:
+    - index: 0
+      pose_label: tcpg_001
+      template_label: tcp6_01
+      target_scale: 0.75
+      decision_margin: 107.27625274658203
+      camera_tf_age_sec: 0.697500631
+      translation_error_m: 0.020288321613491728
+      rotation_error_deg: 12.02628473389806
+    - index: 1
+      pose_label: tcpg_002
+      template_label: tcp6_02
+      target_scale: 0.75
+      decision_margin: 115.72052001953125
+      camera_tf_age_sec: 0.8133102068
+      translation_error_m: 0.004068034459906675
+      rotation_error_deg: 13.903237236167449
+    - index: 2
+      pose_label: tcpg_003
+      template_label: tcp6_03
+      target_scale: 0.75
+      decision_margin: 100.64222717285156
+      camera_tf_age_sec: 0.5707976520000001
+      translation_error_m: 0.036120256893775446
+      rotation_error_deg: 2.9747188199410575
+    - index: 3
+      pose_label: tcpg_004
+      template_label: tcp6_04
+      target_scale: 0.75
+      decision_margin: 115.93350219726562
+      camera_tf_age_sec: 0.7611034028000001
+      translation_error_m: 0.009099264594004782
+      rotation_error_deg: 4.758772372056905
+    - index: 4
+      pose_label: tcpg_005
+      template_label: tcp6_05
+      target_scale: 0.75
+      decision_margin: 109.22049713134766
+      camera_tf_age_sec: 0.38571939720000004
+      translation_error_m: 0.02595988193571788
+      rotation_error_deg: 6.100677153781329
+    - index: 5
+      pose_label: tcpg_006
+      template_label: tcp6_06
+      target_scale: 0.75
+      decision_margin: 113.60922241210938
+      camera_tf_age_sec: 1.1904302756
+      translation_error_m: 0.03836631935592863
+      rotation_error_deg: 1.8434447819107098
+    - index: 6
+      pose_label: tcpg_007
+      template_label: tcp6_01
+      target_scale: 0.95
+      decision_margin: 95.22657012939453
+      camera_tf_age_sec: 0.331834862
+      translation_error_m: 0.022372785932792908
+      rotation_error_deg: 15.197799777892318
+    - index: 7
+      pose_label: tcpg_008
+      template_label: tcp6_02
+      target_scale: 0.95
+      decision_margin: 110.19271850585938
+      camera_tf_age_sec: 0.4778811716
+      translation_error_m: 0.00653256311708843
+      rotation_error_deg: 15.859761380592806
+    - index: 8
+      pose_label: tcpg_010
+      template_label: tcp6_04
+      target_scale: 0.95
+      decision_margin: 109.51336669921875
+      camera_tf_age_sec: 0.8403632177999999
+      translation_error_m: 0.009555115303767944
+      rotation_error_deg: 9.784330851825468
+    - index: 9
+      pose_label: tcpg_011
+      template_label: tcp6_05
+      target_scale: 0.95
+      decision_margin: 99.12094116210938
+      camera_tf_age_sec: 0.7594872004
+      translation_error_m: 0.029518855318729248
+      rotation_error_deg: 5.4550403090203075
+    - index: 10
+      pose_label: tcpg_012
+      template_label: tcp6_06
+      target_scale: 0.95
+      decision_margin: 109.06986236572266
+      camera_tf_age_sec: 0.2600147948
+      translation_error_m: 0.05041033802463548
+      rotation_error_deg: 4.143508054529961
+    - index: 11
+      pose_label: tcpg_013
+      template_label: tcp6_01
+      target_scale: 1.1
+      decision_margin: 92.4975814819336
+      camera_tf_age_sec: 0.4352512098
+      translation_error_m: 0.024622535827114666
+      rotation_error_deg: 17.607300956822023
+    - index: 12
+      pose_label: tcpg_014
+      template_label: tcp6_02
+      target_scale: 1.1
+      decision_margin: 112.09243774414062
+      camera_tf_age_sec: 0.546560392
+      translation_error_m: 0.009153012200698725
+      rotation_error_deg: 17.80408682276017
+    - index: 13
+      pose_label: tcpg_016
+      template_label: tcp6_04
+      target_scale: 1.1
+      decision_margin: 108.78091430664062
+      camera_tf_age_sec: 1.1112549666
+      translation_error_m: 0.015273265582682093
+      rotation_error_deg: 14.07912721346386
+    - index: 14
+      pose_label: tcpg_017
+      template_label: tcp6_05
+      target_scale: 1.1
+      decision_margin: 97.80754852294922
+      camera_tf_age_sec: 0.48895566319999995
+      translation_error_m: 0.03186482771970522
+      rotation_error_deg: 5.366144329037274
+    - index: 15
+      pose_label: tcpg_018
+      template_label: tcp6_06
+      target_scale: 1.1
+      decision_margin: 109.17051696777344
+      camera_tf_age_sec: 0.5841825307999999
+      translation_error_m: 0.06012766051268607
+      rotation_error_deg: 6.467227503928596
+  random_test:
+    baseline:
+    - index: 0
+      pose_label: tcpr_001
+      template_label: tcp6_02+tcp6_03
+      target_scale: 0.7466666666666666
+      decision_margin: 111.72874450683594
+      camera_tf_age_sec: 0.786560704
+      translation_error_m: 0.03179232046942739
+      rotation_error_deg: 6.611052677731568
+    - index: 1
+      pose_label: tcpr_002
+      template_label: tcp6_01+tcp6_06
+      target_scale: 0.8266666666666667
+      decision_margin: 98.919189453125
+      camera_tf_age_sec: 0.2638086146
+      translation_error_m: 0.042203718535933486
+      rotation_error_deg: 21.157143349432346
+    - index: 2
+      pose_label: tcpr_003
+      template_label: tcp6_04+tcp6_03
+      target_scale: 0.9066666666666666
+      decision_margin: 107.78829193115234
+      camera_tf_age_sec: 0.7047841991999999
+      translation_error_m: 0.0405944456198639
+      rotation_error_deg: 18.546400680736465
+    - index: 3
+      pose_label: tcpr_004
+      template_label: tcp6_03+tcp6_06
+      target_scale: 0.7733333333333333
+      decision_margin: 88.07975769042969
+      camera_tf_age_sec: 0.4625178988
+      translation_error_m: 0.07654548912668262
+      rotation_error_deg: 12.725458705137315
+    - index: 4
+      pose_label: tcpr_005
+      template_label: tcp6_06+tcp6_03
+      target_scale: 0.8533333333333333
+      decision_margin: 109.49393463134766
+      camera_tf_age_sec: 0.9482469007999998
+      translation_error_m: 0.03118139895587494
+      rotation_error_deg: 14.068668355133164
+    - index: 5
+      pose_label: tcpr_006
+      template_label: tcp6_05+tcp6_06
+      target_scale: 0.9333333333333333
+      decision_margin: 100.11725616455078
+      camera_tf_age_sec: 0.2716867996
+      translation_error_m: 0.055648987701784475
+      rotation_error_deg: 7.689139711601336
+    - index: 6
+      pose_label: tcpr_007
+      template_label: tcp6_02+tcp6_03
+      target_scale: 0.7288888888888888
+      decision_margin: 111.14534759521484
+      camera_tf_age_sec: 0.25610429960000003
+      translation_error_m: 0.030788354817253363
+      rotation_error_deg: 6.4703914166937295
+    - index: 7
+      pose_label: tcpr_008
+      template_label: tcp6_01+tcp6_06
+      target_scale: 0.8088888888888889
+      decision_margin: 99.61823272705078
+      camera_tf_age_sec: 0.7002916882000001
+      translation_error_m: 0.04139591371878291
+      rotation_error_deg: 20.841157283348554
+    - index: 8
+      pose_label: tcpr_009
+      template_label: tcp6_04+tcp6_03
+      target_scale: 0.8888888888888888
+      decision_margin: 107.46592712402344
+      camera_tf_age_sec: 0.990725348
+      translation_error_m: 0.035527400440710316
+      rotation_error_deg: 16.734889465943162
+    - index: 9
+      pose_label: tcpr_010
+      template_label: tcp6_03+tcp6_06
+      target_scale: 0.7555555555555555
+      decision_margin: 89.4001235961914
+      camera_tf_age_sec: 0.4031753484
+      translation_error_m: 0.07438536683016146
+      rotation_error_deg: 12.208897652097454
+    - index: 10
+      pose_label: tcpr_011
+      template_label: tcp6_06+tcp6_03
+      target_scale: 0.8355555555555555
+      decision_margin: 110.00135040283203
+      camera_tf_age_sec: 0.5446551034
+      translation_error_m: 0.030830588401080897
+      rotation_error_deg: 14.238536941924492
+    - index: 11
+      pose_label: tcpr_012
+      template_label: tcp6_05+tcp6_06
+      target_scale: 0.9155555555555555
+      decision_margin: 101.87186431884766
+      camera_tf_age_sec: 1.1747642532
+      translation_error_m: 0.05487668212866057
+      rotation_error_deg: 7.791179993257943
+    - index: 12
+      pose_label: tcpr_013
+      template_label: tcp6_02+tcp6_03
+      target_scale: 0.7822222222222222
+      decision_margin: 112.77101135253906
+      camera_tf_age_sec: 0.5905191358
+      translation_error_m: 0.030413618827585653
+      rotation_error_deg: 7.2466808071959665
+    - index: 13
+      pose_label: tcpr_014
+      template_label: tcp6_01+tcp6_06
+      target_scale: 0.8622222222222222
+      decision_margin: 97.66422271728516
+      camera_tf_age_sec: 0.2939574448
+      translation_error_m: 0.04386563209980608
+      rotation_error_deg: 21.76212810444831
+    - index: 14
+      pose_label: tcpr_015
+      template_label: tcp6_04+tcp6_03
+      target_scale: 0.9422222222222222
+      decision_margin: 112.39158630371094
+      camera_tf_age_sec: 0.9818684143999998
+      translation_error_m: 0.03940491181224449
+      rotation_error_deg: 18.2151275027502
+    - index: 15
+      pose_label: tcpr_016
+      template_label: tcp6_03+tcp6_06
+      target_scale: 0.7377777777777778
+      decision_margin: 94.00016784667969
+      camera_tf_age_sec: 0.6708481824
+      translation_error_m: 0.07203413427153176
+      rotation_error_deg: 11.67849644434867
+    - index: 16
+      pose_label: tcpr_017
+      template_label: tcp6_06+tcp6_03
+      target_scale: 0.8177777777777777
+      decision_margin: 113.43962860107422
+      camera_tf_age_sec: 0.9414401862
+      translation_error_m: 0.030427209769814056
+      rotation_error_deg: 14.371547562006077
+    - index: 17
+      pose_label: tcpr_018
+      template_label: tcp6_05+tcp6_06
+      target_scale: 0.8977777777777778
+      decision_margin: 105.84671783447266
+      camera_tf_age_sec: 0.7991930738
+      translation_error_m: 0.053969780702118705
+      rotation_error_deg: 7.619646818274146
+    - index: 18
+      pose_label: tcpr_019
+      template_label: tcp6_02+tcp6_03
+      target_scale: 0.7644444444444444
+      decision_margin: 114.84408569335938
+      camera_tf_age_sec: 0.892919755
+      translation_error_m: 0.03372141111126259
+      rotation_error_deg: 6.685584458515369
+    - index: 19
+      pose_label: tcpr_020
+      template_label: tcp6_01+tcp6_06
+      target_scale: 0.8444444444444444
+      decision_margin: 101.8271255493164
+      camera_tf_age_sec: 0.502786425
+      translation_error_m: 0.04319611196747034
+      rotation_error_deg: 21.35204119291503
+    - index: 20
+      pose_label: tcpr_021
+      template_label: tcp6_04+tcp6_03
+      target_scale: 0.9244444444444444
+      decision_margin: 111.50518798828125
+      camera_tf_age_sec: 0.4520473474
+      translation_error_m: 0.03875377659734538
+      rotation_error_deg: 17.894063440023103
+    - index: 21
+      pose_label: tcpr_022
+      template_label: tcp6_03+tcp6_06
+      target_scale: 0.7911111111111111
+      decision_margin: 94.30780029296875
+      camera_tf_age_sec: 0.6665555080000001
+      translation_error_m: 0.07536043912954725
+      rotation_error_deg: 12.518505908764668
+    - index: 22
+      pose_label: tcpr_023
+      template_label: tcp6_06+tcp6_03
+      target_scale: 0.8711111111111111
+      decision_margin: 114.33467102050781
+      camera_tf_age_sec: 0.3481642426
+      translation_error_m: 0.032706685466716776
+      rotation_error_deg: 15.249855727300268
+    - index: 23
+      pose_label: tcpr_024
+      template_label: tcp6_05+tcp6_06
+      target_scale: 0.951111111111111
+      decision_margin: 105.81602478027344
+      camera_tf_age_sec: 0.6362309246
+      translation_error_m: 0.05685210945878243
+      rotation_error_deg: 8.386035149867368
+    identified:
+    - index: 0
+      pose_label: tcpr_001
+      template_label: tcp6_02+tcp6_03
+      target_scale: 0.7466666666666666
+      decision_margin: 111.72874450683594
+      camera_tf_age_sec: 0.786560704
+      translation_error_m: 0.009395817531173063
+      rotation_error_deg: 13.114738389188707
+    - index: 1
+      pose_label: tcpr_002
+      template_label: tcp6_01+tcp6_06
+      target_scale: 0.8266666666666667
+      decision_margin: 98.919189453125
+      camera_tf_age_sec: 0.2638086146
+      translation_error_m: 0.02216735289783494
+      rotation_error_deg: 13.228454480217096
+    - index: 2
+      pose_label: tcpr_003
+      template_label: tcp6_04+tcp6_03
+      target_scale: 0.9066666666666666
+      decision_margin: 107.78829193115234
+      camera_tf_age_sec: 0.7047841991999999
+      translation_error_m: 0.014172125431269883
+      rotation_error_deg: 13.961892385772718
+    - index: 3
+      pose_label: tcpr_004
+      template_label: tcp6_03+tcp6_06
+      target_scale: 0.7733333333333333
+      decision_margin: 88.07975769042969
+      camera_tf_age_sec: 0.4625178988
+      translation_error_m: 0.0336635519481813
+      rotation_error_deg: 3.191097477034819
+    - index: 4
+      pose_label: tcpr_005
+      template_label: tcp6_06+tcp6_03
+      target_scale: 0.8533333333333333
+      decision_margin: 109.49393463134766
+      camera_tf_age_sec: 0.9482469007999998
+      translation_error_m: 0.04575116572949845
+      rotation_error_deg: 4.938185652688695
+    - index: 5
+      pose_label: tcpr_006
+      template_label: tcp6_05+tcp6_06
+      target_scale: 0.9333333333333333
+      decision_margin: 100.11725616455078
+      camera_tf_age_sec: 0.2716867996
+      translation_error_m: 0.026766138018568125
+      rotation_error_deg: 6.288272220172308
+    - index: 6
+      pose_label: tcpr_007
+      template_label: tcp6_02+tcp6_03
+      target_scale: 0.7288888888888888
+      decision_margin: 111.14534759521484
+      camera_tf_age_sec: 0.25610429960000003
+      translation_error_m: 0.01019257562703671
+      rotation_error_deg: 12.68744014273135
+    - index: 7
+      pose_label: tcpr_008
+      template_label: tcp6_01+tcp6_06
+      target_scale: 0.8088888888888889
+      decision_margin: 99.61823272705078
+      camera_tf_age_sec: 0.7002916882000001
+      translation_error_m: 0.02220286255601195
+      rotation_error_deg: 12.991598175889617
+    - index: 8
+      pose_label: tcpr_009
+      template_label: tcp6_04+tcp6_03
+      target_scale: 0.8888888888888888
+      decision_margin: 107.46592712402344
+      camera_tf_age_sec: 0.990725348
+      translation_error_m: 0.009927438668688487
+      rotation_error_deg: 11.185223116253994
+    - index: 9
+      pose_label: tcpr_010
+      template_label: tcp6_03+tcp6_06
+      target_scale: 0.7555555555555555
+      decision_margin: 89.4001235961914
+      camera_tf_age_sec: 0.4031753484
+      translation_error_m: 0.031484337728219076
+      rotation_error_deg: 3.4963569534407575
+    - index: 10
+      pose_label: tcpr_011
+      template_label: tcp6_06+tcp6_03
+      target_scale: 0.8355555555555555
+      decision_margin: 110.00135040283203
+      camera_tf_age_sec: 0.5446551034
+      translation_error_m: 0.044939254570669045
+      rotation_error_deg: 5.233462802713968
+    - index: 11
+      pose_label: tcpr_012
+      template_label: tcp6_05+tcp6_06
+      target_scale: 0.9155555555555555
+      decision_margin: 101.87186431884766
+      camera_tf_age_sec: 1.1747642532
+      translation_error_m: 0.025824672915341566
+      rotation_error_deg: 6.044084077837841
+    - index: 12
+      pose_label: tcpr_013
+      template_label: tcp6_02+tcp6_03
+      target_scale: 0.7822222222222222
+      decision_margin: 112.77101135253906
+      camera_tf_age_sec: 0.5905191358
+      translation_error_m: 0.011722197385678543
+      rotation_error_deg: 13.260122500028244
+    - index: 13
+      pose_label: tcpr_014
+      template_label: tcp6_01+tcp6_06
+      target_scale: 0.8622222222222222
+      decision_margin: 97.66422271728516
+      camera_tf_age_sec: 0.2939574448
+      translation_error_m: 0.022327717647122446
+      rotation_error_deg: 13.753678632049011
+    - index: 14
+      pose_label: tcpr_015
+      template_label: tcp6_04+tcp6_03
+      target_scale: 0.9422222222222222
+      decision_margin: 112.39158630371094
+      camera_tf_age_sec: 0.9818684143999998
+      translation_error_m: 0.013109815318821704
+      rotation_error_deg: 13.372522375540532
+    - index: 15
+      pose_label: tcpr_016
+      template_label: tcp6_03+tcp6_06
+      target_scale: 0.7377777777777778
+      decision_margin: 94.00016784667969
+      camera_tf_age_sec: 0.6708481824
+      translation_error_m: 0.029141913707429495
+      rotation_error_deg: 3.8310607150150453
+    - index: 16
+      pose_label: tcpr_017
+      template_label: tcp6_06+tcp6_03
+      target_scale: 0.8177777777777777
+      decision_margin: 113.43962860107422
+      camera_tf_age_sec: 0.9414401862
+      translation_error_m: 0.044073449936703285
+      rotation_error_deg: 5.487532687404851
+    - index: 17
+      pose_label: tcpr_018
+      template_label: tcp6_05+tcp6_06
+      target_scale: 0.8977777777777778
+      decision_margin: 105.84671783447266
+      camera_tf_age_sec: 0.7991930738
+      translation_error_m: 0.02478604443937793
+      rotation_error_deg: 6.11099724569265
+    - index: 18
+      pose_label: tcpr_019
+      template_label: tcp6_02+tcp6_03
+      target_scale: 0.7644444444444444
+      decision_margin: 114.84408569335938
+      camera_tf_age_sec: 0.892919755
+      translation_error_m: 0.007729628451195922
+      rotation_error_deg: 13.622774443230798
+    - index: 19
+      pose_label: tcpr_020
+      template_label: tcp6_01+tcp6_06
+      target_scale: 0.8444444444444444
+      decision_margin: 101.8271255493164
+      camera_tf_age_sec: 0.502786425
+      translation_error_m: 0.021979017024553373
+      rotation_error_deg: 13.428430595378437
+    - index: 20
+      pose_label: tcpr_021
+      template_label: tcp6_04+tcp6_03
+      target_scale: 0.9244444444444444
+      decision_margin: 111.50518798828125
+      camera_tf_age_sec: 0.4520473474
+      translation_error_m: 0.012748680081413477
+      rotation_error_deg: 12.953408269306859
+    - index: 21
+      pose_label: tcpr_022
+      template_label: tcp6_03+tcp6_06
+      target_scale: 0.7911111111111111
+      decision_margin: 94.30780029296875
+      camera_tf_age_sec: 0.6665555080000001
+      translation_error_m: 0.032125376944439336
+      rotation_error_deg: 3.291099329631399
+    - index: 22
+      pose_label: tcpr_023
+      template_label: tcp6_06+tcp6_03
+      target_scale: 0.8711111111111111
+      decision_margin: 114.33467102050781
+      camera_tf_age_sec: 0.3481642426
+      translation_error_m: 0.047203666687629944
+      rotation_error_deg: 6.58402953186581
+    - index: 23
+      pose_label: tcpr_024
+      template_label: tcp6_05+tcp6_06
+      target_scale: 0.951111111111111
+      decision_margin: 105.81602478027344
+      camera_tf_age_sec: 0.6362309246
+      translation_error_m: 0.028125568006623736
+      rotation_error_deg: 5.896222504722011

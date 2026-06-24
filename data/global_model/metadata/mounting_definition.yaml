@@ -1,0 +1,60 @@
+metadata:
+  created_at: '2026-03-25T00:00:00+08:00'
+  name: tcp_vis_mounting_definition_v4_empirical_runtime_baseline
+  description: CAD-frozen physical mounting definition for link6 -> TCP_vis/tag36h11:0.
+  source: derived from baseline runtime mean link6->target using result07 baseline
+    runtime + pnp_unflipped
+  attached_link: link6
+  target_frame: tag36h11:0
+  tag_family: tag36h11
+  tag_id: 0
+  tag_size_m: 0.064
+  notes:
+  - This definition supersedes the earlier axis-only 37.1 mm assumption.
+  - Translation is the measured tag-center position expressed directly in link6.
+  - x_axis is aligned with the provided board normal direction.
+  - y_axis is aligned with the provided board top-edge direction and orthonormalized
+    against x_axis.
+  - This is a provisional empirical definition derived from runtime mean pose, not
+    a CAD measurement.
+  - Use only for downstream self-consistency experiments; it may absorb real bracket/install
+    error.
+  frame_convention: apriltag_z_normal_y_down_x_right
+  note: 'Same physical center/normal/top-edge as v2, but target-frame axes follow
+    AprilTag-style convention: z=board_normal, y=-board_top_edge, x=y×z.'
+mounting_definition:
+  translation_m:
+    x: 0.15127803050123476
+    y: 0.023695937246294367
+    z: 0.06422570729834176
+  board_normal_link6:
+    x: -0.8624
+    y: -0.3535
+    z: -0.3625
+  board_top_edge_link6:
+    x: -0.0001
+    y: -0.6983
+    z: 0.7158
+  derived_right_edge_link6:
+    x: -0.50599284
+    y: 0.61742589
+    z: 0.60231646
+  translation_norm_m: 0.03698969180601043
+  translation_vs_negative_normal_alignment: 0.999999781003111
+  frame_convention:
+    x_axis: board_normal_link6
+    y_axis: board_top_edge_link6
+    z_axis: x_cross_y
+  derived_runtime_axes_link6:
+    x:
+    - -0.5260981857551448
+    - 0.6521140383465699
+    - 0.5458644336613936
+    y:
+    - -0.42552183090688434
+    - 0.3538876946717515
+    - -0.8328833477633986
+    z:
+    - -0.7363096294133322
+    - -0.6704556514425408
+    - 0.09130908542943539

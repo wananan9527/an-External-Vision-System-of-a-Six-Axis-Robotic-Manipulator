@@ -1,0 +1,3594 @@
+metadata:
+  created_at: '2026-04-03T15:36:12+08:00'
+  mode: merged_laser_calib_sessions
+  source_sessions:
+  - data/task_level/datasets/dataset_task_local_calibration_5pt_symmetric.yaml
+  - data/original_eval_data_path_removed/tcp_full_laser_validation_4pt_currentplane_02.yaml
+  session_name: tcp_full_laser_calib_9pt_combined_currentplane_05
+  session_role: calib
+home_pose:
+  label: __home__
+  recorded_at: '2026-04-03T09:40:40+08:00'
+  joint_positions_rad:
+    joint1: 2.6114811009009493
+    joint2: -0.5939580601491063
+    joint3: 0.3886601315895102
+    joint4: -2.8500477870747893
+    joint5: 3.0980267336864866
+    joint6: 1.3259722606790483
+taught_points:
+- point_label: cal_01
+  target_xy_mm:
+  - 0.0
+  - 0.0
+  taught_at: '2026-04-03T10:30:11+08:00'
+  taught_joint_positions_rad:
+    joint1: 2.609596581534582
+    joint2: -0.5946591373060697
+    joint3: 0.388597280987784
+    joint4: 2.744511656567722
+    joint5: 2.9998804590854693
+    joint6: 1.3259480259131289
+  taught_capture:
+    index: null
+    pose_label: cal_01
+    captured_at: '2026-04-03T10:30:11+08:00'
+    joint_positions_rad:
+      joint1: 2.609596581534582
+      joint2: -0.5946591373060697
+      joint3: 0.388597280987784
+      joint4: 2.744511656567722
+      joint5: 2.9998804590854693
+      joint6: 1.3259480259131289
+    joint_states_stamp_sec: 1775183410.9330406
+    decision_margin: 130.50418090820312
+    decision_margin_age_sec: 0.516184117
+    decision_margin_family: tag36h11
+    decision_margin_id: 0
+    camera_T_target:
+      translation:
+      - -0.014065418998384819
+      - 0.033384796472513426
+      - 0.30110612911542767
+      rotation_xyzw:
+      - 0.31393047648590305
+      - -0.1303350910153078
+      - -0.056725243963207765
+      - 0.9387452618685646
+    camera_T_target_quality:
+      translation_std_xyz_m:
+      - 2.406403100983564e-06
+      - 2.1553200183240175e-06
+      - 8.894896691230782e-06
+      translation_std_norm_m: 9.463369770514088e-06
+      rotation_std_deg: 0.002548376077481287
+      rotation_mean_abs_err_deg: 0.012484442205108942
+      sample_count: 5
+    base_T_gripper:
+      translation:
+      - 0.01587416875496491
+      - 0.0945279490960127
+      - 0.4079868931975138
+      rotation_xyzw:
+      - -0.5396103045036637
+      - 0.3191677122584871
+      - 0.23929337928331598
+      - 0.7414117407731807
+    base_T_gripper_quality:
+      translation_std_xyz_m:
+      - 5.317681736908591e-07
+      - 1.306386921799539e-07
+      - 1.0024731631498688e-06
+      translation_std_norm_m: 1.1422768058928203e-06
+      rotation_std_deg: 0.00022536415913871436
+      rotation_mean_abs_err_deg: 0.0011040522796543005
+      sample_count: 5
+    camera_target_tf_age_sec_mean: 0.7317147128
+    camera_target_tf_age_sec_max: 0.920709332
+    tf_stamp_delta_sec_mean: 0.0
+    tf_stamp_delta_sec_max: 0.0
+    base_T_target_runtime:
+      translation:
+      - 0.15147881611280192
+      - 0.21453528804501149
+      - 0.2681790365947547
+      rotation_xyzw:
+      - 0.22507312606510246
+      - -0.09225012261503118
+      - 0.8915124381507071
+      - 0.3821486300163537
+    base_T_target_runtime_quality:
+      translation_std_xyz_m:
+      - 3.20551568563212e-07
+      - 5.459085243312761e-06
+      - 7.723406140568585e-06
+      translation_std_norm_m: 9.463369770543472e-06
+      rotation_std_deg: 0.0025483761690130785
+      rotation_mean_abs_err_deg: 0.01248444199958661
+      sample_count: 5
+    base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_target_runtime_tf_stamp_delta_sec_max: 0.0
+    base_target_runtime_lookup_modes:
+    - exact
+    base_target_runtime_source: tf_lookup
+    base_T_camera_runtime:
+      translation:
+      - 0.2566050786224299
+      - 0.40351652358161794
+      - 0.05554826933892619
+      rotation_xyzw:
+      - -0.030110036320532725
+      - -0.32943224152446354
+      - 0.8589553529011266
+      - 0.3908496970440748
+    base_T_camera_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 5.551115123125783e-17
+      - 0.0
+      translation_std_norm_m: 5.551115123125783e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+    base_camera_runtime_lookup_modes:
+    - exact
+  delta_from_home_deg:
+    joint1: -0.10797500610351117
+    joint2: -0.040168762207029314
+    joint3: -0.0036010742187673065
+    joint4: 320.54464435577387
+    joint5: -5.6233673095703205
+    joint6: -0.0013885498046688365
+- point_label: cal_02
+  target_xy_mm:
+  - 40.0
+  - 40.0
+  taught_at: '2026-04-03T10:45:26+08:00'
+  taught_joint_positions_rad:
+    joint1: 2.6096754943266323
+    joint2: -0.5946041430295597
+    joint3: 0.3973397730562418
+    joint4: 2.8527687720500374
+    joint5: 2.909036039561231
+    joint6: 1.325939104323477
+  taught_capture:
+    index: null
+    pose_label: cal_02
+    captured_at: '2026-04-03T10:45:26+08:00'
+    joint_positions_rad:
+      joint1: 2.6096754943266323
+      joint2: -0.5946041430295597
+      joint3: 0.3973397730562418
+      joint4: 2.8527687720500374
+      joint5: 2.909036039561231
+      joint6: 1.325939104323477
+    joint_states_stamp_sec: 1775184325.6992114
+    decision_margin: 131.04513549804688
+    decision_margin_age_sec: 0.387151757
+    decision_margin_family: tag36h11
+    decision_margin_id: 0
+    camera_T_target:
+      translation:
+      - -0.008370041797687739
+      - 0.023767509333046926
+      - 0.3033987484320153
+      rotation_xyzw:
+      - 0.26621525616828323
+      - -0.17376490192644617
+      - -0.06242207680591143
+      - 0.9460648395162907
+    camera_T_target_quality:
+      translation_std_xyz_m:
+      - 5.439835195963916e-07
+      - 6.125830423406309e-07
+      - 1.410353653596985e-05
+      translation_std_norm_m: 1.4127311098535071e-05
+      rotation_std_deg: 0.0022962346074083336
+      rotation_mean_abs_err_deg: 0.0030616455713643794
+      sample_count: 5
+    base_T_gripper:
+      translation:
+      - 0.019693096601886423
+      - 0.09616430895053403
+      - 0.400736608249639
+      rotation_xyzw:
+      - -0.5011726447155868
+      - 0.2950122108804754
+      - 0.28451171519962043
+      - 0.7621330983065676
+    base_T_gripper_quality:
+      translation_std_xyz_m:
+      - 5.631293512886604e-07
+      - 2.4741151366525217e-08
+      - 6.087170817625775e-07
+      translation_std_norm_m: 8.296163429461098e-07
+      rotation_std_deg: 0.000845760222937152
+      rotation_mean_abs_err_deg: 0.001127677366885519
+      sample_count: 5
+    camera_target_tf_age_sec_mean: 0.602181213
+    camera_target_tf_age_sec_max: 0.791103602
+    tf_stamp_delta_sec_mean: 0.0
+    tf_stamp_delta_sec_max: 0.0
+    base_T_target_runtime:
+      translation:
+      - 0.1530915663182582
+      - 0.22182039750194832
+      - 0.2768110614839223
+      rotation_xyzw:
+      - 0.2453842428813134
+      - -0.15279273167431592
+      - 0.8811617643613765
+      - 0.37415892281303553
+    base_T_target_runtime_quality:
+      translation_std_xyz_m:
+      - 4.38379224948493e-06
+      - 8.318239755500388e-06
+      - 1.0543726654188566e-05
+      translation_std_norm_m: 1.4127311098538098e-05
+      rotation_std_deg: 0.0022962346074083336
+      rotation_mean_abs_err_deg: 0.0030616455713643794
+      sample_count: 5
+    base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_target_runtime_tf_stamp_delta_sec_max: 0.0
+    base_target_runtime_lookup_modes:
+    - exact
+    base_target_runtime_source: tf_lookup
+    base_T_camera_runtime:
+      translation:
+      - 0.2566050786224299
+      - 0.40351652358161794
+      - 0.05554826933892619
+      rotation_xyzw:
+      - -0.030110036320532725
+      - -0.32943224152446354
+      - 0.8589553529011266
+      - 0.3908496970440748
+    base_T_camera_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 5.551115123125783e-17
+      - 0.0
+      translation_std_norm_m: 5.551115123125783e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+    base_camera_runtime_lookup_modes:
+    - exact
+  delta_from_home_deg:
+    joint1: -0.1034536361694418
+    joint2: -0.03701782226563018
+    joint3: 0.497306823730461
+    joint4: 326.7473201751709
+    joint5: -10.828369140625021
+    joint6: -0.001899719238272213
+- point_label: cal_03
+  target_xy_mm:
+  - 40.0
+  - -40.0
+  taught_at: '2026-04-03T10:47:32+08:00'
+  taught_joint_positions_rad:
+    joint1: 2.6096445184342034
+    joint2: -0.5946082043502221
+    joint3: 0.3973477625395123
+    joint4: 2.6522750862284035
+    joint5: 2.894098901639195
+    joint6: 1.3259452295939838
+  taught_capture:
+    index: null
+    pose_label: cal_03
+    captured_at: '2026-04-03T10:47:32+08:00'
+    joint_positions_rad:
+      joint1: 2.6096445184342034
+      joint2: -0.5946082043502221
+      joint3: 0.3973477625395123
+      joint4: 2.6522750862284035
+      joint5: 2.894098901639195
+      joint6: 1.3259452295939838
+    joint_states_stamp_sec: 1775184452.3323326
+    decision_margin: 124.49068450927734
+    decision_margin_age_sec: 0.494024359
+    decision_margin_family: tag36h11
+    decision_margin_id: 0
+    camera_T_target:
+      translation:
+      - -0.006666467667110166
+      - 0.0422503261342778
+      - 0.3007979292865659
+      rotation_xyzw:
+      - 0.3589140891432249
+      - -0.17637156961466152
+      - -0.0794865108955439
+      - 0.9131022071114506
+    camera_T_target_quality:
+      translation_std_xyz_m:
+      - 8.673617379884035e-19
+      - 0.0
+      - 0.0
+      translation_std_norm_m: 8.673617379884035e-19
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_T_gripper:
+      translation:
+      - 0.018499927032996376
+      - 0.09272617971078989
+      - 0.41529662115086036
+      rotation_xyzw:
+      - -0.5522463926304495
+      - 0.3537922806683742
+      - 0.28568906721982607
+      - 0.6987393654555264
+    base_T_gripper_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 0.0
+      - 0.0
+      translation_std_norm_m: 0.0
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    camera_target_tf_age_sec_mean: 0.6969341484
+    camera_target_tf_age_sec_max: 0.898778491
+    tf_stamp_delta_sec_mean: 0.0
+    tf_stamp_delta_sec_max: 0.0
+    base_T_target_runtime:
+      translation:
+      - 0.14067233243716198
+      - 0.21558462930336936
+      - 0.2642349425780835
+      rotation_xyzw:
+      - 0.29046864566135994
+      - -0.06384224500959056
+      - 0.8767951771097702
+      - 0.37786551977765503
+    base_T_target_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 0.0
+      - 0.0
+      translation_std_norm_m: 0.0
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_target_runtime_tf_stamp_delta_sec_max: 0.0
+    base_target_runtime_lookup_modes:
+    - exact
+    base_target_runtime_source: tf_lookup
+    base_T_camera_runtime:
+      translation:
+      - 0.2566050786224299
+      - 0.40351652358161794
+      - 0.05554826933892619
+      rotation_xyzw:
+      - -0.030110036320532725
+      - -0.32943224152446354
+      - 0.8589553529011266
+      - 0.3908496970440748
+    base_T_camera_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 5.551115123125783e-17
+      - 0.0
+      translation_std_norm_m: 5.551115123125783e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+    base_camera_runtime_lookup_modes:
+    - exact
+  delta_from_home_deg:
+    joint1: -0.10522842407226565
+    joint2: -0.03725051879883731
+    joint3: 0.4977645874023522
+    joint4: 315.25987815856934
+    joint5: -11.684204101562509
+    joint6: -0.0015487670898562066
+- point_label: cal_04
+  target_xy_mm:
+  - -40.0
+  - -40.0
+  taught_at: '2026-04-03T10:49:43+08:00'
+  taught_joint_positions_rad:
+    joint1: 2.6096325342092976
+    joint2: -0.594615128569056
+    joint3: 0.397376790995394
+    joint4: 2.6617908604088782
+    joint5: 3.1001037330206396
+    joint6: 1.3259444306456576
+  taught_capture:
+    index: null
+    pose_label: cal_04
+    captured_at: '2026-04-03T10:49:43+08:00'
+    joint_positions_rad:
+      joint1: 2.6096325342092976
+      joint2: -0.594615128569056
+      joint3: 0.397376790995394
+      joint4: 2.6617908604088782
+      joint5: 3.1001037330206396
+      joint6: 1.3259444306456576
+    joint_states_stamp_sec: 1775184583.3337061
+    decision_margin: 129.10971069335938
+    decision_margin_age_sec: 0.372643932
+    decision_margin_family: tag36h11
+    decision_margin_id: 0
+    camera_T_target:
+      translation:
+      - -0.02019845511073401
+      - 0.043989145052792895
+      - 0.29806278700911293
+      rotation_xyzw:
+      - 0.36105929841727435
+      - -0.08369946050866359
+      - -0.04368204470099304
+      - 0.9277512933473737
+    camera_T_target_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 0.0
+      - 0.0
+      translation_std_norm_m: 0.0
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_T_gripper:
+      translation:
+      - 0.013330819092357518
+      - 0.09600362181586986
+      - 0.4137133651634014
+      rotation_xyzw:
+      - -0.5770442136178786
+      - 0.3356129752080399
+      - 0.18958793958055978
+      - 0.7200279991554007
+    base_T_gripper_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 0.0
+      - 5.551115123125783e-17
+      translation_std_norm_m: 5.551115123125783e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    camera_target_tf_age_sec_mean: 0.609289889
+    camera_target_tf_age_sec_max: 0.811394487
+    tf_stamp_delta_sec_mean: 0.0
+    tf_stamp_delta_sec_max: 0.0
+    base_T_target_runtime:
+      translation:
+      - 0.149758195065664
+      - 0.20688357828421022
+      - 0.25828868407868494
+      rotation_xyzw:
+      - 0.1994696658013001
+      - -0.029526547789468005
+      - 0.9012885934407987
+      - 0.38343044575810686
+    base_T_target_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 0.0
+      - 0.0
+      translation_std_norm_m: 0.0
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_target_runtime_tf_stamp_delta_sec_max: 0.0
+    base_target_runtime_lookup_modes:
+    - exact
+    base_target_runtime_source: tf_lookup
+    base_T_camera_runtime:
+      translation:
+      - 0.2566050786224299
+      - 0.40351652358161794
+      - 0.05554826933892619
+      rotation_xyzw:
+      - -0.030110036320532725
+      - -0.32943224152446354
+      - 0.8589553529011266
+      - 0.3908496970440748
+    base_T_camera_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 5.551115123125783e-17
+      - 0.0
+      translation_std_norm_m: 5.551115123125783e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+    base_camera_runtime_lookup_modes:
+    - exact
+  delta_from_home_deg:
+    joint1: -0.10591506958010248
+    joint2: -0.03764724731444244
+    joint3: 0.49942779541015575
+    joint4: 315.8050918579101
+    joint5: 0.1190032958984463
+    joint6: -0.0015945434569944394
+- point_label: cal_05
+  target_xy_mm:
+  - -40.0
+  - 40.0
+  taught_at: '2026-04-03T10:51:31+08:00'
+  taught_joint_positions_rad:
+    joint1: 2.609583615269024
+    joint2: -0.5945492153320768
+    joint3: 0.39738371521422833
+    joint4: 2.8598514489691027
+    joint5: 3.1019796636924912
+    joint6: 1.3259336448432428
+  taught_capture:
+    index: null
+    pose_label: cal_05
+    captured_at: '2026-04-03T10:51:31+08:00'
+    joint_positions_rad:
+      joint1: 2.609583615269024
+      joint2: -0.5945492153320768
+      joint3: 0.39738371521422833
+      joint4: 2.8598514489691027
+      joint5: 3.1019796636924912
+      joint6: 1.3259336448432428
+    joint_states_stamp_sec: 1775184690.5987008
+    decision_margin: 136.5753631591797
+    decision_margin_age_sec: 0.427005687
+    decision_margin_family: tag36h11
+    decision_margin_id: 0
+    camera_T_target:
+      translation:
+      - -0.021049933611817416
+      - 0.025109911229372388
+      - 0.30070351511557347
+      rotation_xyzw:
+      - 0.26822266570059217
+      - -0.08601831253243085
+      - -0.037260115402416014
+      - 0.9587852394116945
+    camera_T_target_quality:
+      translation_std_xyz_m:
+      - 9.490333079215359e-07
+      - 8.756155409861386e-07
+      - 1.2261616902415885e-05
+      translation_std_norm_m: 1.2329420742953493e-05
+      rotation_std_deg: 0.0013236903533504812
+      rotation_mean_abs_err_deg: 0.006484731794502674
+      sample_count: 5
+    base_T_gripper:
+      translation:
+      - 0.014992507760936438
+      - 0.09947683853502431
+      - 0.39949156311557404
+      rotation_xyzw:
+      - -0.5188347488679989
+      - 0.2856264701766698
+      - 0.19232470498287874
+      - 0.7824571750292441
+    base_T_gripper_quality:
+      translation_std_xyz_m:
+      - 2.0805888559565166e-06
+      - 3.522212895354685e-06
+      - 7.065334999771172e-07
+      translation_std_norm_m: 4.151388111743251e-06
+      rotation_std_deg: 0.00026061378669474335
+      rotation_mean_abs_err_deg: 0.001276745705338141
+      sample_count: 5
+    camera_target_tf_age_sec_mean: 0.6073291984
+    camera_target_tf_age_sec_max: 0.794552028
+    tf_stamp_delta_sec_mean: 0.0
+    tf_stamp_delta_sec_max: 0.0
+    base_T_target_runtime:
+      translation:
+      - 0.16183318286482798
+      - 0.2138759975625817
+      - 0.27130500739269897
+      rotation_xyzw:
+      - 0.1621262625808854
+      - -0.12020561090864784
+      - 0.8999418173623969
+      - 0.3864846846255348
+    base_T_target_runtime_quality:
+      translation_std_xyz_m:
+      - 3.705022840948479e-06
+      - 7.72476751829008e-06
+      - 8.866531925930834e-06
+      translation_std_norm_m: 1.2329420742968023e-05
+      rotation_std_deg: 0.0013236903974048623
+      rotation_mean_abs_err_deg: 0.006484731560696046
+      sample_count: 5
+    base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_target_runtime_tf_stamp_delta_sec_max: 0.0
+    base_target_runtime_lookup_modes:
+    - exact
+    base_target_runtime_source: tf_lookup
+    base_T_camera_runtime:
+      translation:
+      - 0.2566050786224299
+      - 0.40351652358161794
+      - 0.05554826933892619
+      rotation_xyzw:
+      - -0.030110036320532725
+      - -0.32943224152446354
+      - 0.8589553529011266
+      - 0.3908496970440748
+    base_T_camera_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 5.551115123125783e-17
+      - 0.0
+      translation_std_norm_m: 5.551115123125783e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+    base_camera_runtime_lookup_modes:
+    - exact
+  delta_from_home_deg:
+    joint1: -0.1087179183960381
+    joint2: -0.03387069702149257
+    joint3: 0.49982452392578636
+    joint4: 327.15312767028803
+    joint5: 0.22648620605468714
+    joint6: -0.0022125244140221365
+- point_label: val_01
+  target_xy_mm:
+  - 40.0
+  - 0.0
+  taught_at: '2026-04-03T13:21:22+08:00'
+  taught_joint_positions_rad:
+    joint1: 2.6114241758326484
+    joint2: -0.5939191114181641
+    joint3: 0.3886582673767469
+    joint4: 2.7528365150429863
+    joint5: 2.897198554831938
+    joint6: 1.3260441660284803
+  taught_capture:
+    index: null
+    pose_label: val_01
+    captured_at: '2026-04-03T13:21:22+08:00'
+    joint_positions_rad:
+      joint1: 2.6114241758326484
+      joint2: -0.5939191114181641
+      joint3: 0.3886582673767469
+      joint4: 2.7528365150429863
+      joint5: 2.897198554831938
+      joint6: 1.3260441660284803
+    joint_states_stamp_sec: 1775193682.0316558
+    decision_margin: 143.13653564453125
+    decision_margin_age_sec: 0.421467782
+    decision_margin_family: tag36h11
+    decision_margin_id: 0
+    camera_T_target:
+      translation:
+      - -0.007398094432103365
+      - 0.03149406167308461
+      - 0.3028777021832187
+      rotation_xyzw:
+      - 0.30730253419126613
+      - -0.17828174147011985
+      - -0.07071044587792161
+      - 0.9320841195845752
+    camera_T_target_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 0.0
+      - 0.0
+      translation_std_norm_m: 0.0
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_T_gripper:
+      translation:
+      - 0.01848313834202993
+      - 0.09329574968947107
+      - 0.40761723462853644
+      rotation_xyzw:
+      - -0.5249845818282769
+      - 0.32192885356356366
+      - 0.2884635355735249
+      - 0.7331724154182702
+    base_T_gripper_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 0.0
+      - 0.0
+      translation_std_norm_m: 0.0
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    camera_target_tf_age_sec_mean: 0.6281179133999999
+    camera_target_tf_age_sec_max: 0.829998384
+    tf_stamp_delta_sec_mean: 0.0
+    tf_stamp_delta_sec_max: 0.0
+    base_T_target_runtime:
+      translation:
+      - 0.1475447962257602
+      - 0.21908607831188495
+      - 0.27204948379937127
+      rotation_xyzw:
+      - 0.2684743725401016
+      - -0.11490986283614482
+      - 0.8795849198977976
+      - 0.37556304850259475
+    base_T_target_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 2.7755575615628914e-17
+      - 0.0
+      translation_std_norm_m: 2.7755575615628914e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_target_runtime_tf_stamp_delta_sec_max: 0.0
+    base_target_runtime_lookup_modes:
+    - exact
+    base_target_runtime_source: tf_lookup
+    base_T_camera_runtime:
+      translation:
+      - 0.2566050786224299
+      - 0.40351652358161794
+      - 0.05554826933892619
+      rotation_xyzw:
+      - -0.030110036320532725
+      - -0.32943224152446354
+      - 0.8589553529011266
+      - 0.3908496970440748
+    base_T_camera_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 5.551115123125783e-17
+      - 0.0
+      translation_std_norm_m: 5.551115123125783e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+    base_camera_runtime_lookup_modes:
+    - exact
+  delta_from_home_deg:
+    joint1: -0.0010881423949870455
+    joint2: 0.0031433105468760903
+    joint3: -0.0020599365234341385
+    joint4: 321.01771163940435
+    joint5: -11.504959106445316
+    joint6: 0.006484985351554745
+- point_label: val_02
+  target_xy_mm:
+  - 20.0
+  - 40.0
+  taught_at: '2026-04-03T13:25:29+08:00'
+  taught_joint_positions_rad:
+    joint1: 2.611475108788496
+    joint2: -0.5926427914657433
+    joint3: 0.38866718896639885
+    joint4: 2.8546931223194587
+    joint5: 2.9628931462859036
+    joint6: 1.378349049311801
+  taught_capture:
+    index: null
+    pose_label: val_02
+    captured_at: '2026-04-03T13:25:29+08:00'
+    joint_positions_rad:
+      joint1: 2.611475108788496
+      joint2: -0.5926427914657433
+      joint3: 0.38866718896639885
+      joint4: 2.8546931223194587
+      joint5: 2.9628931462859036
+      joint6: 1.378349049311801
+    joint_states_stamp_sec: 1775193929.4316552
+    decision_margin: 134.1875457763672
+    decision_margin_age_sec: 0.534191172
+    decision_margin_family: tag36h11
+    decision_margin_id: 0
+    camera_T_target:
+      translation:
+      - -0.012015426921249383
+      - 0.0231866793471271
+      - 0.3031658043652036
+      rotation_xyzw:
+      - 0.26003073797208365
+      - -0.15658947892639075
+      - -0.030797450942810875
+      - 0.9523209896955334
+    camera_T_target_quality:
+      translation_std_xyz_m:
+      - 3.646534831869187e-06
+      - 2.6052101204366674e-06
+      - 1.600680609064714e-05
+      translation_std_norm_m: 1.6622339705205136e-05
+      rotation_std_deg: 0.006044492934670959
+      rotation_mean_abs_err_deg: 0.011088030894623341
+      sample_count: 5
+    base_T_gripper:
+      translation:
+      - 0.017931552322917797
+      - 0.09662987805931231
+      - 0.4000858426067654
+      rotation_xyzw:
+      - -0.5225752455768101
+      - 0.2722744899804326
+      - 0.26369415239591887
+      - 0.7637061665381718
+    base_T_gripper_quality:
+      translation_std_xyz_m:
+      - 3.6959888961289762e-06
+      - 4.711657185972665e-06
+      - 3.4977419867796862e-06
+      translation_std_norm_m: 6.93500154033999e-06
+      rotation_std_deg: 0.0010056515258400974
+      rotation_mean_abs_err_deg: 0.0024619568976743202
+      sample_count: 5
+    camera_target_tf_age_sec_mean: 1.437048521
+    camera_target_tf_age_sec_max: 1.468933359
+    tf_stamp_delta_sec_mean: 0.0
+    tf_stamp_delta_sec_max: 0.0
+    base_T_target_runtime:
+      translation:
+      - 0.15606708701224978
+      - 0.21970405294790582
+      - 0.27622129760058156
+      rotation_xyzw:
+      - 0.2176075599991492
+      - -0.15250070675138083
+      - 0.8963414611816405
+      - 0.35491191757717555
+    base_T_target_runtime_quality:
+      translation_std_xyz_m:
+      - 6.132625508405296e-06
+      - 1.0333468744138201e-05
+      - 1.1485316946517066e-05
+      translation_std_norm_m: 1.662233970517919e-05
+      rotation_std_deg: 0.006044493136269097
+      rotation_mean_abs_err_deg: 0.011088030574356124
+      sample_count: 5
+    base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_target_runtime_tf_stamp_delta_sec_max: 0.0
+    base_target_runtime_lookup_modes:
+    - exact
+    base_target_runtime_source: tf_lookup
+    base_T_camera_runtime:
+      translation:
+      - 0.2566050786224299
+      - 0.40351652358161794
+      - 0.05554826933892619
+      rotation_xyzw:
+      - -0.030110036320532725
+      - -0.32943224152446354
+      - 0.8589553529011266
+      - 0.3908496970440748
+    base_T_camera_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 5.551115123125783e-17
+      - 0.0
+      translation_std_norm_m: 5.551115123125783e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+    base_camera_runtime_lookup_modes:
+    - exact
+  delta_from_home_deg:
+    joint1: 0.0018301010132049562
+    joint2: 0.07627105712892795
+    joint3: -0.0015487670898307621
+    joint4: 326.85366535186773
+    joint5: -7.740936279296886
+    joint6: 3.003334045410198
+- point_label: val_03
+  target_xy_mm:
+  - -20.0
+  - 40.0
+  taught_at: '2026-04-03T13:28:32+08:00'
+  taught_joint_positions_rad:
+    joint1: 2.6113992253421863
+    joint2: -0.5926956552133817
+    joint3: 0.388611262583507
+    joint4: 2.857198141575058
+    joint5: 3.0612293042726435
+    joint6: 1.3783471850990372
+  taught_capture:
+    index: null
+    pose_label: val_03
+    captured_at: '2026-04-03T13:28:32+08:00'
+    joint_positions_rad:
+      joint1: 2.6113992253421863
+      joint2: -0.5926956552133817
+      joint3: 0.388611262583507
+      joint4: 2.857198141575058
+      joint5: 3.0612293042726435
+      joint6: 1.3783471850990372
+    joint_states_stamp_sec: 1775194112.3334641
+    decision_margin: 146.9625244140625
+    decision_margin_age_sec: 0.440840178
+    decision_margin_family: tag36h11
+    decision_margin_id: 0
+    camera_T_target:
+      translation:
+      - -0.01842186126984563
+      - 0.023925951145129545
+      - 0.3021498604625955
+      rotation_xyzw:
+      - 0.26219993673867914
+      - -0.1106700716015132
+      - -0.017567061491345348
+      - 0.9584856424467232
+    camera_T_target_quality:
+      translation_std_xyz_m:
+      - 1.5978686326813579e-06
+      - 8.268891674983596e-07
+      - 5.029987758397914e-06
+      translation_std_norm_m: 5.342069515858624e-06
+      rotation_std_deg: 0.002603834594843054
+      rotation_mean_abs_err_deg: 0.00722910921690508
+      sample_count: 5
+    base_T_gripper:
+      translation:
+      - 0.015518815357851119
+      - 0.0982923473739187
+      - 0.39952357177193604
+      rotation_xyzw:
+      - -0.5323461010084457
+      - 0.2687429112261091
+      - 0.21649401301233967
+      - 0.7729910858067086
+    base_T_gripper_quality:
+      translation_std_xyz_m:
+      - 3.4655201666516447e-06
+      - 7.953892237819816e-06
+      - 3.101890933530703e-06
+      translation_std_norm_m: 9.213900320702386e-06
+      rotation_std_deg: 0.001070651995077371
+      rotation_mean_abs_err_deg: 0.0033370710926407163
+      sample_count: 5
+    camera_target_tf_age_sec_mean: 1.4720263192
+    camera_target_tf_age_sec_max: 1.483784571
+    tf_stamp_delta_sec_mean: 0.0
+    tf_stamp_delta_sec_max: 0.0
+    base_T_target_runtime:
+      translation:
+      - 0.16033702616180295
+      - 0.21547349342061514
+      - 0.2736735433713425
+      rotation_xyzw:
+      - 0.17446853518467093
+      - -0.13432234328506115
+      - 0.9061396853595542
+      - 0.3611497043352152
+    base_T_target_runtime_quality:
+      translation_std_xyz_m:
+      - 2.4211204368448654e-06
+      - 3.1735071784181456e-06
+      - 3.5503147369310936e-06
+      translation_std_norm_m: 5.342069515875797e-06
+      rotation_std_deg: 0.002603834303479283
+      rotation_mean_abs_err_deg: 0.007229109200851608
+      sample_count: 5
+    base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_target_runtime_tf_stamp_delta_sec_max: 0.0
+    base_target_runtime_lookup_modes:
+    - exact
+    base_target_runtime_source: tf_lookup
+    base_T_camera_runtime:
+      translation:
+      - 0.2566050786224299
+      - 0.40351652358161794
+      - 0.05554826933892619
+      rotation_xyzw:
+      - -0.030110036320532725
+      - -0.32943224152446354
+      - 0.8589553529011266
+      - 0.3908496970440748
+    base_T_camera_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 5.551115123125783e-17
+      - 0.0
+      translation_std_norm_m: 5.551115123125783e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+    base_camera_runtime_lookup_modes:
+    - exact
+  delta_from_home_deg:
+    joint1: -0.0025177001952490213
+    joint2: 0.07324218749999922
+    joint3: -0.004753112792967496
+    joint4: 326.9971923828126
+    joint5: -2.106689453125008
+    joint6: 3.0032272338867227
+- point_label: val_04
+  target_xy_mm:
+  - -40.0
+  - 0.0
+  taught_at: '2026-04-03T13:33:58+08:00'
+  taught_joint_positions_rad:
+    joint1: 2.6114311832752666
+    joint2: -0.5926926591571551
+    joint3: 0.38865227526429447
+    joint4: 2.7612764054325822
+    joint5: 3.1081528710992945
+    joint6: 1.3783282766552976
+  taught_capture:
+    index: null
+    pose_label: val_04
+    captured_at: '2026-04-03T13:33:58+08:00'
+    joint_positions_rad:
+      joint1: 2.6114311832752666
+      joint2: -0.5926926591571551
+      joint3: 0.38865227526429447
+      joint4: 2.7612764054325822
+      joint5: 3.1081528710992945
+      joint6: 1.3783282766552976
+    joint_states_stamp_sec: 1775194438.1001055
+    decision_margin: 142.8855743408203
+    decision_margin_age_sec: 0.556120099
+    decision_margin_family: tag36h11
+    decision_margin_id: 0
+    camera_T_target:
+      translation:
+      - -0.021247632166449138
+      - 0.033311832377256725
+      - 0.299665507043286
+      rotation_xyzw:
+      - 0.3092177032579155
+      - -0.08968247567440879
+      - -0.014961796491485954
+      - 0.9466348874801501
+    camera_T_target_quality:
+      translation_std_xyz_m:
+      - 1.9867142179813747e-06
+      - 7.293946175914805e-07
+      - 2.4464352963733905e-06
+      translation_std_norm_m: 3.2348254282792954e-06
+      rotation_std_deg: 0.002143608260956276
+      rotation_mean_abs_err_deg: 0.0069527613212704165
+      sample_count: 5
+    base_T_gripper:
+      translation:
+      - 0.01343058325101755
+      - 0.09712267083677015
+      - 0.4060298354721981
+      rotation_xyzw:
+      - -0.5655867837025688
+      - 0.2916238022379393
+      - 0.19344098641314672
+      - 0.7467581488305165
+    base_T_gripper_quality:
+      translation_std_xyz_m:
+      - 8.90690064324086e-07
+      - 3.949042100896614e-06
+      - 1.8948257174703693e-06
+      translation_std_norm_m: 4.469745720387982e-06
+      rotation_std_deg: 0.0013749782703561255
+      rotation_mean_abs_err_deg: 0.003025522694740902
+      sample_count: 5
+    camera_target_tf_age_sec_mean: 1.4493363672
+    camera_target_tf_age_sec_max: 1.495706169
+    tf_stamp_delta_sec_mean: 0.0
+    tf_stamp_delta_sec_max: 0.0
+    base_T_target_runtime:
+      translation:
+      - 0.1569466931020159
+      - 0.21038656937342215
+      - 0.26561869358642853
+      rotation_xyzw:
+      - 0.17431657549209162
+      - -0.08175072014594982
+      - 0.9118359139212713
+      - 0.3626097314575115
+    base_T_target_runtime_quality:
+      translation_std_xyz_m:
+      - 1.917373805847423e-06
+      - 1.8005177932987e-06
+      - 1.883058394224982e-06
+      translation_std_norm_m: 3.2348254282721685e-06
+      rotation_std_deg: 0.002143608252732767
+      rotation_mean_abs_err_deg: 0.006952761491550254
+      sample_count: 5
+    base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_target_runtime_tf_stamp_delta_sec_max: 0.0
+    base_target_runtime_lookup_modes:
+    - exact
+    base_target_runtime_source: tf_lookup
+    base_T_camera_runtime:
+      translation:
+      - 0.2566050786224299
+      - 0.40351652358161794
+      - 0.05554826933892619
+      rotation_xyzw:
+      - -0.030110036320532725
+      - -0.32943224152446354
+      - 0.8589553529011266
+      - 0.3908496970440748
+    base_T_camera_runtime_quality:
+      translation_std_xyz_m:
+      - 0.0
+      - 5.551115123125783e-17
+      - 0.0
+      translation_std_norm_m: 5.551115123125783e-17
+      rotation_std_deg: 0.0
+      rotation_mean_abs_err_deg: 0.0
+      sample_count: 5
+    base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+    base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+    base_camera_runtime_lookup_modes:
+    - exact
+  delta_from_home_deg:
+    joint1: -0.0006866455077859351
+    joint2: 0.07341384887697115
+    joint3: -0.002403259277327106
+    joint4: 321.50128173828125
+    joint5: 0.5818328857421716
+    joint6: 3.002143859863281
+samples:
+- index: 0
+  pose_label: cal_01
+  captured_at: '2026-04-03T10:56:21+08:00'
+  joint_positions_rad:
+    joint1: 2.6096624947715608
+    joint2: -0.5946441570249381
+    joint3: 0.3879931428944996
+    joint4: 2.7444927980582534
+    joint5: 2.9998929759425934
+    joint6: 1.325963205931342
+  joint_states_stamp_sec: 1775184981.232099
+  decision_margin: 123.56134033203125
+  decision_margin_age_sec: 0.419323445
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.014093156552712007
+    - 0.03333825223603499
+    - 0.30114854674446695
+    rotation_xyzw:
+    - 0.3137294189819337
+    - -0.1303840289922349
+    - -0.055905672733858325
+    - 0.9388548409659425
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.01581883095703003
+    - 0.09442529455656448
+    - 0.4079754511463244
+    rotation_xyzw:
+    - -0.5393912150373469
+    - 0.31892302188154215
+    - 0.2393156791859245
+    - 0.7416692180145134
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6228829342
+  camera_target_tf_age_sec_max: 0.825575136
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.15151523995695573
+    - 0.21451532752622562
+    - 0.2682338989168856
+    rotation_xyzw:
+    - 0.22476328572005352
+    - -0.0924533709959529
+    - 0.8918621295697179
+    - 0.38146530828265085
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 2.7755575615628914e-17
+    - 0.0
+    translation_std_norm_m: 2.7755575615628914e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_01
+  repeat_index: 1
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 0.0
+  target_plane_y_mm: 0.0
+  target_joint1_rad: 2.609596581534582
+  target_joint1_deg: 149.51887035369876
+  delta_from_home_joint1_deg: -0.10797500610351117
+  target_joint2_rad: -0.5946591373060697
+  target_joint2_deg: -34.07145881652831
+  delta_from_home_joint2_deg: -0.040168762207029314
+  target_joint3_rad: 0.388597280987784
+  target_joint3_deg: 22.26498413085937
+  delta_from_home_joint3_deg: -0.0036010742187673065
+  target_joint4_rad: 2.744511656567722
+  target_joint4_deg: 157.24893474578852
+  delta_from_home_joint4_deg: -39.45535564422615
+  target_joint5_rad: 2.9998804590854693
+  target_joint5_deg: 171.88048934936523
+  delta_from_home_joint5_deg: -5.6233673095703205
+  target_joint6_rad: 1.3259480259131289
+  target_joint6_deg: 75.9712257385254
+  delta_from_home_joint6_deg: -0.0013885498046688365
+- index: 1
+  pose_label: cal_01
+  captured_at: '2026-04-03T11:00:33+08:00'
+  joint_positions_rad:
+    joint1: 2.6096065850334256
+    joint2: -0.594652079929181
+    joint3: 0.3868047072580518
+    joint4: 2.7444235891594246
+    joint5: 2.999928129668982
+    joint6: 1.3260154038887073
+  joint_states_stamp_sec: 1775185232.565464
+  decision_margin: 128.93971252441406
+  decision_margin_age_sec: 0.427970362
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.014147935133742847
+    - 0.0331764632269999
+    - 0.30142846176134286
+    rotation_xyzw:
+    - 0.3134102408912109
+    - -0.13018276345448654
+    - -0.05590167989852816
+    - 0.9389896012141928
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 2.2347410322740014e-07
+    - 2.307789955691142e-07
+    - 6.656951677475042e-06
+    translation_std_norm_m: 6.664698436977247e-06
+    rotation_std_deg: 0.0034043693063014265
+    rotation_mean_abs_err_deg: 0.004539159244912207
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.01574931954365138
+    - 0.09428201511025133
+    - 0.4079491852343847
+    rotation_xyzw:
+    - -0.5390584549903219
+    - 0.31861110503353796
+    - 0.2393260757152928
+    - 0.7420417611802405
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 9.574441709625514e-07
+    - 3.7866276253406547e-06
+    - 1.05166696406922e-06
+    translation_std_norm_m: 4.04490438908236e-06
+    rotation_std_deg: 0.0016527514225705136
+    rotation_mean_abs_err_deg: 0.002203666887308385
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.622311215
+  camera_target_tf_age_sec_max: 0.769763946
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.1515720437850318
+    - 0.21440287621627863
+    - 0.2685366476923812
+    rotation_xyzw:
+    - 0.22446028394432568
+    - -0.09269314029728654
+    - 0.8918682355382659
+    - 0.3815712425109108
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 1.7534493446325071e-06
+    - 3.6550234460031026e-06
+    - 5.290030648441579e-06
+    translation_std_norm_m: 6.664698437024423e-06
+    rotation_std_deg: 0.0034043693063014265
+    rotation_mean_abs_err_deg: 0.004539159244912207
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_01
+  repeat_index: 2
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 0.0
+  target_plane_y_mm: 0.0
+  target_joint1_rad: 2.609596581534582
+  target_joint1_deg: 149.51887035369876
+  delta_from_home_joint1_deg: -0.10797500610351117
+  target_joint2_rad: -0.5946591373060697
+  target_joint2_deg: -34.07145881652831
+  delta_from_home_joint2_deg: -0.040168762207029314
+  target_joint3_rad: 0.388597280987784
+  target_joint3_deg: 22.26498413085937
+  delta_from_home_joint3_deg: -0.0036010742187673065
+  target_joint4_rad: 2.744511656567722
+  target_joint4_deg: 157.24893474578852
+  delta_from_home_joint4_deg: -39.45535564422615
+  target_joint5_rad: 2.9998804590854693
+  target_joint5_deg: 171.88048934936523
+  delta_from_home_joint5_deg: -5.6233673095703205
+  target_joint6_rad: 1.3259480259131289
+  target_joint6_deg: 75.9712257385254
+  delta_from_home_joint6_deg: -0.0013885498046688365
+- index: 2
+  pose_label: cal_01
+  captured_at: '2026-04-03T11:04:44+08:00'
+  joint_positions_rad:
+    joint1: 2.609627557427011
+    joint2: -0.5946750496935831
+    joint3: 0.387642537736991
+    joint4: 2.7445161506520623
+    joint5: 2.9998658116994736
+    joint6: 1.3259003553296163
+  joint_states_stamp_sec: 1775185483.833284
+  decision_margin: 127.81417083740234
+  decision_margin_age_sec: 0.411787341
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.014108165048392667
+    - 0.03330023822691484
+    - 0.3012632320736841
+    rotation_xyzw:
+    - 0.31379790651163264
+    - -0.13038351172682633
+    - -0.05600529816655083
+    - 0.9388260862992533
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 1.734723475976807e-18
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 1.734723475976807e-18
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.01580480287002197
+    - 0.09438315869155356
+    - 0.40797671989806955
+    rotation_xyzw:
+    - -0.5393037857052807
+    - 0.31890389278641856
+    - 0.2392653448714464
+    - 0.7417572572163815
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6139832646000001
+  camera_target_tf_age_sec_max: 0.816258556
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.15151494023798023
+    - 0.21446089600768933
+    - 0.2683428032993869
+    rotation_xyzw:
+    - 0.22482329537605933
+    - -0.0923878681037781
+    - 0.8918210384502036
+    - 0.38154187589449295
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_01
+  repeat_index: 3
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 0.0
+  target_plane_y_mm: 0.0
+  target_joint1_rad: 2.609596581534582
+  target_joint1_deg: 149.51887035369876
+  delta_from_home_joint1_deg: -0.10797500610351117
+  target_joint2_rad: -0.5946591373060697
+  target_joint2_deg: -34.07145881652831
+  delta_from_home_joint2_deg: -0.040168762207029314
+  target_joint3_rad: 0.388597280987784
+  target_joint3_deg: 22.26498413085937
+  delta_from_home_joint3_deg: -0.0036010742187673065
+  target_joint4_rad: 2.744511656567722
+  target_joint4_deg: 157.24893474578852
+  delta_from_home_joint4_deg: -39.45535564422615
+  target_joint5_rad: 2.9998804590854693
+  target_joint5_deg: 171.88048934936523
+  delta_from_home_joint5_deg: -5.6233673095703205
+  target_joint6_rad: 1.3259480259131289
+  target_joint6_deg: 75.9712257385254
+  delta_from_home_joint6_deg: -0.0013885498046688365
+- index: 3
+  pose_label: cal_02
+  captured_at: '2026-04-03T11:09:18+08:00'
+  joint_positions_rad:
+    joint1: 2.609670500899588
+    joint2: -0.5946181246252826
+    joint3: 0.3973138072356135
+    joint4: 2.8527786423908275
+    joint5: 2.909079449087
+    joint6: 1.325968665411577
+  joint_states_stamp_sec: 1775185757.730727
+  decision_margin: 126.15540313720703
+  decision_margin_age_sec: 0.401020407
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.008537709616490412
+    - 0.023421014446063315
+    - 0.30313398400286523
+    rotation_xyzw:
+    - 0.2648152724822412
+    - -0.17506552754372226
+    - -0.061871161121251905
+    - 0.9462541370834279
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.01968670768824375
+    - 0.09615883001401182
+    - 0.400733103668821
+    rotation_xyzw:
+    - -0.5011697922607916
+    - 0.2949575666234627
+    - 0.2845045383789947
+    - 0.762158802913537
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6070072522000001
+  camera_target_tf_age_sec_max: 0.809002275
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.15351535801344238
+    - 0.222013523501933
+    - 0.2767739891986715
+    rotation_xyzw:
+    - 0.24576704987232678
+    - -0.15454937691447865
+    - 0.8811176498691913
+    - 0.3732890761613485
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 2.7755575615628914e-17
+    - 0.0
+    translation_std_norm_m: 2.7755575615628914e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_02
+  repeat_index: 1
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 40.0
+  target_plane_y_mm: 40.0
+  target_joint1_rad: 2.6096754943266323
+  target_joint1_deg: 149.52339172363284
+  delta_from_home_joint1_deg: -0.1034536361694418
+  target_joint2_rad: -0.5946041430295597
+  target_joint2_deg: -34.068307876586914
+  delta_from_home_joint2_deg: -0.03701782226563018
+  target_joint3_rad: 0.3973397730562418
+  target_joint3_deg: 22.765892028808597
+  delta_from_home_joint3_deg: 0.497306823730461
+  target_joint4_rad: 2.8527687720500374
+  target_joint4_deg: 163.45161056518555
+  delta_from_home_joint4_deg: -33.25267982482912
+  target_joint5_rad: 2.909036039561231
+  target_joint5_deg: 166.67548751831052
+  delta_from_home_joint5_deg: -10.828369140625021
+  target_joint6_rad: 1.325939104323477
+  target_joint6_deg: 75.9707145690918
+  delta_from_home_joint6_deg: -0.001899719238272213
+- index: 4
+  pose_label: cal_02
+  captured_at: '2026-04-03T11:14:14+08:00'
+  joint_positions_rad:
+    joint1: 2.609683467165145
+    joint2: -0.5945932240690901
+    joint3: 0.39734683043313046
+    joint4: 2.8527381956317726
+    joint5: 2.9091026185884834
+    joint6: 1.3262257936148245
+  joint_states_stamp_sec: 1775186054.2654567
+  decision_margin: 124.08560180664062
+  decision_margin_age_sec: 0.389185863
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.00857295223790308
+    - 0.023380118029191377
+    - 0.30307145707615546
+    rotation_xyzw:
+    - 0.2647894708949184
+    - -0.17495841052641062
+    - -0.06193686893724757
+    - 0.9462768701365956
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.019683600174240166
+    - 0.09615743106626158
+    - 0.40073488162246945
+    rotation_xyzw:
+    - -0.5012491759642073
+    - 0.29487187806873694
+    - 0.2845567759648612
+    - 0.7621202532224839
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.5917633682000001
+  camera_target_tf_age_sec_max: 0.793750594
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.15358575356486065
+    - 0.22204260019893468
+    - 0.27674200189067627
+    rotation_xyzw:
+    - 0.24568591837438425
+    - -0.15453914013764616
+    - 0.8810997694948937
+    - 0.37338891236095584
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_02
+  repeat_index: 2
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 40.0
+  target_plane_y_mm: 40.0
+  target_joint1_rad: 2.6096754943266323
+  target_joint1_deg: 149.52339172363284
+  delta_from_home_joint1_deg: -0.1034536361694418
+  target_joint2_rad: -0.5946041430295597
+  target_joint2_deg: -34.068307876586914
+  delta_from_home_joint2_deg: -0.03701782226563018
+  target_joint3_rad: 0.3973397730562418
+  target_joint3_deg: 22.765892028808597
+  delta_from_home_joint3_deg: 0.497306823730461
+  target_joint4_rad: 2.8527687720500374
+  target_joint4_deg: 163.45161056518555
+  delta_from_home_joint4_deg: -33.25267982482912
+  target_joint5_rad: 2.909036039561231
+  target_joint5_deg: 166.67548751831052
+  delta_from_home_joint5_deg: -10.828369140625021
+  target_joint6_rad: 1.325939104323477
+  target_joint6_deg: 75.9707145690918
+  delta_from_home_joint6_deg: -0.001899719238272213
+- index: 5
+  pose_label: cal_02
+  captured_at: '2026-04-03T11:19:11+08:00'
+  joint_positions_rad:
+    joint1: 2.6096635101017265
+    joint2: -0.594630108850188
+    joint3: 0.3973307183085355
+    joint4: 2.8527274264741145
+    joint5: 2.909064801701005
+    joint6: 1.3259425664328939
+  joint_states_stamp_sec: 1775186350.9344256
+  decision_margin: 122.41033172607422
+  decision_margin_age_sec: 0.376234703
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.008575257562942753
+    - 0.02338986513233126
+    - 0.3030413999331388
+    rotation_xyzw:
+    - 0.26476402951991024
+    - -0.17505767206316908
+    - -0.06201683467756366
+    - 0.9462603935179681
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.019682746702870915
+    - 0.09615892453019391
+    - 0.40073096739548086
+    rotation_xyzw:
+    - -0.5011623329887576
+    - 0.2949413614560523
+    - 0.2845624332351206
+    - 0.7621483654033665
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.579195331
+  camera_target_tf_age_sec_max: 0.781138402
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.15359029406682925
+    - 0.22205265602602448
+    - 0.2767123031268485
+    rotation_xyzw:
+    - 0.24578807525366858
+    - -0.15459676932640298
+    - 0.88104896978903
+    - 0.3734176934889731
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_02
+  repeat_index: 3
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 40.0
+  target_plane_y_mm: 40.0
+  target_joint1_rad: 2.6096754943266323
+  target_joint1_deg: 149.52339172363284
+  delta_from_home_joint1_deg: -0.1034536361694418
+  target_joint2_rad: -0.5946041430295597
+  target_joint2_deg: -34.068307876586914
+  delta_from_home_joint2_deg: -0.03701782226563018
+  target_joint3_rad: 0.3973397730562418
+  target_joint3_deg: 22.765892028808597
+  delta_from_home_joint3_deg: 0.497306823730461
+  target_joint4_rad: 2.8527687720500374
+  target_joint4_deg: 163.45161056518555
+  delta_from_home_joint4_deg: -33.25267982482912
+  target_joint5_rad: 2.909036039561231
+  target_joint5_deg: 166.67548751831052
+  delta_from_home_joint5_deg: -10.828369140625021
+  target_joint6_rad: 1.325939104323477
+  target_joint6_deg: 75.9707145690918
+  delta_from_home_joint6_deg: -0.001899719238272213
+- index: 6
+  pose_label: cal_03
+  captured_at: '2026-04-03T11:24:18+08:00'
+  joint_positions_rad:
+    joint1: 2.609650510546656
+    joint2: -0.5946820404914446
+    joint3: 0.3973666709832515
+    joint4: 2.6522562110741763
+    joint5: 2.8940807921437823
+    joint6: 1.3259201958797373
+  joint_states_stamp_sec: 1775186658.1316574
+  decision_margin: 121.1914291381836
+  decision_margin_age_sec: 0.379825578
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.00681326560270127
+    - 0.042092146674286735
+    - 0.3006480363604245
+    rotation_xyzw:
+    - 0.3582546221509073
+    - -0.17667659128531008
+    - -0.07934312402941726
+    - 0.9133146645426026
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.018496201497401242
+    - 0.09272847563108383
+    - 0.4152932332482048
+    rotation_xyzw:
+    - -0.5522442068386769
+    - 0.3537775502546587
+    - 0.28569783781368685
+    - 0.6987449652180097
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.5833112162
+  camera_target_tf_age_sec_max: 0.785651306
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.14092343761026185
+    - 0.21563997031662824
+    - 0.2641808886322697
+    rotation_xyzw:
+    - 0.29041925982627464
+    - -0.06459358828429422
+    - 0.8768256457947986
+    - 0.37770505523629433
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 2.7755575615628914e-17
+    - 0.0
+    translation_std_norm_m: 2.7755575615628914e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_03
+  repeat_index: 1
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 40.0
+  target_plane_y_mm: -40.0
+  target_joint1_rad: 2.6096445184342034
+  target_joint1_deg: 149.52161693573
+  delta_from_home_joint1_deg: -0.10522842407226565
+  target_joint2_rad: -0.5946082043502221
+  target_joint2_deg: -34.068540573120124
+  delta_from_home_joint2_deg: -0.03725051879883731
+  target_joint3_rad: 0.3973477625395123
+  target_joint3_deg: 22.76634979248049
+  delta_from_home_joint3_deg: 0.4977645874023522
+  target_joint4_rad: 2.6522750862284035
+  target_joint4_deg: 151.964168548584
+  delta_from_home_joint4_deg: -44.740121841430664
+  target_joint5_rad: 2.894098901639195
+  target_joint5_deg: 165.81965255737305
+  delta_from_home_joint5_deg: -11.684204101562509
+  target_joint6_rad: 1.3259452295939838
+  target_joint6_deg: 75.9710655212402
+  delta_from_home_joint6_deg: -0.0015487670898562066
+- index: 7
+  pose_label: cal_03
+  captured_at: '2026-04-03T11:29:36+08:00'
+  joint_positions_rad:
+    joint1: 2.609655520618457
+    joint2: -0.5946141964626745
+    joint3: 0.397340838320678
+    joint4: 2.652308342452516
+    joint5: 2.894096238478105
+    joint6: 1.3259444306456576
+  joint_states_stamp_sec: 1775186976.0988562
+  decision_margin: 120.20742797851562
+  decision_margin_age_sec: 0.367126465
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.006769638678138857
+    - 0.04210581859462972
+    - 0.30060254727164315
+    rotation_xyzw:
+    - 0.35822936127584887
+    - -0.1768234966478003
+    - -0.07931313068136255
+    - 0.9132987479760736
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.01850138668623963
+    - 0.09274591566555353
+    - 0.41529499381741086
+    rotation_xyzw:
+    - -0.5522985372681941
+    - 0.35380116972336306
+    - 0.28571537430333105
+    - 0.6986828915327045
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.5694177174
+  camera_target_tf_age_sec_max: 0.771377834
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.1408983774796278
+    - 0.21568827480723435
+    - 0.26414627428277854
+    rotation_xyzw:
+    - 0.2905261702409078
+    - -0.0646665576335798
+    - 0.8768197986448862
+    - 0.3776239153355028
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_03
+  repeat_index: 2
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 40.0
+  target_plane_y_mm: -40.0
+  target_joint1_rad: 2.6096445184342034
+  target_joint1_deg: 149.52161693573
+  delta_from_home_joint1_deg: -0.10522842407226565
+  target_joint2_rad: -0.5946082043502221
+  target_joint2_deg: -34.068540573120124
+  delta_from_home_joint2_deg: -0.03725051879883731
+  target_joint3_rad: 0.3973477625395123
+  target_joint3_deg: 22.76634979248049
+  delta_from_home_joint3_deg: 0.4977645874023522
+  target_joint4_rad: 2.6522750862284035
+  target_joint4_deg: 151.964168548584
+  delta_from_home_joint4_deg: -44.740121841430664
+  target_joint5_rad: 2.894098901639195
+  target_joint5_deg: 165.81965255737305
+  delta_from_home_joint5_deg: -11.684204101562509
+  target_joint6_rad: 1.3259452295939838
+  target_joint6_deg: 75.9710655212402
+  delta_from_home_joint6_deg: -0.0015487670898562066
+- index: 8
+  pose_label: cal_03
+  captured_at: '2026-04-03T11:34:54+08:00'
+  joint_positions_rad:
+    joint1: 2.6096665061579527
+    joint2: -0.5945962201253168
+    joint3: 0.3973317835729717
+    joint4: 2.6522328085460973
+    joint5: 2.894112217444645
+    joint6: 1.3259480259131289
+  joint_states_stamp_sec: 1775187294.064818
+  decision_margin: 119.5544662475586
+  decision_margin_age_sec: 0.493463896
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.006900556968675137
+    - 0.04207697305673282
+    - 0.3006185370904152
+    rotation_xyzw:
+    - 0.3581426527522856
+    - -0.17648907379709655
+    - -0.07952583899651597
+    - 0.9133789400033804
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 1.782637227779743e-06
+    - 1.852905578536568e-06
+    - 1.0883198747579925e-05
+    translation_std_norm_m: 1.1182802401373434e-05
+    rotation_std_deg: 0.003709403426159175
+    rotation_mean_abs_err_deg: 0.004945870289763259
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.018486002828151993
+    - 0.0927132087374532
+    - 0.41529213066884807
+    rotation_xyzw:
+    - -0.5522134342128749
+    - 0.3537346948823123
+    - 0.28571040704631534
+    - 0.6987858413110337
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 5.946537793954932e-07
+    - 3.3416249672901796e-08
+    - 8.57292429290446e-07
+    translation_std_norm_m: 1.043877422119216e-06
+    rotation_std_deg: 0.0008995499162818591
+    rotation_mean_abs_err_deg: 0.0011994018331303365
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6416408928
+  camera_target_tf_age_sec_max: 0.830332485
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.14100291051006975
+    - 0.21560287181848584
+    - 0.264148826383346
+    rotation_xyzw:
+    - 0.29027268433519443
+    - -0.06464314980855754
+    - 0.8767669089680072
+    - 0.3779455241835193
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 3.3381607735361032e-06
+    - 8.019952095772443e-06
+    - 7.042167321191783e-06
+    translation_std_norm_m: 1.1182802401371554e-05
+    rotation_std_deg: 0.003709403237510937
+    rotation_mean_abs_err_deg: 0.004945870667059736
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_03
+  repeat_index: 3
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 40.0
+  target_plane_y_mm: -40.0
+  target_joint1_rad: 2.6096445184342034
+  target_joint1_deg: 149.52161693573
+  delta_from_home_joint1_deg: -0.10522842407226565
+  target_joint2_rad: -0.5946082043502221
+  target_joint2_deg: -34.068540573120124
+  delta_from_home_joint2_deg: -0.03725051879883731
+  target_joint3_rad: 0.3973477625395123
+  target_joint3_deg: 22.76634979248049
+  delta_from_home_joint3_deg: 0.4977645874023522
+  target_joint4_rad: 2.6522750862284035
+  target_joint4_deg: 151.964168548584
+  delta_from_home_joint4_deg: -44.740121841430664
+  target_joint5_rad: 2.894098901639195
+  target_joint5_deg: 165.81965255737305
+  delta_from_home_joint5_deg: -11.684204101562509
+  target_joint6_rad: 1.3259452295939838
+  target_joint6_deg: 75.9710655212402
+  delta_from_home_joint6_deg: -0.0015487670898562066
+- index: 9
+  pose_label: cal_04
+  captured_at: '2026-04-03T11:39:52+08:00'
+  joint_positions_rad:
+    joint1: 2.609696466720216
+    joint2: -0.5945962201253168
+    joint3: 0.3973897073266808
+    joint4: 2.661861866941443
+    joint5: 3.100136489902047
+    joint6: 1.3259066137581783
+  joint_states_stamp_sec: 1775187592.1982949
+  decision_margin: 125.14180755615234
+  decision_margin_age_sec: 0.485843933
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.02029502987405827
+    - 0.043788503795474755
+    - 0.29781953405517203
+    rotation_xyzw:
+    - 0.360231060361222
+    - -0.08405058230890751
+    - -0.04412709674715084
+    - 0.9280204103882795
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.013339825881832084
+    - 0.09602400279886625
+    - 0.4137111585044922
+    rotation_xyzw:
+    - -0.5770782511129254
+    - 0.3356408085844038
+    - 0.18966579844237696
+    - 0.7199672385646937
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 1.734723475976807e-18
+    - 0.0
+    - 5.551115123125783e-17
+    translation_std_norm_m: 5.553824967135427e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.7184070828
+  camera_target_tf_age_sec_max: 0.920248993
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.15003105201369515
+    - 0.2070445482360533
+    - 0.25819706880067367
+    rotation_xyzw:
+    - 0.19958605852713615
+    - -0.03047725951373393
+    - 0.9010835284770693
+    - 0.3837773007897287
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_04
+  repeat_index: 1
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: -40.0
+  target_plane_y_mm: -40.0
+  target_joint1_rad: 2.6096325342092976
+  target_joint1_deg: 149.52093029022217
+  delta_from_home_joint1_deg: -0.10591506958010248
+  target_joint2_rad: -0.594615128569056
+  target_joint2_deg: -34.06893730163573
+  delta_from_home_joint2_deg: -0.03764724731444244
+  target_joint3_rad: 0.397376790995394
+  target_joint3_deg: 22.768013000488292
+  delta_from_home_joint3_deg: 0.49942779541015575
+  target_joint4_rad: 2.6617908604088782
+  target_joint4_deg: 152.50938224792478
+  delta_from_home_joint4_deg: -44.1949081420899
+  target_joint5_rad: 3.1001037330206396
+  target_joint5_deg: 177.62285995483398
+  delta_from_home_joint5_deg: 0.1190032958984463
+  target_joint6_rad: 1.3259444306456576
+  target_joint6_deg: 75.97101974487308
+  delta_from_home_joint6_deg: -0.0015945434569944394
+- index: 10
+  pose_label: cal_04
+  captured_at: '2026-04-03T11:44:31+08:00'
+  joint_positions_rad:
+    joint1: 2.609657517989273
+    joint2: -0.5945962201253168
+    joint3: 0.3974146078828733
+    joint4: 2.661804342661897
+    joint5: 3.1001391530631377
+    joint6: 1.325966002250487
+  joint_states_stamp_sec: 1775187870.665569
+  decision_margin: 122.9125747680664
+  decision_margin_age_sec: 0.395402286
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.020420640336519216
+    - 0.043754374221541464
+    - 0.29753069696822554
+    rotation_xyzw:
+    - 0.360632250428091
+    - -0.08385925669663362
+    - -0.04358834181941795
+    - 0.9279073560840503
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.013335001629582968
+    - 0.09601994726151825
+    - 0.4137122056264899
+    rotation_xyzw:
+    - -0.5770717158849314
+    - 0.33563474072678484
+    - 0.18966163616719284
+    - 0.7199764019113878
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6237416578
+  camera_target_tf_age_sec_max: 0.825536741
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.15022961732657805
+    - 0.2071306747324923
+    - 0.25796571685660774
+    rotation_xyzw:
+    - 0.1994044442101504
+    - -0.03000440993737391
+    - 0.9013233961994397
+    - 0.38334545579289037
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_04
+  repeat_index: 2
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: -40.0
+  target_plane_y_mm: -40.0
+  target_joint1_rad: 2.6096325342092976
+  target_joint1_deg: 149.52093029022217
+  delta_from_home_joint1_deg: -0.10591506958010248
+  target_joint2_rad: -0.594615128569056
+  target_joint2_deg: -34.06893730163573
+  delta_from_home_joint2_deg: -0.03764724731444244
+  target_joint3_rad: 0.397376790995394
+  target_joint3_deg: 22.768013000488292
+  delta_from_home_joint3_deg: 0.49942779541015575
+  target_joint4_rad: 2.6617908604088782
+  target_joint4_deg: 152.50938224792478
+  delta_from_home_joint4_deg: -44.1949081420899
+  target_joint5_rad: 3.1001037330206396
+  target_joint5_deg: 177.62285995483398
+  delta_from_home_joint5_deg: 0.1190032958984463
+  target_joint6_rad: 1.3259444306456576
+  target_joint6_deg: 75.97101974487308
+  delta_from_home_joint6_deg: -0.0015945434569944394
+- index: 11
+  pose_label: cal_04
+  captured_at: '2026-04-03T11:49:09+08:00'
+  joint_positions_rad:
+    joint1: 2.609672498270406
+    joint2: -0.594594156175472
+    joint3: 0.3973317835729717
+    joint4: 2.6617791757895954
+    joint5: 3.1000850908930087
+    joint6: 1.325963205931342
+  joint_states_stamp_sec: 1775188149.0330133
+  decision_margin: 123.50528717041016
+  decision_margin_age_sec: 0.440041597
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.020404566244042115
+    - 0.04375506092944494
+    - 0.2974974839602236
+    rotation_xyzw:
+    - 0.36063780291975756
+    - -0.08376080298347387
+    - -0.04373651672468992
+    - 0.9279071182470607
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.013332452490258176
+    - 0.09601988102749677
+    - 0.41371057573928527
+    rotation_xyzw:
+    - -0.5770700628638558
+    - 0.33561713618483396
+    - 0.18966131808013612
+    - 0.7199860171347091
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.660781045
+  camera_target_tf_age_sec_max: 0.86244363
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.15022830688703825
+    - 0.20715947331004986
+    - 0.2579426760971559
+    rotation_xyzw:
+    - 0.19937086780836635
+    - -0.029965543191580575
+    - 0.9012641425161461
+    - 0.38350523947556237
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 2.7755575615628914e-17
+    - 0.0
+    translation_std_norm_m: 2.7755575615628914e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_04
+  repeat_index: 3
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: -40.0
+  target_plane_y_mm: -40.0
+  target_joint1_rad: 2.6096325342092976
+  target_joint1_deg: 149.52093029022217
+  delta_from_home_joint1_deg: -0.10591506958010248
+  target_joint2_rad: -0.594615128569056
+  target_joint2_deg: -34.06893730163573
+  delta_from_home_joint2_deg: -0.03764724731444244
+  target_joint3_rad: 0.397376790995394
+  target_joint3_deg: 22.768013000488292
+  delta_from_home_joint3_deg: 0.49942779541015575
+  target_joint4_rad: 2.6617908604088782
+  target_joint4_deg: 152.50938224792478
+  delta_from_home_joint4_deg: -44.1949081420899
+  target_joint5_rad: 3.1001037330206396
+  target_joint5_deg: 177.62285995483398
+  delta_from_home_joint5_deg: 0.1190032958984463
+  target_joint6_rad: 1.3259444306456576
+  target_joint6_deg: 75.97101974487308
+  delta_from_home_joint6_deg: -0.0015945434569944394
+- index: 12
+  pose_label: cal_05
+  captured_at: '2026-04-03T11:53:15+08:00'
+  joint_positions_rad:
+    joint1: 2.609556650762987
+    joint2: -0.594493288949185
+    joint3: 0.39746560741774806
+    joint4: 2.8599080744317806
+    joint5: 3.101923204677382
+    joint6: 1.3259416343265125
+  joint_states_stamp_sec: 1775188395.0321364
+  decision_margin: 128.13714599609375
+  decision_margin_age_sec: 0.383232604
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.02127648826358314
+    - 0.024811019608024978
+    - 0.30079426259018766
+    rotation_xyzw:
+    - 0.26697104438356145
+    - -0.08413100962995881
+    - -0.03753392181229327
+    - 0.9592912171977719
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.014999558439035027
+    - 0.099496743876535
+    - 0.399487920998762
+    rotation_xyzw:
+    - -0.5189009823178369
+    - 0.2856434764371729
+    - 0.1923168749646999
+    - 0.7824089688406455
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6071261381999999
+  camera_target_tf_age_sec_max: 0.808785545
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.16215680481966435
+    - 0.21381286023100826
+    - 0.2715054589414755
+    rotation_xyzw:
+    - 0.16009092348751922
+    - -0.12071797568823033
+    - 0.8998002613628973
+    - 0.3875016854336387
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_05
+  repeat_index: 1
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: -40.0
+  target_plane_y_mm: 40.0
+  target_joint1_rad: 2.609583615269024
+  target_joint1_deg: 149.51812744140625
+  delta_from_home_joint1_deg: -0.1087179183960381
+  target_joint2_rad: -0.5945492153320768
+  target_joint2_deg: -34.06516075134278
+  delta_from_home_joint2_deg: -0.03387069702149257
+  target_joint3_rad: 0.39738371521422833
+  target_joint3_deg: 22.768409729003924
+  delta_from_home_joint3_deg: 0.49982452392578636
+  target_joint4_rad: 2.8598514489691027
+  target_joint4_deg: 163.8574180603027
+  delta_from_home_joint4_deg: -32.846872329711964
+  target_joint5_rad: 3.1019796636924912
+  target_joint5_deg: 177.73034286499023
+  delta_from_home_joint5_deg: 0.22648620605468714
+  target_joint6_rad: 1.3259336448432428
+  target_joint6_deg: 75.97040176391604
+  delta_from_home_joint6_deg: -0.0022125244140221365
+- index: 13
+  pose_label: cal_05
+  captured_at: '2026-04-03T11:56:49+08:00'
+  joint_positions_rad:
+    joint1: 2.6096185692583314
+    joint2: -0.5945722516755061
+    joint3: 0.3973726630957044
+    joint4: 2.859840663166688
+    joint5: 3.1019996374006666
+    joint6: 1.3248245714072784
+  joint_states_stamp_sec: 1775188608.56499
+  decision_margin: 128.3204345703125
+  decision_margin_age_sec: 0.44308673
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.021257700867106856
+    - 0.02480385339468824
+    - 0.3008086879391072
+    rotation_xyzw:
+    - 0.26682742221991507
+    - -0.08429443493615567
+    - -0.037846382163419956
+    - 0.959304553490397
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 2.24213186446609e-06
+    - 5.102040577215083e-07
+    - 3.7626186526473755e-06
+    translation_std_norm_m: 4.40962159413023e-06
+    rotation_std_deg: 0.0010378281965972627
+    rotation_mean_abs_err_deg: 0.0013837678383625857
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.014993776350228036
+    - 0.09948700064942895
+    - 0.3994850020950257
+    rotation_xyzw:
+    - -0.5184605374300425
+    - 0.28595440572270797
+    - 0.1922528380975577
+    - 0.7826030891958955
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 9.89698210382417e-07
+    - 8.307719636113653e-08
+    - 1.7551215380384732e-06
+    translation_std_norm_m: 2.016644733579993e-06
+    rotation_std_deg: 0.0009405553654788135
+    rotation_mean_abs_err_deg: 0.001254073510608196
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6194001976
+  camera_target_tf_age_sec_max: 0.814681851
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.16214400015313446
+    - 0.21382144466836445
+    - 0.2715248176480885
+    rotation_xyzw:
+    - 0.1602776968075304
+    - -0.1209190170432003
+    - 0.8996471985798621
+    - 0.3877171253772343
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 3.049051610726216e-06
+    - 7.344717097401699e-07
+    - 3.099773892789593e-06
+    translation_std_norm_m: 4.409621594162104e-06
+    rotation_std_deg: 0.0010378281965972627
+    rotation_mean_abs_err_deg: 0.0013837678383625857
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_05
+  repeat_index: 2
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: -40.0
+  target_plane_y_mm: 40.0
+  target_joint1_rad: 2.609583615269024
+  target_joint1_deg: 149.51812744140625
+  delta_from_home_joint1_deg: -0.1087179183960381
+  target_joint2_rad: -0.5945492153320768
+  target_joint2_deg: -34.06516075134278
+  delta_from_home_joint2_deg: -0.03387069702149257
+  target_joint3_rad: 0.39738371521422833
+  target_joint3_deg: 22.768409729003924
+  delta_from_home_joint3_deg: 0.49982452392578636
+  target_joint4_rad: 2.8598514489691027
+  target_joint4_deg: 163.8574180603027
+  delta_from_home_joint4_deg: -32.846872329711964
+  target_joint5_rad: 3.1019796636924912
+  target_joint5_deg: 177.73034286499023
+  delta_from_home_joint5_deg: 0.22648620605468714
+  target_joint6_rad: 1.3259336448432428
+  target_joint6_deg: 75.97040176391604
+  delta_from_home_joint6_deg: -0.0022125244140221365
+- index: 14
+  pose_label: cal_05
+  captured_at: '2026-04-03T12:00:22+08:00'
+  joint_positions_rad:
+    joint1: 2.6095736284149362
+    joint2: -0.5945243147758843
+    joint3: 0.39738877522029936
+    joint4: 2.8598469548847643
+    joint5: 3.101994044762378
+    joint6: 1.3259811822687002
+  joint_states_stamp_sec: 1775188822.0995564
+  decision_margin: 127.98759460449219
+  decision_margin_age_sec: 0.500144894
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.02126569811499726
+    - 0.024774262258650113
+    - 0.3007954453366552
+    rotation_xyzw:
+    - 0.26666932318113035
+    - -0.08387072458635929
+    - -0.03737195529139936
+    - 0.9594042477439709
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 1.5055487592133267e-06
+    - 4.054833701028215e-07
+    - 3.9136279079254875e-06
+    translation_std_norm_m: 4.212787347053249e-06
+    rotation_std_deg: 0.004916348665558777
+    rotation_mean_abs_err_deg: 0.00655513080838203
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.014988933484068911
+    - 0.09946953671152739
+    - 0.3994960673181136
+    rotation_xyzw:
+    - -0.518869322168354
+    - 0.2856038706163709
+    - 0.1923377821781567
+    - 0.7824392840011856
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 5.357710569392493e-07
+    - 1.4640329163317924e-06
+    - 8.620048588259268e-08
+    translation_std_norm_m: 1.5613691201388505e-06
+    rotation_std_deg: 0.0004582334158704519
+    rotation_mean_abs_err_deg: 0.0006109740700279904
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6478752874
+  camera_target_tf_age_sec_max: 0.836221283
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.1621729164868057
+    - 0.21383722652196147
+    - 0.27153027077284453
+    rotation_xyzw:
+    - 0.159692662267596
+    - -0.12090776748807443
+    - 0.8998534202370703
+    - 0.38748340282724886
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 1.9888808804435774e-06
+    - 8.883973004025769e-07
+    - 3.605922948635154e-06
+    translation_std_norm_m: 4.212787347048299e-06
+    rotation_std_deg: 0.0049163484876390455
+    rotation_mean_abs_err_deg: 0.006555131075261634
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: cal_05
+  repeat_index: 3
+  session_role: calib
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: -40.0
+  target_plane_y_mm: 40.0
+  target_joint1_rad: 2.609583615269024
+  target_joint1_deg: 149.51812744140625
+  delta_from_home_joint1_deg: -0.1087179183960381
+  target_joint2_rad: -0.5945492153320768
+  target_joint2_deg: -34.06516075134278
+  delta_from_home_joint2_deg: -0.03387069702149257
+  target_joint3_rad: 0.39738371521422833
+  target_joint3_deg: 22.768409729003924
+  delta_from_home_joint3_deg: 0.49982452392578636
+  target_joint4_rad: 2.8598514489691027
+  target_joint4_deg: 163.8574180603027
+  delta_from_home_joint4_deg: -32.846872329711964
+  target_joint5_rad: 3.1019796636924912
+  target_joint5_deg: 177.73034286499023
+  delta_from_home_joint5_deg: 0.22648620605468714
+  target_joint6_rad: 1.3259336448432428
+  target_joint6_deg: 75.97040176391604
+  delta_from_home_joint6_deg: -0.0022125244140221365
+- index: 15
+  pose_label: val_01
+  captured_at: '2026-04-03T13:40:20+08:00'
+  joint_positions_rad:
+    joint1: 2.6114022213984125
+    joint2: -0.5939520680366539
+    joint3: 0.38862124943759513
+    joint4: 2.7528769618020412
+    joint5: 2.8971881685036873
+    joint6: 1.3260208633689423
+  joint_states_stamp_sec: 1775194819.9319048
+  decision_margin: 139.3018798828125
+  decision_margin_age_sec: 0.469769022
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.007478335289935333
+    - 0.03137836595653635
+    - 0.3028372042539515
+    rotation_xyzw:
+    - 0.3067709344971279
+    - -0.17856739451766868
+    - -0.07085153811145298
+    - 0.9321938311907945
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 2.449195136127e-06
+    - 5.707551998729426e-07
+    - 3.5947574267900617e-06
+    translation_std_norm_m: 4.3870946274809775e-06
+    rotation_std_deg: 0.0016041226400455879
+    rotation_mean_abs_err_deg: 0.007858563828369074
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.018495373958576648
+    - 0.0933097201855624
+    - 0.4076231250690724
+    rotation_xyzw:
+    - -0.5250688183361737
+    - 0.3219711749739955
+    - 0.2884536309679091
+    - 0.7330974023131906
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 2.1776657720487563e-06
+    - 7.673388446484873e-07
+    - 4.6254697856753237e-07
+    translation_std_norm_m: 2.3547795702870227e-06
+    rotation_std_deg: 0.00030845867062194486
+    rotation_mean_abs_err_deg: 0.0015111284546049084
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6320221913999999
+  camera_target_tf_age_sec_max: 0.793882407
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.14768828763171285
+    - 0.21910781080906822
+    - 0.27206953601501116
+    rotation_xyzw:
+    - 0.2685551370852694
+    - -0.11551852147875404
+    - 0.879457486357307
+    - 0.37561701137004166
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 3.180021563920983e-06
+    - 5.291931392612535e-07
+    - 2.9755699865621174e-06
+    translation_std_norm_m: 4.387094627492427e-06
+    rotation_std_deg: 0.0016041227491040016
+    rotation_mean_abs_err_deg: 0.007858563694800343
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: val_01
+  repeat_index: 1
+  session_role: task
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 40.0
+  target_plane_y_mm: 0.0
+  target_joint1_rad: 2.6114241758326484
+  target_joint1_deg: 149.62358379364014
+  delta_from_home_joint1_deg: -0.0010881423949870455
+  target_joint2_rad: -0.5939191114181641
+  target_joint2_deg: -34.029058456420906
+  delta_from_home_joint2_deg: 0.0031433105468760903
+  target_joint3_rad: 0.3886582673767469
+  target_joint3_deg: 22.268478393554688
+  delta_from_home_joint3_deg: -0.0020599365234341385
+  target_joint4_rad: 2.7528365150429863
+  target_joint4_deg: 157.72591400146487
+  delta_from_home_joint4_deg: -38.982288360595625
+  target_joint5_rad: 2.897198554831938
+  target_joint5_deg: 165.99724960327148
+  delta_from_home_joint5_deg: -11.504959106445316
+  target_joint6_rad: 1.3260441660284803
+  target_joint6_deg: 75.97673416137694
+  delta_from_home_joint6_deg: 0.006484985351554745
+- index: 16
+  pose_label: val_02
+  captured_at: '2026-04-03T13:44:46+08:00'
+  joint_positions_rad:
+    joint1: 2.6114441661855805
+    joint2: -0.5926427914657433
+    joint3: 0.3886092652126898
+    joint4: 2.854746169159421
+    joint5: 2.9629328273861457
+    joint6: 1.378364229330014
+  joint_states_stamp_sec: 1775195086.431811
+  decision_margin: 144.5301513671875
+  decision_margin_age_sec: 0.44868393
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.012067274777815485
+    - 0.023013832442909672
+    - 0.3032692305431138
+    rotation_xyzw:
+    - 0.25875954838484494
+    - -0.15618568764240956
+    - -0.030469898050256416
+    - 0.952743991011303
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 2.477109560300874e-08
+    - 3.9864797198388935e-06
+    - 5.439446363839422e-06
+    translation_std_norm_m: 6.743901757065421e-06
+    rotation_std_deg: 0.0010383219791993907
+    rotation_mean_abs_err_deg: 0.005086718074604146
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.017934362640652766
+    - 0.09662657694295225
+    - 0.4000860350439422
+    rotation_xyzw:
+    - -0.5225450233094611
+    - 0.27229184805629264
+    - 0.2636892629785187
+    - 0.7637223452842331
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 2.0094902797199513e-06
+    - 2.966259306318157e-07
+    - 1.9182226331527962e-06
+    translation_std_norm_m: 2.793853288444439e-06
+    rotation_std_deg: 0.00039496628236212875
+    rotation_mean_abs_err_deg: 0.001934930509224595
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6133347402
+  camera_target_tf_age_sec_max: 0.774935383
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.15618364423864245
+    - 0.2196946341039617
+    - 0.27639330610374224
+    rotation_xyzw:
+    - 0.21664323418066728
+    - -0.15356426779300855
+    - 0.8964018953695724
+    - 0.3548906405060234
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 4.262570484599236e-06
+    - 4.870702062514676e-06
+    - 1.8939285072979497e-06
+    translation_std_norm_m: 6.743901757048149e-06
+    rotation_std_deg: 0.001038322035361501
+    rotation_mean_abs_err_deg: 0.005086718464381595
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: val_02
+  repeat_index: 1
+  session_role: task
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: 20.0
+  target_plane_y_mm: 40.0
+  target_joint1_rad: 2.611475108788496
+  target_joint1_deg: 149.62650203704834
+  delta_from_home_joint1_deg: 0.0018301010132049562
+  target_joint2_rad: -0.5926427914657433
+  target_joint2_deg: -33.95593070983885
+  delta_from_home_joint2_deg: 0.07627105712892795
+  target_joint3_rad: 0.38866718896639885
+  target_joint3_deg: 22.268989562988292
+  delta_from_home_joint3_deg: -0.0015487670898307621
+  target_joint4_rad: 2.8546931223194587
+  target_joint4_deg: 163.56186771392825
+  delta_from_home_joint4_deg: -33.146334648132246
+  target_joint5_rad: 2.9628931462859036
+  target_joint5_deg: 169.7612724304199
+  delta_from_home_joint5_deg: -7.740936279296886
+  target_joint6_rad: 1.378349049311801
+  target_joint6_deg: 78.97358322143558
+  delta_from_home_joint6_deg: 3.003334045410198
+- index: 17
+  pose_label: val_03
+  captured_at: '2026-04-03T13:48:23+08:00'
+  joint_positions_rad:
+    joint1: 2.6113223099209524
+    joint2: -0.5926907283653651
+    joint3: 0.38861033047712557
+    joint4: 2.857172075885888
+    joint5: 3.0612130589899937
+    joint6: 1.3783165587465014
+  joint_states_stamp_sec: 1775195303.1662927
+  decision_margin: 136.68113708496094
+  decision_margin_age_sec: 0.382708119
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.018568883235179863
+    - 0.023766756976154126
+    - 0.3020365910717926
+    rotation_xyzw:
+    - 0.2611740035296785
+    - -0.1096203572688931
+    - -0.01784664669217514
+    - 0.9588811262895751
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 2.8375927403484493e-07
+    - 5.906038883785048e-08
+    - 9.790092127981431e-06
+    translation_std_norm_m: 9.794381620576893e-06
+    rotation_std_deg: 0.002477822106316926
+    rotation_mean_abs_err_deg: 0.0033037629255364643
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.01552439907736313
+    - 0.0982804645255249
+    - 0.3995215693067722
+    rotation_xyzw:
+    - -0.5322919261870125
+    - 0.26874399078940786
+    - 0.21650087098834658
+    - 0.7730260963201631
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 2.5692583290159997e-06
+    - 6.443236829972721e-06
+    - 2.240163657907246e-07
+    translation_std_norm_m: 6.940214156672478e-06
+    rotation_std_deg: 0.001915206387818994
+    rotation_mean_abs_err_deg: 0.002553607375030526
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6034233809999999
+  camera_target_tf_age_sec_max: 0.751210161
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.16057762211792106
+    - 0.21550929947124872
+    - 0.2736486494110909
+    rotation_xyzw:
+    - 0.17324608810225853
+    - -0.13493199702715297
+    - 0.9060005301189387
+    - 0.3618593491395943
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 3.2625535345998104e-06
+    - 5.142166794547265e-06
+    - 7.670969718343023e-06
+    translation_std_norm_m: 9.794381620541945e-06
+    rotation_std_deg: 0.002477822106316926
+    rotation_mean_abs_err_deg: 0.0033037629255364643
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: val_03
+  repeat_index: 1
+  session_role: task
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: -20.0
+  target_plane_y_mm: 40.0
+  target_joint1_rad: 2.6113992253421863
+  target_joint1_deg: 149.62215423583987
+  delta_from_home_joint1_deg: -0.0025177001952490213
+  target_joint2_rad: -0.5926956552133817
+  target_joint2_deg: -33.95895957946778
+  delta_from_home_joint2_deg: 0.07324218749999922
+  target_joint3_rad: 0.388611262583507
+  target_joint3_deg: 22.265785217285153
+  delta_from_home_joint3_deg: -0.004753112792967496
+  target_joint4_rad: 2.857198141575058
+  target_joint4_deg: 163.70539474487308
+  delta_from_home_joint4_deg: -33.002807617187415
+  target_joint5_rad: 3.0612293042726435
+  target_joint5_deg: 175.39551925659177
+  delta_from_home_joint5_deg: -2.106689453125008
+  target_joint6_rad: 1.3783471850990372
+  target_joint6_deg: 78.97347640991211
+  delta_from_home_joint6_deg: 3.0032272338867227
+- index: 18
+  pose_label: val_04
+  captured_at: '2026-04-03T13:52:13+08:00'
+  joint_positions_rad:
+    joint1: 2.6113992253421863
+    joint2: -0.592748585540047
+    joint3: 0.3890717231359817
+    joint4: 2.7613114592904306
+    joint5: 3.1081597953181292
+    joint6: 1.3783418587768574
+  joint_states_stamp_sec: 1775195533.2979336
+  decision_margin: 134.15467834472656
+  decision_margin_age_sec: 0.402081746
+  decision_margin_family: tag36h11
+  decision_margin_id: 0
+  camera_T_target:
+    translation:
+    - -0.021264409432823976
+    - 0.03324775406496347
+    - 0.2995202621645053
+    rotation_xyzw:
+    - 0.3088315620159174
+    - -0.08908370428894011
+    - -0.015619788164170654
+    - 0.9468068346556627
+  camera_T_target_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_T_gripper:
+    translation:
+    - 0.01344021081567442
+    - 0.0971472663055816
+    - 0.4060434510252298
+    rotation_xyzw:
+    - -0.5656416346268673
+    - 0.2917245777920321
+    - 0.19341839361074753
+    - 0.7466830900065596
+  base_T_gripper_quality:
+    translation_std_xyz_m:
+    - 1.734723475976807e-18
+    - 0.0
+    - 5.551115123125783e-17
+    translation_std_norm_m: 5.553824967135427e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  camera_target_tf_age_sec_mean: 0.6042498648000001
+  camera_target_tf_age_sec_max: 0.805926745
+  tf_stamp_delta_sec_mean: 0.0
+  tf_stamp_delta_sec_max: 0.0
+  base_T_target_runtime:
+    translation:
+    - 0.15704498389233484
+    - 0.21048434447148318
+    - 0.26553955742324753
+    rotation_xyzw:
+    - 0.17386292075386503
+    - -0.08192482571474703
+    - 0.9115811966191073
+    - 0.3634277503012394
+  base_T_target_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+    translation_std_norm_m: 0.0
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_target_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_target_runtime_tf_stamp_delta_sec_max: 0.0
+  base_target_runtime_lookup_modes:
+  - exact
+  base_target_runtime_source: tf_lookup
+  base_T_camera_runtime:
+    translation:
+    - 0.2566050786224299
+    - 0.40351652358161794
+    - 0.05554826933892619
+    rotation_xyzw:
+    - -0.030110036320532725
+    - -0.32943224152446354
+    - 0.8589553529011266
+    - 0.3908496970440748
+  base_T_camera_runtime_quality:
+    translation_std_xyz_m:
+    - 0.0
+    - 5.551115123125783e-17
+    - 0.0
+    translation_std_norm_m: 5.551115123125783e-17
+    rotation_std_deg: 0.0
+    rotation_mean_abs_err_deg: 0.0
+    sample_count: 5
+  base_camera_runtime_tf_stamp_delta_sec_mean: 0.0
+  base_camera_runtime_tf_stamp_delta_sec_max: 0.0
+  base_camera_runtime_lookup_modes:
+  - exact
+  point_label: val_04
+  repeat_index: 1
+  session_role: task
+  home_error_code: -5
+  move_error_code: -5
+  target_plane_x_mm: -40.0
+  target_plane_y_mm: 0.0
+  target_joint1_rad: 2.6114311832752666
+  target_joint1_deg: 149.62398529052734
+  delta_from_home_joint1_deg: -0.0006866455077859351
+  target_joint2_rad: -0.5926926591571551
+  target_joint2_deg: -33.95878791809081
+  delta_from_home_joint2_deg: 0.07341384887697115
+  target_joint3_rad: 0.38865227526429447
+  target_joint3_deg: 22.268135070800795
+  delta_from_home_joint3_deg: -0.002403259277327106
+  target_joint4_rad: 2.7612764054325822
+  target_joint4_deg: 158.20948410034174
+  delta_from_home_joint4_deg: -38.49871826171875
+  target_joint5_rad: 3.1081528710992945
+  target_joint5_deg: 178.08404159545896
+  delta_from_home_joint5_deg: 0.5818328857421716
+  target_joint6_rad: 1.3783282766552976
+  target_joint6_deg: 78.97239303588866
+  delta_from_home_joint6_deg: 3.002143859863281
+failures: []
+session_summary:
+  merged_taught_point_count: 9
+  merged_sample_count: 19
+  source_session_names:
+  - tcp_full_laser_calib_5pt_symmetric_repeatavg_04
+  - tcp_full_laser_validation_4pt_currentplane_02

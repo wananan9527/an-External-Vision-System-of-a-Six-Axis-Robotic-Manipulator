@@ -1,0 +1,51 @@
+session_yaml: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm.yaml
+used_image_count: 12
+image_size:
+  width: 640
+  height: 480
+inner_cols: 6
+inner_rows: 9
+square_mm: 15.0
+rms_reprojection_error_px: 1.0834582436727056
+camera_matrix:
+- 593.2799273787662
+- 0.0
+- 359.6917296307492
+- 0.0
+- 591.0494606009279
+- 236.3783941659359
+- 0.0
+- 0.0
+- 1.0
+distortion_coefficients:
+- -0.14597710248845122
+- 0.7844625133359765
+- -0.007814505981105573
+- 0.015335935163259005
+- -1.1821075109736046
+per_view:
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_001.png
+  reprojection_rmse_px: 0.8133111596107483
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_002.png
+  reprojection_rmse_px: 0.6021994948387146
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_003.png
+  reprojection_rmse_px: 1.0724766254425049
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_004.png
+  reprojection_rmse_px: 0.7458856701850891
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_005.png
+  reprojection_rmse_px: 0.6050480008125305
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_006.png
+  reprojection_rmse_px: 1.6164796352386475
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_007.png
+  reprojection_rmse_px: 0.4177718162536621
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_008.png
+  reprojection_rmse_px: 1.0529311895370483
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_009.png
+  reprojection_rmse_px: 1.4365938901901245
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_010.png
+  reprojection_rmse_px: 1.2698136568069458
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_011.png
+  reprojection_rmse_px: 1.492058515548706
+- image: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm/frame_012.png
+  reprojection_rmse_px: 1.0914044380187988
+output_camera_info: data/original_eval_data_path_removed/astra_pro_rgb_recalib_capture_02_6x9_15mm_camera_info.yaml

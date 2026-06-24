@@ -1,0 +1,15 @@
+metadata:
+  created_at: '2026-04-01'
+  purpose: fixed_gripper_target_for_identify_on_pnp_unflipped
+  source: data/global_model/metadata/mounting_definition.yaml
+gripper_T_target:
+  translation:
+  - 0.15127803050123476
+  - 0.023695937246294367
+  - 0.06422570729834176
+  rotation_xyzw:
+  - 0.08471280030737445
+  - 0.6687071098391023
+  - -0.5620319333705223
+  - -0.4793481496642192
+  translation_norm_mm: 166.0466242724769

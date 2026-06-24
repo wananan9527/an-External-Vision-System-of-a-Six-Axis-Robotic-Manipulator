@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="760" viewBox="0 0 1460 760">
+<rect x="0" y="0" width="1460" height="760" fill="white"/>
+<text x="730.0" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#111">Comparison of task-plane errors under different local calibration strategies</text>
+<text x="730.0" y="65" text-anchor="middle" font-size="13" fill="#5b6571">Current task-plane validation set, n = 12 replay samples per strategy</text>
+<text x="375.5" y="112" text-anchor="middle" font-size="20" font-weight="600" fill="#111">(a) Mean planar error (mean ± SD)</text>
+<text x="106.0" y="132" text-anchor="start" font-size="14" fill="#39424e">Mean planar error / mm</text>
+<line x1="106.0" y1="552.0" x2="685.0" y2="552.0" stroke="#e3e7eb" stroke-width="1"/>
+<text x="96.0" y="556.0" text-anchor="end" font-size="12" fill="#5b6571">0</text>
+<line x1="106.0" y1="501.5" x2="685.0" y2="501.5" stroke="#e3e7eb" stroke-width="1"/>
+<text x="96.0" y="505.5" text-anchor="end" font-size="12" fill="#5b6571">10</text>
+<line x1="106.0" y1="451.0" x2="685.0" y2="451.0" stroke="#e3e7eb" stroke-width="1"/>
+<text x="96.0" y="455.0" text-anchor="end" font-size="12" fill="#5b6571">20</text>
+<line x1="106.0" y1="400.5" x2="685.0" y2="400.5" stroke="#e3e7eb" stroke-width="1"/>
+<text x="96.0" y="404.5" text-anchor="end" font-size="12" fill="#5b6571">30</text>
+<line x1="106.0" y1="350.0" x2="685.0" y2="350.0" stroke="#e3e7eb" stroke-width="1"/>
+<text x="96.0" y="354.0" text-anchor="end" font-size="12" fill="#5b6571">40</text>
+<line x1="106.0" y1="299.5" x2="685.0" y2="299.5" stroke="#e3e7eb" stroke-width="1"/>
+<text x="96.0" y="303.5" text-anchor="end" font-size="12" fill="#5b6571">50</text>
+<line x1="106.0" y1="249.0" x2="685.0" y2="249.0" stroke="#e3e7eb" stroke-width="1"/>
+<text x="96.0" y="253.0" text-anchor="end" font-size="12" fill="#5b6571">60</text>
+<line x1="106.0" y1="198.5" x2="685.0" y2="198.5" stroke="#e3e7eb" stroke-width="1"/>
+<text x="96.0" y="202.5" text-anchor="end" font-size="12" fill="#5b6571">70</text>
+<line x1="106.0" y1="148.0" x2="685.0" y2="148.0" stroke="#e3e7eb" stroke-width="1"/>
+<text x="96.0" y="152.0" text-anchor="end" font-size="12" fill="#5b6571">80</text>
+<line x1="106.0" y1="148.0" x2="106.0" y2="552.0" stroke="#55606d" stroke-width="1.5"/>
+<line x1="106.0" y1="552.0" x2="685.0" y2="552.0" stroke="#55606d" stroke-width="1.5"/>
+<rect x="140.7" y="233.4" width="75.3" height="318.6" rx="4" ry="4" fill="#d7dbe0" stroke="#aeb5bd" stroke-width="1.5"/>
+<line x1="178.4" y1="196.6" x2="178.4" y2="270.2" stroke="#c6cbd1" stroke-width="2"/>
+<line x1="162.6" y1="196.6" x2="194.2" y2="196.6" stroke="#c6cbd1" stroke-width="2"/>
+<line x1="162.6" y1="270.2" x2="194.2" y2="270.2" stroke="#c6cbd1" stroke-width="2"/>
+<text x="178.4" y="182.6" text-anchor="middle" font-size="12" fill="#222">63.09 ± 7.28</text>
+<text x="178.4" y="580.0" text-anchor="middle" font-size="12" fill="#2f3944"><tspan x="178.4" dy="0">Global Prior</tspan><tspan x="178.4" dy="15">Only</tspan></text>
+<rect x="285.5" y="448.6" width="75.3" height="103.4" rx="4" ry="4" fill="#95a9c6" stroke="#6f86a6" stroke-width="1.5"/>
+<line x1="323.1" y1="399.9" x2="323.1" y2="497.3" stroke="#859ab9" stroke-width="2"/>
+<line x1="307.3" y1="399.9" x2="338.9" y2="399.9" stroke="#859ab9" stroke-width="2"/>
+<line x1="307.3" y1="497.3" x2="338.9" y2="497.3" stroke="#859ab9" stroke-width="2"/>
+<text x="323.1" y="385.9" text-anchor="middle" font-size="12" fill="#222">20.48 ± 9.64</text>
+<text x="323.1" y="580.0" text-anchor="middle" font-size="12" fill="#2f3944"><tspan x="323.1" dy="0">Sparse Local</tspan><tspan x="323.1" dy="15">Calibration</tspan></text>
+<rect x="430.2" y="496.9" width="75.3" height="55.1" rx="4" ry="4" fill="#67a1aa" stroke="#4f8188" stroke-width="1.5"/>
+<line x1="467.9" y1="478.5" x2="467.9" y2="515.3" stroke="#5d949c" stroke-width="2"/>
+<line x1="452.1" y1="478.5" x2="483.7" y2="478.5" stroke="#5d949c" stroke-width="2"/>
+<line x1="452.1" y1="515.3" x2="483.7" y2="515.3" stroke="#5d949c" stroke-width="2"/>
+<text x="467.9" y="464.5" text-anchor="middle" font-size="12" fill="#222">10.91 ± 3.64</text>
+<text x="467.9" y="580.0" text-anchor="middle" font-size="12" fill="#2f3944"><tspan x="467.9" dy="0">Intermediate Local</tspan><tspan x="467.9" dy="15">Calibration</tspan></text>
+<rect x="575.0" y="543.3" width="75.3" height="8.7" rx="4" ry="4" fill="#2d6f73" stroke="#24595d" stroke-width="1.5"/>
+<line x1="612.6" y1="537.4" x2="612.6" y2="549.3" stroke="#29666a" stroke-width="2"/>
+<line x1="596.8" y1="537.4" x2="628.4" y2="537.4" stroke="#29666a" stroke-width="2"/>
+<line x1="596.8" y1="549.3" x2="628.4" y2="549.3" stroke="#29666a" stroke-width="2"/>
+<text x="612.6" y="523.4" text-anchor="middle" font-size="12" fill="#222">1.72 ± 1.18</text>
+<text x="612.6" y="580.0" text-anchor="middle" font-size="12" fill="#2f3944"><tspan x="612.6" dy="0">Final Adopted</tspan><tspan x="612.6" dy="15">Strategy</tspan></text>
+<text x="1084.5" y="112" text-anchor="middle" font-size="20" font-weight="600" fill="#111">(b) Maximum planar error</text>
+<text x="815.0" y="132" text-anchor="start" font-size="14" fill="#39424e">Maximum planar error / mm</text>
+<line x1="815.0" y1="552.0" x2="1394.0" y2="552.0" stroke="#e3e7eb" stroke-width="1"/>
+<text x="805.0" y="556.0" text-anchor="end" font-size="12" fill="#5b6571">0</text>
+<line x1="815.0" y1="501.5" x2="1394.0" y2="501.5" stroke="#e3e7eb" stroke-width="1"/>
+<text x="805.0" y="505.5" text-anchor="end" font-size="12" fill="#5b6571">10</text>
+<line x1="815.0" y1="451.0" x2="1394.0" y2="451.0" stroke="#e3e7eb" stroke-width="1"/>
+<text x="805.0" y="455.0" text-anchor="end" font-size="12" fill="#5b6571">20</text>
+<line x1="815.0" y1="400.5" x2="1394.0" y2="400.5" stroke="#e3e7eb" stroke-width="1"/>
+<text x="805.0" y="404.5" text-anchor="end" font-size="12" fill="#5b6571">30</text>
+<line x1="815.0" y1="350.0" x2="1394.0" y2="350.0" stroke="#e3e7eb" stroke-width="1"/>
+<text x="805.0" y="354.0" text-anchor="end" font-size="12" fill="#5b6571">40</text>
+<line x1="815.0" y1="299.5" x2="1394.0" y2="299.5" stroke="#e3e7eb" stroke-width="1"/>
+<text x="805.0" y="303.5" text-anchor="end" font-size="12" fill="#5b6571">50</text>
+<line x1="815.0" y1="249.0" x2="1394.0" y2="249.0" stroke="#e3e7eb" stroke-width="1"/>
+<text x="805.0" y="253.0" text-anchor="end" font-size="12" fill="#5b6571">60</text>
+<line x1="815.0" y1="198.5" x2="1394.0" y2="198.5" stroke="#e3e7eb" stroke-width="1"/>
+<text x="805.0" y="202.5" text-anchor="end" font-size="12" fill="#5b6571">70</text>
+<line x1="815.0" y1="148.0" x2="1394.0" y2="148.0" stroke="#e3e7eb" stroke-width="1"/>
+<text x="805.0" y="152.0" text-anchor="end" font-size="12" fill="#5b6571">80</text>
+<line x1="815.0" y1="148.0" x2="815.0" y2="552.0" stroke="#55606d" stroke-width="1.5"/>
+<line x1="815.0" y1="552.0" x2="1394.0" y2="552.0" stroke="#55606d" stroke-width="1.5"/>
+<rect x="849.7" y="176.3" width="75.3" height="375.7" rx="4" ry="4" fill="#d7dbe0" stroke="#aeb5bd" stroke-width="1.5"/>
+<text x="887.4" y="168.3" text-anchor="middle" font-size="12" fill="#222">74.39</text>
+<text x="887.4" y="580.0" text-anchor="middle" font-size="12" fill="#2f3944"><tspan x="887.4" dy="0">Global Prior</tspan><tspan x="887.4" dy="15">Only</tspan></text>
+<rect x="994.5" y="408.5" width="75.3" height="143.5" rx="4" ry="4" fill="#95a9c6" stroke="#6f86a6" stroke-width="1.5"/>
+<text x="1032.1" y="400.5" text-anchor="middle" font-size="12" fill="#222">28.41</text>
+<text x="1032.1" y="580.0" text-anchor="middle" font-size="12" fill="#2f3944"><tspan x="1032.1" dy="0">Sparse Local</tspan><tspan x="1032.1" dy="15">Calibration</tspan></text>
+<rect x="1139.2" y="482.6" width="75.3" height="69.4" rx="4" ry="4" fill="#67a1aa" stroke="#4f8188" stroke-width="1.5"/>
+<text x="1176.9" y="474.6" text-anchor="middle" font-size="12" fill="#222">13.74</text>
+<text x="1176.9" y="580.0" text-anchor="middle" font-size="12" fill="#2f3944"><tspan x="1176.9" dy="0">Intermediate Local</tspan><tspan x="1176.9" dy="15">Calibration</tspan></text>
+<rect x="1284.0" y="532.5" width="75.3" height="19.5" rx="4" ry="4" fill="#2d6f73" stroke="#24595d" stroke-width="1.5"/>
+<text x="1321.6" y="524.5" text-anchor="middle" font-size="12" fill="#222">3.85</text>
+<text x="1321.6" y="580.0" text-anchor="middle" font-size="12" fill="#2f3944"><tspan x="1321.6" dy="0">Final Adopted</tspan><tspan x="1321.6" dy="15">Strategy</tspan></text>
+</svg>

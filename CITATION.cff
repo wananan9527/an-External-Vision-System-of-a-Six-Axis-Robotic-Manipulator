@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: Public Data Release for Global Visual Modeling and Task-Level Precision Transfer
+message: If you use this data package, please cite the associated manuscript.
+authors:
+  - family-names: Zhang
+    given-names: Changyi
+  - family-names: Gu
+    given-names: Yi
+  - family-names: Liao
+    given-names: Yongbo
+version: 1.0.0
+date-released: 2026-06-24
+repository-code: https://github.com/wananan9527/an-External-Vision-System-of-a-Six-Axis-Robotic-Manipulator

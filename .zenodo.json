@@ -1,0 +1,36 @@
+{
+  "title": "Data and Code for Global Visual Modeling and Task-Level Precision Transfer for an External Vision System of a Six-Axis Robotic Manipulator",
+  "upload_type": "dataset",
+  "description": "Public data and code release supporting the manuscript Global Visual Modeling and Task-Level Precision Transfer for an External Vision System of a Six-Axis Robotic Manipulator. The archive contains global-model and task-level datasets, processed model outputs, main-figure source data, analysis scripts, plotting scripts, a quick result-inspection script, a data dictionary, checksums, and a reproducibility guide. The task-level results are dry-run replay deviations with respect to manually established task-plane reference coordinates; actual laser-material processing errors were not measured in this release.",
+  "creators": [
+    {
+      "name": "Zhang, Changyi"
+    },
+    {
+      "name": "Gu, Yi"
+    },
+    {
+      "name": "Liao, Yongbo"
+    }
+  ],
+  "keywords": [
+    "external vision",
+    "robot calibration",
+    "six-axis robotic manipulator",
+    "AprilTag",
+    "geometric identification",
+    "residual compensation",
+    "task-plane calibration",
+    "dry-run replay"
+  ],
+  "license": "cc-by-4.0",
+  "publication_date": "2026-06-24",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/wananan9527/an-External-Vision-System-of-a-Six-Axis-Robotic-Manipulator",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
